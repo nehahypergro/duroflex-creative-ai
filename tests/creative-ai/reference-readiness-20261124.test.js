@@ -52,7 +52,7 @@ test('readiness shows the reason the server gives for a brief that needs a chang
  const generic=/did not provide a recognisable reason/;
  for(const brand of ['Duroflex','Sleepyhead']){
   const shown=m.clientError({status:400,message:'WhatsApp Image: Select at least one feature or add a reason to believe for this '+brand+' product. Instagram Post: Choose a supported message type.',clientCode:'CA-101',reference:'CAI-B62C4FB84196'},'readiness');
-  assert.doesNotMatch(shown,generic);assert.match(shown,new RegExp('Select at least one feature or add a reason to believe for this '+brand+' product'));assert.match(shown,/Choose a supported message type/);assert.match(shown,/Error CA-101 · Reference CAI-B62C4FB84196$/);
+  assert.doesNotMatch(shown,generic);assert.match(shown,new RegExp('Select at least one feature or add a reason to believe for this '+brand+' product'));assert.match(shown,/Choose a supported message type/);assert.match(shown,/Support reference: CA-101 · CAI-B62C4FB84196$/);
   assert.match(m.clientError({status:422,message:'The reference picture “'+brand+'-mood.jpg” is not saved on this device. Add it again.',clientCode:'CA-101'},'readiness'),new RegExp(brand+'-mood\\.jpg'));
  }
  for(const message of ["Cannot read properties of undefined (reading 'id')",'x is not a function','Agent output failed the schema','Unexpected token < in JSON at position 0','ENOENT: no such file, open /app/output/x.json'])

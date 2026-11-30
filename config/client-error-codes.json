@@ -11,6 +11,7 @@
  "CA-403":{"name":"Access denied","message":"You don’t have access to this action.","action":"Check workspace access; do not bypass brand boundaries."},
  "CA-404":{"name":"Not found","message":"This project or asset couldn’t be found.","action":"Check resource identity and brand; never expose another workspace."},
  "CA-409":{"name":"Revision or request conflict","message":"This action conflicts with a saved change or request.","action":"Reload latest revision or inspect existing request; do not overwrite."},
+ "CA-413":{"name":"Request too large","message":"This upload or request is too large.","action":"Choose a smaller file or shorter text; nothing was saved from this request."},
  "CA-429":{"name":"Rate limit","message":"The service is receiving too many requests.","action":"Respect Retry-After and existing bounded retry policy."},
  "CA-507":{"name":"Storage full","message":"There is not enough storage to finish this action.","action":"Free space without deleting historical evidence."},
  "CA-900":{"name":"Unexpected failure","message":"We couldn’t complete this action.","action":"Inspect incident record; classify only with evidence."}

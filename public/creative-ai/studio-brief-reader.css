@@ -176,3 +176,5 @@
 .review-brief-summary .brief-field-group dd{line-height:1.45;white-space:pre-line}
 .review-brief-summary .brief-missing{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--muted)}
 .review-brief-summary .brief-missing span{font-weight:600}
+.brief-delivered li.is-unmeasured .brief-delivered-mark{background:#667085}
+.brief-delivered li.is-unmeasured em{color:var(--muted)}

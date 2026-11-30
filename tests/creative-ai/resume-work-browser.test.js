@@ -10,7 +10,7 @@ test('both brands: recovery offers same-project continuation without a new-attem
  if(url.pathname.endsWith('/jobs'))return route.fulfill({json:jobs});if(url.pathname.endsWith('/edits'))return route.fulfill({json:[]});return route.fulfill({json:job||{units:[]}});
  });
  for(const [i,b]of fixture.brands.entries()){
-  await page.goto(fixture.url+'?brand='+b.id+'#project/'+jobs[i].id);await page.locator('[data-action=restart-project]').first().click();await page.getByRole('button',{name:'Resume interrupted work',exact:true}).click();await page.waitForFunction(()=>!document.querySelector('[data-action=resume-work]'));
+  await page.goto(fixture.url+'?brand='+b.id+'#project/'+jobs[i].id);await page.locator('[data-action=restart-project]').first().click();await page.getByRole('button',{name:'Resume interrupted work',exact:true}).click();/* QA 30 Nov 2026 (DEF-355): Resume asks for confirmation first. */await page.getByRole('button',{name:'Confirm and resume',exact:true}).click();await page.waitForFunction(()=>!document.querySelector('[data-action=resume-work],[data-action=confirm-resume-work]'));
   assert(page.url().includes(jobs[i].id));
  }
  legacy=true;jobs[0].status='failed';await page.goto(fixture.url+'?brand='+fixture.brands[0].id+'#project/'+jobs[0].id);await page.locator('[data-action=restart-project]').first().click();await page.getByRole('button',{name:'Start another paid attempt',exact:true}).waitFor();
