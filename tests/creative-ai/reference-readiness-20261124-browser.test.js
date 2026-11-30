@@ -30,21 +30,21 @@ test('a brief with an attached picture passes the real readiness check, as "Not 
   await page.locator('#briefForm').waitFor();
   const estimate=page.locator('#briefInlineEstimate');
   // Without a picture the brief is ready (the baseline the fix must keep).
-  await page.waitForFunction(()=>/Paid AI generation starts/.test(document.querySelector('#briefInlineEstimate')?.textContent||'')||/Error CA-/.test(document.querySelector('#briefInlineEstimate')?.textContent||''));
-  assert.doesNotMatch(await estimate.innerText(),/Error CA-/,'the brief without a picture is ready');
+  await page.waitForFunction(()=>/Paid AI generation starts/.test(document.querySelector('#briefInlineEstimate')?.textContent||'')||/Error CA-|Support reference: CA-/.test(document.querySelector('#briefInlineEstimate')?.textContent||''));
+  assert.doesNotMatch(await estimate.innerText(),/Error CA-|Support reference: CA-/,'the brief without a picture is ready');
   // Poonam's case: the picture added and left as "Not a design reference".
   const chooser=page.waitForEvent('filechooser');await page.locator('[data-action=add-reference]').first().click();await (await chooser).setFiles(file);
   await page.locator('[data-reference-use]').waitFor();
-  await page.waitForFunction(()=>/Not used in the design|Error CA-/.test(document.querySelector('#briefInlineEstimate')?.textContent||''));
+  await page.waitForFunction(()=>/Not used in the design|Error CA-|Support reference: CA-/.test(document.querySelector('#briefInlineEstimate')?.textContent||''));
   const unused=await estimate.innerText();
-  assert.doesNotMatch(unused,/recognisable reason|Error CA-/,'the attached picture no longer blocks the brief');
+  assert.doesNotMatch(unused,/recognisable reason|Error CA-|Support reference: CA-/,'the attached picture no longer blocks the brief');
   assert.match(unused,/Not used in the design: “ee3957a63c0faa8cd0de00bf713aa1eb\.jpg” \(set to “Not a design reference”\)/);assert.match(unused,/Paid AI generation starts/);
   assert.equal(await page.locator('[data-action=brief-create]').isDisabled(),false,'Create is available');
   // The same picture as the design reference.
   const before=sent.length;await page.locator('[data-reference-use]').selectOption('look');
-  await page.waitForFunction(()=>{const t=document.querySelector('#briefInlineEstimate')?.textContent||'';return !/Not used in the design/.test(t)&&/Paid AI generation starts|Error CA-/.test(t);});
+  await page.waitForFunction(()=>{const t=document.querySelector('#briefInlineEstimate')?.textContent||'';return !/Not used in the design/.test(t)&&/Paid AI generation starts|Error CA-|Support reference: CA-/.test(t);});
   const used=await estimate.innerText();
-  assert.doesNotMatch(used,/Error CA-|Not used in the design/,'the design reference passes readiness');assert.match(used,/Paid AI generation starts/);
+  assert.doesNotMatch(used,/Error CA-|Support reference: CA-|Not used in the design/,'the design reference passes readiness');assert.match(used,/Paid AI generation starts/);
   const last=sent.at(-1);assert.ok(sent.length>before);assert.equal(last.creativeReference.name,'ee3957a63c0faa8cd0de00bf713aa1eb.jpg');assert.deepEqual(last.creativeReference.use,['look']);assert.match(last.creativeReference.imageData,/^data:image\/jpeg;base64,/);
   await page.close();
  }

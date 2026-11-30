@@ -904,6 +904,9 @@ default:return frame(14,9,36,38)} }
     if(reason&&short)return d.focus==='collection'?'Choose one product to create images. A collection saves a planning brief.':'Choose a product to create images. Brand only saves a planning brief.';
     return reason?reason+' You can still save this as a planning brief.':'This selection is a planning brief. Image creation is not available for it yet.';
   }
+  // Offer dates (QA 30 Nov 2026, DEF-197): "2030-02-30" passed because Date.parse rolls it on to 2 March. A date is
+  // accepted only when its year, month and day come back unchanged.
+  function dateProblem(value){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(value||''));if(!m)return 'Enter a valid date.';const [y,mo,da]=m.slice(1).map(Number),t=new Date(Date.UTC(y,mo-1,da));return t.getUTCFullYear()===y&&t.getUTCMonth()===mo-1&&t.getUTCDate()===da?'':'Enter a real calendar date. '+value+' does not exist.';}
   function validateBrief(d,context={}){
     const errors=validate(d),products=context.products||[];
     if(d.briefDocuments&&(!Array.isArray(d.briefDocuments)||d.briefDocuments.length>20||d.briefDocuments.reduce((n,x)=>n+String(x?.text||'').length,0)>100000))errors.briefDocuments='Use up to 20 documents and 100,000 text characters in total.';
@@ -925,7 +928,7 @@ default:return frame(14,9,36,38)} }
       if(values.promotionMode==='Yes'&&values.offerValidity!=='Ongoing — no end date'&&values.offerStart&&values.offerEnd&&values.offerEnd<values.offerStart)errors[key]='Offer end date must come after the start date.';
       const requirements=staticRecipeForOutput(o,d)?.fields||[];
       for(const [name,label,type,options] of requirements){if(['pdpDestination','templateMode','responsiveMode','specBasis','promotionMode','offerValidity','contactMode','contactType'].includes(name)&&values[name]&&!options.includes(values[name]))errors['static-'+o.id+'-'+name]='Choose '+label.toLowerCase()+'.';}
-      if(values.promotionMode==='Yes')for(const name of ['offerStart',...(values.offerValidity==='Date range'?['offerEnd']:[])])if(values[name]&&(!/^\d{4}-\d{2}-\d{2}$/.test(values[name])||!Number.isFinite(Date.parse(values[name]))))errors['static-'+o.id+'-'+name]='Enter a valid date.';
+      if(values.promotionMode==='Yes')for(const name of ['offerStart',...(values.offerValidity==='Date range'?['offerEnd']:[])])if(values[name]&&dateProblem(values[name]))errors['static-'+o.id+'-'+name]=dateProblem(values[name]);
       for(const [name,,type] of staticRecipeForOutput(o,d)?.fields||[]){if(!values[name])continue;if(type==='url'){try{const url=new URL(values[name]);if(!['https:','http:'].includes(url.protocol))throw Error();}catch{errors[key]='Use a complete http:// or https:// destination URL.';}}if(type==='number'&&(!Number.isFinite(Number(values[name]))||Number(values[name])<=0))errors[key]='Physical dimensions must be positive numbers.';}
       if(staticParts(o).some(p=>!Number.isInteger(Number(p.width))||!Number.isInteger(Number(p.height))||Number(p.width)<64||Number(p.height)<64||Number(p.width)>8192||Number(p.height)>8192))errors[key]='Item dimensions must be whole pixels between 64 and 8192.';
     }
@@ -946,7 +949,9 @@ default:return frame(14,9,36,38)} }
       if(f.id===9&&(!Number.isInteger(o.slides)||o.slides<2||o.slides>12)) errors['output-'+o.id]='Choose between 2 and 12 slides for this preview.';
       if(f.kind==='video'&&(!Number.isFinite(o.duration)||o.duration<1||o.duration>600)) errors['output-'+o.id]='Use a duration between 1 and 600 seconds for this preview.';
     }
-    if(d.details?.offerStart&&d.details?.offerEnd&&d.details.offerEnd<d.details.offerStart)errors.offerEnd='End date must come after the start date.';
+    // QA 30 Nov 2026 (DEF-197): the campaign offer dates are real calendar dates too.
+    for(const name of ['offerStart','offerEnd'])if(d.details?.[name]&&dateProblem(d.details[name]))errors[name]=dateProblem(d.details[name]);
+    if(!errors.offerStart&&!errors.offerEnd&&d.details?.offerStart&&d.details?.offerEnd&&d.details.offerEnd<d.details.offerStart)errors.offerEnd='End date must come after the start date.';
     return errors;
   }
   function requiredDetails(d) {return [...new Set((d.outputs||[]).flatMap(o=>features.find(f=>f.id===o.featureId)?.fields||[]))].filter(k=>fields[k]);}
@@ -959,11 +964,37 @@ default:return frame(14,9,36,38)} }
   // never shown as delivered. People to scale sits with Looks real.
   // Brand look (client creative direction v1, 25 Nov 2026): background colours, the planned room or limbo scene and casting;
   // breathing space sits with Layout.
-  const DELIVERY_GROUPS=[['Words',c=>/^copy-|^campaign-copy$/.test(c.id)],['Product',c=>/^product(-|$)/.test(c.id)||['extra-products','label-wording'].includes(c.id)],['Logo',c=>/^logo/.test(c.id)],['Looks real',c=>['physical-realism','people-scale'].includes(c.id)],['Brand look',c=>['background-colour','scene-type','people-casting'].includes(c.id)],['Layout',c=>/layout|^structure$|^placement-|^breathing-space$/.test(c.id)]];
-  function deliveryRows(checks){
+  // Every check has a row (QA 30 Nov 2026, DEF-112/DEF-113, Neha approved): text size, slot purpose, set rules, pointers,
+  // the copied-room check and the brand rules were in no row, so 27 of 273 saved images read "Delivered" everywhere
+  // while their status said "Check before using"; a failed brand logo rule (brand-req-logo-*) left "Logo: Delivered".
+  // Each check goes to the first row that matches it; anything not named here is "Other checks", shown when it is not
+  // clean. Logo placement rules sit with Logo, the copied product-photo room with Brand look.
+  const LOGO_CHECK=id=>/^logo/.test(id)||/^brand-[a-z0-9-]*(?:logo|identity-mark)/.test(id)||/^placement-placement-logo-/.test(id);
+  const DELIVERY_GROUPS=[['Words',c=>/^copy-|^campaign-copy$/.test(c.id)],['Product',c=>/^product(-|$)/.test(c.id)||['extra-products','label-wording'].includes(c.id)],['Logo',c=>LOGO_CHECK(c.id)],['Looks real',c=>['physical-realism','people-scale'].includes(c.id)],['Brand look',c=>['background-colour','scene-type','people-casting','reference-backdrop'].includes(c.id)],['Layout',c=>/layout|^structure$|^placement-|^breathing-space$|^pointers$|^slot-purpose$|^set-rules$/.test(c.id)],['Readable text',c=>['text-size','story-safe-zone'].includes(c.id)],['Brand rules',c=>/^brand-/.test(c.id)],['Other checks',()=>true]];
+  // DEF-054 (page side, 30 Nov 2026): a review made where the server has no text reader records
+  // visualReview.textReader={available:false,…}; its text size, spelling and story safe zone were never measured, so the
+  // panel says so instead of looking clean. Reviews without the field (older jobs) are shown as before.
+  const TEXT_READER_NAMES={'text-size':'text size','copy-spelling':'spelling','story-safe-zone':'story safe zone','label-close-up':'label close-up'};
+  function deliveryRows(checks,{textReader}={}){
     if(!Array.isArray(checks)||!checks.length)return [];
-    return DELIVERY_GROUPS.map(([name,match])=>{const own=checks.filter(c=>c&&match(c));if(!own.length)return null;const bad=own.find(c=>c.result==='clear_mismatch'),unsure=own.some(c=>c.result==='unable_to_verify');return {name,state:bad?'check':unsure?'unsure':'ok',note:bad?.evidence||''};}).filter(Boolean);
+    const own=new Map(DELIVERY_GROUPS.map(([name])=>[name,[]]));
+    // Group C lists the text checks it could not run as "unable to verify"; with no text reader they are shown once, in
+    // the "not measured" row, instead of turning Words or Readable text into "Not sure".
+    const notRun=new Set(textReader?.available===false&&Array.isArray(textReader.skipped)?textReader.skipped:[]);
+    for(const c of checks){if(!c||typeof c.id!=='string'||(notRun.has(c.id)&&c.result==='unable_to_verify'))continue;const group=DELIVERY_GROUPS.find(([,match])=>match(c));own.get(group[0]).push(c);}
+    const rows=DELIVERY_GROUPS.map(([name])=>{const list=own.get(name);if(!list.length)return null;const bad=list.find(c=>c.result==='clear_mismatch'),unsure=list.some(c=>c.result==='unable_to_verify');const state=bad?'check':unsure?'unsure':'ok';if(name==='Other checks'&&state==='ok')return null;return {name,state,note:bad?.evidence||''};}).filter(Boolean);
+    if(textReader?.available===false){
+      const named=[...new Set((Array.isArray(textReader.skipped)?textReader.skipped:[]).map(id=>TEXT_READER_NAMES[id]).filter(Boolean))];
+      const list=named.length?named.slice(0,-1).join(', ')+(named.length>1?' and ':'')+named.at(-1):'text size, spelling and the story safe zone';
+      const unmeasured={name:'Readable text',state:'unmeasured',label:'Text not measured on this server',note:list.charAt(0).toUpperCase()+list.slice(1)+' could not be measured here. Check them by eye before using.'};
+      const i=rows.findIndex(r=>r.name==='Readable text');
+      if(i<0){const after=rows.findIndex(r=>['Brand rules','Other checks'].includes(r.name));rows.splice(after<0?rows.length:after,0,unmeasured);}else if(rows[i].state!=='check')rows[i]=unmeasured;
+    }
+    return rows;
   }
+  // The one-line ask above the brief (QA 30 Nov 2026, DEF-357): the first sentence, ending at a full stop, ! or ? that is
+  // followed by a space or the end, so "Airboost 6.8" is never cut at "6.".
+  function briefAsk(text){const t=String(text||'').trim();if(!t)return '';return (t.match(/^[^\n]{8,180}?[.!?](?=\s|$)/)?.[0]||t.split('\n')[0].slice(0,160)).trim();}
   const queuedNote='Waiting for a free slot. Other designs are being made first; this one continues by itself.';
   function creationSubstage(p){if(p.status==='queued'&&p.stage!=='recovering')return 'Waiting for a free slot';const stages=p.activeStages?.length?p.activeStages:[p.stage||p.progress?.stage||p.status];if(stages.some(s=>['generation','statics'].includes(s)))return 'Generating images';if(stages.some(s=>['review','quality'].includes(s)))return 'Checking images';if(stages.some(s=>['queued','preparing','brand','research','guardian','strategy','concepts','pdp-plan','collection-plan','copy','art','reconciliation'].includes(s)))return 'Planning';return '';}
   function isCorrecting(project){
@@ -1782,5 +1813,5 @@ default:return frame(14,9,36,38)} }
     if(!d||d.objective!=='Purchase'||d.messageType==='Offer / price / EMI'||String(d.mandatoryInfo||'').trim())return false;
     return !(d.outputs||[]).some(o=>{const v=o?.staticValues||{};return ['offer','offerText','price','emi'].some(k=>String(v[k]||'').trim());});
   }
-  return {deliveryRows,briefDetails,queuedNote,focusUnsupported,planningBriefNote,offerSuggested,briefPaperSize,applyBriefPaperSize,briefSizeMismatch,displayBannerSizes,displayBannerSets,displayBannerSetNames,displayBanners,displayBannerSlots,displayBannerSummary,displayBannerRows,displayBannerNotes,aplusPageTypes,aplusSlots,aplusSummary,aplusPage,aplusPresetName,aplusNotes,aplusModuleRows,technologyPattern,technologyExclusion,technologyFeatures,applyTechnologyDefault,resultNotes,messageTypes,assetDivisions,assetCatalogue,assetCard,assetCardOutput,startAssetDraft,draftFromReading,productNameCheck,readingBriefName,defaultVariant,openReadingQuestions,resolveReadingQuestion,backupModelNote,assetPlatformNote,assetPlatformNotes,applyMessageType,syncMessageTypeOffer,campaignValidation,campaignGenerationSupported,selectBriefProduct,toolFormats,communicationParts,communicationText,syncCommunicationGoal,autofillSignature,draftAutosaveReady,searchExplanation,browserTitle,projectTitle,projectFormatLabel,projectBriefFocus,nextProjectName,disambiguateProjectNames,shortProductName,briefUnderstanding,useBriefAsset,assetValues,responsiveSlots,assetRequirementSummary,requirementSnapshot,confirmRequirements,confirmationCurrent,fieldProvenance,briefAutofillCandidates,applyBriefAutofill,protectBriefField,undoBriefAutofill,intakeOptions,creativeCount,requiredAssetFields,productRtbs,selectedProductRtbs,rtbItems,suppliedRtbOptions,intakeContext,intakeProgress,catalogueVisuals,retailPrintPresets,retailEntries,retailSizes,retailEntry,applyRetailPreset,applyStaticChange,retailRecipe,retailProfile,pushDestinations,pushPresets,pushImage,applyPushPreset,pushPreview,rcsPresets,rcsImage,rcsCount,rcsPreview,applyRcsPreset,emailPresets,emailImage,applyEmailPreset,amazonTemplates,amazonImageSlots,amazonImageTemplate,staticRecipeForOutput,applyAmazonPreset,assetCollections,collectionPages,pdpSlots,jobProgress,createProgressPoller,navigation,composerStorage,activeWork,sameDownloadSelection,completeSet,carouselDownload,generationProfile,formatPreviews,staticRecipe,staticParts,featureCoverage,validateBrief,workspaces,workspaceFor,startDraft,assetPlan,planIssues,organization,creativeKey,searchMatch,journeys,reviewSummary,feedbackKey,groups,features,fields,formats,languages,uid,clone,newDraft,output,validate,requiredDetails,units,status,designCheck,projectStatusMatches,projectProductName,projectProductId,outputsBadge,refreshFailurePlan,safeAsset,normalizeJob,storage};
+  return {deliveryRows,briefAsk,dateProblem,briefDetails,queuedNote,focusUnsupported,planningBriefNote,offerSuggested,briefPaperSize,applyBriefPaperSize,briefSizeMismatch,displayBannerSizes,displayBannerSets,displayBannerSetNames,displayBanners,displayBannerSlots,displayBannerSummary,displayBannerRows,displayBannerNotes,aplusPageTypes,aplusSlots,aplusSummary,aplusPage,aplusPresetName,aplusNotes,aplusModuleRows,technologyPattern,technologyExclusion,technologyFeatures,applyTechnologyDefault,resultNotes,messageTypes,assetDivisions,assetCatalogue,assetCard,assetCardOutput,startAssetDraft,draftFromReading,productNameCheck,readingBriefName,defaultVariant,openReadingQuestions,resolveReadingQuestion,backupModelNote,assetPlatformNote,assetPlatformNotes,applyMessageType,syncMessageTypeOffer,campaignValidation,campaignGenerationSupported,selectBriefProduct,toolFormats,communicationParts,communicationText,syncCommunicationGoal,autofillSignature,draftAutosaveReady,searchExplanation,browserTitle,projectTitle,projectFormatLabel,projectBriefFocus,nextProjectName,disambiguateProjectNames,shortProductName,briefUnderstanding,useBriefAsset,assetValues,responsiveSlots,assetRequirementSummary,requirementSnapshot,confirmRequirements,confirmationCurrent,fieldProvenance,briefAutofillCandidates,applyBriefAutofill,protectBriefField,undoBriefAutofill,intakeOptions,creativeCount,requiredAssetFields,productRtbs,selectedProductRtbs,rtbItems,suppliedRtbOptions,intakeContext,intakeProgress,catalogueVisuals,retailPrintPresets,retailEntries,retailSizes,retailEntry,applyRetailPreset,applyStaticChange,retailRecipe,retailProfile,pushDestinations,pushPresets,pushImage,applyPushPreset,pushPreview,rcsPresets,rcsImage,rcsCount,rcsPreview,applyRcsPreset,emailPresets,emailImage,applyEmailPreset,amazonTemplates,amazonImageSlots,amazonImageTemplate,staticRecipeForOutput,applyAmazonPreset,assetCollections,collectionPages,pdpSlots,jobProgress,createProgressPoller,navigation,composerStorage,activeWork,sameDownloadSelection,completeSet,carouselDownload,generationProfile,formatPreviews,staticRecipe,staticParts,featureCoverage,validateBrief,workspaces,workspaceFor,startDraft,assetPlan,planIssues,organization,creativeKey,searchMatch,journeys,reviewSummary,feedbackKey,groups,features,fields,formats,languages,uid,clone,newDraft,output,validate,requiredDetails,units,status,designCheck,projectStatusMatches,projectProductName,projectProductId,outputsBadge,refreshFailurePlan,safeAsset,normalizeJob,storage};
 });

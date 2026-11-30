@@ -36,6 +36,12 @@ window.StudioData = (() => {
     catch(e){if(signal?.aborted)return;job.designDetailsError='Saved design details could not load.';}
   }
   const fingerprints=new Map(),cache=new Map(),workspaces=new Map(),workspaceLoads=new Map(),projectLoads=new Map();
+  // Who started each project (QA 30 Nov 2026, DEF-183): the list sends it as `madeBy`, the project view
+  // (GET jobs/:id) sends none. It is remembered per brand and project, and put back on every fresh read, so view-only
+  // mode for a teammate's project survives live updates and cache clears. A project's creator never changes.
+  const creators=new Map();
+  function creator(brandId,id,from){const key=brandId+':'+id,by=from?.madeBy||from?.submittedBy;if(by?.id)creators.set(key,{id:by.id,name:by.name||by.username||'A teammate'});return creators.get(key)||null;}
+  function withCreator(job,brandId,from){const kept=()=>workspaces.get(brandId)?.value?.[0]?.value?.projects?.find(p=>p?.id===job.id);const by=creator(brandId,job.id,job)||creator(brandId,job.id,from)||creator(brandId,job.id,kept());if(by&&!job.madeBy)job.madeBy=by;return job;}
   let version=0;
   // Clicks re-read nothing new (23 Nov 2026, live speed check: opening a project made 3 requests and a design 4, every
   // time, even right after the list had loaded it). A finished project that the server confirmed in the last minute
@@ -119,7 +125,7 @@ window.StudioData = (() => {
       projectLoads.set(brandId,{version,promise});return promise;
     },
     async loadProjects(brandId,fresh=false,options={}){
-      const started=version,all=await get('jobs?brandId='+encodeURIComponent(brandId)),stamp=j=>String(j.updatedAt||j.createdAt||''),jobs=all.filter(j=>j.brandId===brandId).sort((a,b)=>stamp(b).localeCompare(stamp(a)));
+      const started=version,all=await get('jobs?brandId='+encodeURIComponent(brandId)),stamp=j=>String(j.updatedAt||j.createdAt||''),jobs=all.filter(j=>j.brandId===brandId).sort((a,b)=>stamp(b).localeCompare(stamp(a)));for(const j of jobs)creator(brandId,j.id,j);
       const changed=jobs.filter(j=>{const key=brandId+':'+j.id,previous=cache.get(key);return !(j.freshness&&fingerprints.get(key)===j.freshness&&previous&&!previous.editLookupFailed);});
       const fetched=new Map();
       for(let i=0;i<changed.length;i+=100){const ids=changed.slice(i,i+100).map(j=>j.id);let bulk=null;
@@ -129,7 +135,7 @@ window.StudioData = (() => {
       const projects=jobs.map(j=>{const key=brandId+':'+j.id,v=fetched.get(j.id);
         if(!v){const previous=cache.get(key);if(previous&&started===version)confirm(key);return previous||{...j,brandId,local:false,name:'Project temporarily unavailable',updatedAt:j.createdAt,results:[],loadError:'This project could not load.',status:'unavailable'};}
         if(v.loadError)return {...j,...v,brandId,local:false,name:'Project temporarily unavailable',results:[],status:'unavailable'};
-        const {edits,editLookupFailed,...view}=v,job=StudioModel.normalizeJob(view,brandId);
+        const {edits,editLookupFailed,...view}=v,job=withCreator(StudioModel.normalizeJob(view,brandId),brandId,j);
         if(Array.isArray(edits)){job.results=job.results.map(r=>({...r,latestEdit:edits.find(e=>e.route===r.route&&e.placementId===r.placementId&&(!e.sourceImageUrl||e.sourceImageUrl===r.imageUrl))||null}));job.updatedAt=[job.updatedAt,...edits.map(e=>e.updatedAt)].filter(Boolean).sort().at(-1);}else job.editLookupFailed=true;
         const previous=cache.get(key);if(previous?.designDetails&&!job.designDetails)job.designDetails=previous.designDetails;
         if(started===version){cache.set(key,job);confirm(key);if(j.freshness)fingerprints.set(key,j.freshness);}return job;});
@@ -138,7 +144,7 @@ window.StudioData = (() => {
       return result;
     },
     async projectsOneByOne(brandId,fresh=false,{onPartial}={}){
-      const started=version,all=await get('jobs'),stamp=j=>String(j.updatedAt||j.createdAt||''),jobs=all.filter(j=>j.brandId===brandId).sort((a,b)=>stamp(b).localeCompare(stamp(a)));
+      const started=version,all=await get('jobs'),stamp=j=>String(j.updatedAt||j.createdAt||''),jobs=all.filter(j=>j.brandId===brandId).sort((a,b)=>stamp(b).localeCompare(stamp(a)));for(const j of jobs)creator(brandId,j.id,j);
       const FIRST=Math.min(12,jobs.length),done=new Array(jobs.length);let firstDone=0,partialSent=false;
       const values=await mapLimit(jobs,async j=>{const i=jobs.indexOf(j);try{const key=brandId+':'+j.id,previous=cache.get(key),unchanged=j.freshness&&fingerprints.get(key)===j.freshness&&previous&&!previous.editLookupFailed&&!previous.designDetailsError;const project=await this.project(j.id,brandId,(fresh||!!j.freshness)&&!unchanged,{details:false});if(started===version&&j.freshness)fingerprints.set(key,j.freshness);done[i]=project;return project;}
         finally{if(i<FIRST)firstDone++;if(!partialSent&&firstDone===FIRST&&FIRST<jobs.length&&onPartial&&started===version){partialSent=true;try{onPartial({projects:done.filter(Boolean),errors:[],partial:{loaded:done.filter(Boolean).length,total:jobs.length}});}catch{}}}},8);
@@ -153,7 +159,7 @@ window.StudioData = (() => {
     // read no longer fetches them (23 Nov 2026); details() still reads them on request.
     async project(id,brandId,fresh=false,{details=false}={}){
       const k=brandId+':'+id,started=version;if(!fresh&&cache.has(k))return cache.get(k);
-      const job=StudioModel.normalizeJob(await get('jobs/'+encodeURIComponent(id)),brandId);
+      const job=withCreator(StudioModel.normalizeJob(await get('jobs/'+encodeURIComponent(id)),brandId),brandId,cache.get(k));
       const detailsReady=details?designDetails(job,id):Promise.resolve();
       try{const edits=await get('jobs/'+encodeURIComponent(id)+'/edits');if(!Array.isArray(edits))throw Error('Invalid saved edits');job.results=job.results.map(r=>({...r,latestEdit:edits.find(e=>e.route===r.route&&e.placementId===r.placementId&&(!e.sourceImageUrl||e.sourceImageUrl===r.imageUrl))||null}));job.updatedAt=[job.updatedAt,...edits.map(e=>e.updatedAt)].filter(Boolean).sort().at(-1);}catch{job.editLookupFailed=true;}
       await detailsReady;if(started===version){cache.set(k,job);confirm(k);}return job;
@@ -161,11 +167,13 @@ window.StudioData = (() => {
     async details(id,brandId){await this.project(id,brandId);return get('jobs/'+encodeURIComponent(id)+'/details');},
     async progress(id,brandId,signal,{force=false}={}){
       const started=version,key=brandId+':'+id;if(!force&&settled(key))return cache.get(key);
-      const job=StudioModel.normalizeJob(await get('jobs/'+encodeURIComponent(id),{signal}),brandId);
+      const job=withCreator(StudioModel.normalizeJob(await get('jobs/'+encodeURIComponent(id),{signal}),brandId),brandId,cache.get(key));
       if(!['queued','preparing','running'].includes(job.status))try{const edits=await get('jobs/'+encodeURIComponent(id)+'/edits',{signal});if(!Array.isArray(edits))throw Error('Invalid saved edits');job.results=job.results.map(r=>({...r,latestEdit:edits.find(e=>e.route===r.route&&e.placementId===r.placementId&&(!e.sourceImageUrl||e.sourceImageUrl===r.imageUrl))||null}));job.updatedAt=[job.updatedAt,...edits.map(e=>e.updatedAt)].filter(Boolean).sort().at(-1);}catch(e){if(signal?.aborted)throw e;job.editLookupFailed=true;}
       if(started===version&&!signal?.aborted){cache.set(key,job);confirm(key);const saved=workspaces.get(brandId);if(saved)saved.value[0].value.projects=saved.value[0].value.projects.map(p=>p.id===id?job:p);}
       return job;
     },
+    // A lean design's saved versions, "original" first (GET …/ai-edits, as the image editor reads them).
+    aiEditVersions:(id,{route,placementId,brandId})=>get('jobs/'+encodeURIComponent(id)+'/ai-edits?'+new URLSearchParams({route,placementId,brandId})),
     resumePdp:id=>post('jobs/'+encodeURIComponent(id)+'/pdp/resume',{}),
     componentRepairPlan:(id,scope)=>get('jobs/'+encodeURIComponent(id)+'/component-recovery?route='+encodeURIComponent(scope.route)+'&placementId='+encodeURIComponent(scope.placementId)),
     componentRepair:(id,input)=>post('jobs/'+encodeURIComponent(id)+'/component-recovery',input),

@@ -133,7 +133,13 @@
   if(/schema repair|agent output|token limit|provider error/i.test(text))return 'This check could not be completed. Retry or ask your workspace administrator for help.';
   return text.replace(/\bOCR\b/g,'text check').replace(/\braster\b/gi,'image').replace(/\blayer conversion\b/gi,'preparation for editing').replace(/\bFinal asset\b/g,'Creative');
  }
- function clientError(error,context='action'){const text=clientErrorMessage(error,context);const suffix=typeof error==='string'?error.match(/Error (CA-\d{3})(?: · Reference (CAI-[A-F0-9]{12}))?/):null;if(suffix)return text+' Error '+suffix[1]+(suffix[2]?' · Reference '+suffix[2]:'');return /^CA-\d{3}$/.test(error?.clientCode||'')?text+' Error '+error.clientCode+(error.reference?' · Reference '+error.reference:''):text;}
+ // Error references (QA 30 Nov 2026, DEF-085): "… Error CA-101 · Reference CAI-…" read as the failure itself (Poonam,
+ // 24 Nov). The plain sentence comes first; the code follows as a support reference that the page draws small
+ // (errorHtml). Messages saved with the old wording are read and shown the new way, with one reference only.
+ const REFERENCE=/\s*(?:Error (CA-\d{3})(?: · Reference (CAI-[A-F0-9]{12}))?|\(?Support reference: (CA-\d{3})(?: · (CAI-[A-F0-9]{12}))?\.?\)?)\s*$/;
+ function reference(code,ref){return 'Support reference: '+code+(ref?' · '+ref:'');}
+ function clientError(error,context='action'){const raw=typeof error==='string'?error:null,suffix=raw?raw.match(REFERENCE):null;const text=clientErrorMessage(suffix?raw.slice(0,suffix.index):error,context).replace(REFERENCE,'');if(suffix)return text+' '+reference(suffix[1]||suffix[3],suffix[2]||suffix[4]);return /^CA-\d{3}$/.test(error?.clientCode||'')?text+' '+reference(error.clientCode,error.reference):text;}
+ function errorHtml(value){const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const text=String(value??''),m=text.match(/\s*(Support reference: CA-\d{3}(?: · CAI-[A-F0-9]{12})?)\s*$/);return m?esc(text.slice(0,m.index))+' <small class="error-reference">'+esc(m[1])+'</small>':esc(text);}
  const TECHNICAL=/\b(?:creative|brand|product|resp)_[a-z0-9_-]{8,}|\b(?:creative|brand|product|asset)-[a-f0-9-]{16,}|schema|token.?limit|provider|agent output|GPT[- ]|Gemini|ECONN|ENOENT|fetch failed|Failed to fetch|TypeError|SyntaxError|JSON|stack trace|HTTP \d|Request failed \(|<html|\/Users\/|\bat \w+ \(/i;
  // Programming failures that can reach a 400 answer without a code; never shown as a brief correction.
  const INTERNAL=/Cannot read propert|is not (?:a function|defined|iterable|a constructor)|\bundefined\b|\bnull\b|Unexpected token|Maximum call stack|EACCES|EISDIR|\/app\/|\.js\b/i;
@@ -197,5 +203,5 @@
  }
  return {layout,units,union};
  })();
- return {heuristicIssues,marginIssue,mount,capture,validate,measure,family,snap,align,downloadName,optionLabel,reviewNotes,clientText,clientError,arrange,elementIcons};
+ return {heuristicIssues,marginIssue,mount,capture,validate,measure,family,snap,align,downloadName,optionLabel,reviewNotes,clientText,clientError,errorHtml,arrange,elementIcons};
 });

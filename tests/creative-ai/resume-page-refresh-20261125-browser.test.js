@@ -24,6 +24,8 @@ test('both brands: after Resume or Continue anyway the project page shows the ru
    await page.getByText('Creation stopped before a design was saved').waitFor();
    await page.locator('[data-action=restart-project]').first().click();
    await page.getByRole('button',{name:job.mode==='resume'?'Resume interrupted work':'Continue anyway',exact:true}).click();
+   // QA 30 Nov 2026 (DEF-355): Resume asks for confirmation before anything paid is sent.
+   if(job.mode==='resume')await page.getByRole('button',{name:'Confirm and resume',exact:true}).click();
    // The stopped panel goes away without a reload, and the running job is read again by the live updates.
    await page.waitForFunction(()=>!document.querySelector('.project-recovery'),null,{timeout:8000}).catch(()=>{});
    assert.equal(await page.locator('.project-recovery').count(),0,job.id+': the page still shows "Creation stopped" after '+job.mode);
