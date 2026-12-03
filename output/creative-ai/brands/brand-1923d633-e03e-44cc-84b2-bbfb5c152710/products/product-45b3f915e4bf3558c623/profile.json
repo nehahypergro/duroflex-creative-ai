@@ -1651,7 +1651,7 @@
     "pageUrl": "https://www.duroflexworld.com/products/duropedic-airboost-68-adjustable-firmness-mattress?_gl=1*20p93k*_up*MQ..*_gs*MQ..",
     "snapshot": "snapshot-1792609769891-291d6d",
     "identityStatus": "matched",
-    "identityNote": "Selected page title and exact saved variant record match Duropedic Airboost 6.8 Arctic Ice and the Queen option. The page metadata SKU reflects a different default size; it does not override the selected catalogue record. Differently marked images remain references.",
+    "identityNote": "The selected catalogue record agrees with the requested Airboost 6.8 Arctic Ice mattress and Queen option. The page metadata SKU shows a different default dimension; that does not override the selected record. Product artwork includes an “Arctic Ice Pro” heading.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -1676,7 +1676,7 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "Selected variant: Queen / 72 x 60 (183 cm x 152 cm) / 8 (20.3 cm).",
+        "text": "Selected option: Queen / 72 x 60 (183 cm x 152 cm) / 8 (20.3 cm).",
         "status": "unverified",
         "sourceIds": [
           "source-selected-product"
@@ -1686,7 +1686,7 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "Airboost is Duroflex's proprietary open-matrix mattress technology made from over one lakh independently responsive fibres, designed to improve airflow, movement response and postural support.",
+        "text": "Airboost is Duroflex's proprietary open-matrix mattress technology made from over one lakh independently responsive fibres.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1696,7 +1696,7 @@
       {
         "id": "sku-fact-4",
         "kind": "product",
-        "text": "This Airboost mattress features a reversible latex topper with firm support on one side and medium firm on the other.",
+        "text": "The product title states Airknit fibres with latex.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1706,7 +1706,7 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "The mattress features a 6-inch Airboost layer combined with latex.",
+        "text": "The Airboost mattress features a reversible latex topper with firm support on one side and medium firm on the other.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1716,7 +1716,7 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "The zipper cover is machine washable but softer wash settings should be used to increase durability.",
+        "text": "The mattress features a 6-inch Airboost layer combined with latex for responsive support, superior breathability, and pressure relief while keeping you cool throughout the night.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1726,7 +1726,17 @@
       {
         "id": "sku-fact-7",
         "kind": "product",
-        "text": "Its duo comfort flippable topper lets you choose between a firmer or medium-firm feel, while the Arctic Ice cooling fabric and the open-cell 3D matrix create a breathable, fresher sleep surface throughout the year.",
+        "text": "The zipper cover is machine washable but softer wash settings should be used to increase durability.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-8",
+        "kind": "product",
+        "text": "This Airboost mattresses comes with a 100 day sleep trial period that allows you to experience the mattress at home before making a final decision",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1756,26 +1766,32 @@
       {
         "factId": "sku-fact-4",
         "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Duropedic Airboost 6.8 Arctic Ice Mattress | 1 lakh+ Airknit fibres with latex and adjustable firmness | 100 nights trial Airboost is Duroflex's proprietary open-matrix mattress technology made from over one lakh independently responsive fibres, designed to improve airflow, movement response and postural support."
+      },
+      {
+        "factId": "sku-fact-5",
+        "sourceId": "source-selected-product",
         "passageId": "source-selected-product-passage-15",
         "quote": "This Airboost mattress features a reversible latex topper with firm support on one side and medium firm on the other."
       },
       {
-        "factId": "sku-fact-5",
+        "factId": "sku-fact-6",
         "sourceId": "source-selected-product",
         "passageId": "source-selected-product-passage-19",
         "quote": "The mattress features a 6-inch Airboost layer combined with latex for responsive support, superior breathability, and pressure relief while keeping you cool throughout the night."
       },
       {
-        "factId": "sku-fact-6",
+        "factId": "sku-fact-7",
         "sourceId": "source-selected-product",
         "passageId": "source-selected-product-passage-21",
         "quote": "The zipper cover is machine washable but softer wash settings should be used to increase durability."
       },
       {
-        "factId": "sku-fact-7",
+        "factId": "sku-fact-8",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-159",
-        "quote": "Its duo comfort flippable topper lets you choose between a firmer or medium-firm feel, while the Arctic Ice cooling fabric and the open-cell 3D matrix create a breathable, fresher sleep surface throughout the year."
+        "passageId": "source-selected-product-passage-23",
+        "quote": "This Airboost mattresses comes with a 100 day sleep trial period that allows you to experience the mattress at home before making a final decision × 1 / 1 ❮ ❯ Benefits Reviews Compare FAQs Add To Cart Why airboost? 1 Lakh+ Airknit Fibres 3X Breathability 5-Zone support Air Up to 1,000 individually wrapped coils help cradle your body while also limiting motion transfer.  1 Lakh Touchpoints Up to 1,000 individually wrapped coils help cradle your body while also limiting motion transfer."
       },
       {
         "factId": "sku-selected-variant",
@@ -1785,6 +1801,6 @@
       }
     ],
     "collectedAt": "2026-10-21T19:09:29.891Z",
-    "jobId": "creative-7eadcda7-e3ef-49c6-93c0-8416d9f6cd76"
+    "jobId": "creative-29d53c73-59bf-4001-a57e-1c61ad621a6f"
   }
 }

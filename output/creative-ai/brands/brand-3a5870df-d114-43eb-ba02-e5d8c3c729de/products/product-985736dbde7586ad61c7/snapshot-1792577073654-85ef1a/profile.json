@@ -335,12 +335,22 @@
     "pageUrl": "https://mysleepyhead.com/products/sofa-bubbles-2-seater-sofa-fabric-canyon-rose",
     "snapshot": "snapshot-1792577073654-85ef1a",
     "identityStatus": "matched",
-    "identityNote": "The selected page title matches “Sofa Bubbles - 2 Seater Sofa (Fabric, Canyon Rose)”; the page shows Canyon Rose / 2 Seater. The default variant metadata does not establish another requested size or configuration.",
+    "identityNote": "Matched: the selected page title and requested name identify the Sofa Bubbles 2 Seater in Canyon Rose; the saved selected catalogue record identifies SKU SHBU2SSRS, variant Default Title. The page also labels the product Canyon Rose / 2 Seater.",
     "facts": [
+      {
+        "id": "sku-selected-variant",
+        "kind": "product",
+        "text": "The explicitly selected official product variant is Default Title; SKU SHBU2SSRS; variant ID 52485277941944. Exact saved options: Title: Default Title.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-variant-record"
+        ],
+        "essential": true
+      },
       {
         "id": "sku-fact-1",
         "kind": "product",
-        "text": "Sofa Bubbles is a fabric 2-seater sofa in Canyon Rose.",
+        "text": "Product: Sofa Bubbles – 2 Seater Sofa (Fabric, Canyon Rose).",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -350,7 +360,7 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "The sofa is made with polyester fabric described as soft and inviting.",
+        "text": "Upholstery is polyester fabric.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -360,7 +370,7 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "The product specifications list 360 GSM luxury-touch polyester fabric.",
+        "text": "The product information lists the material as Fabric.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -370,7 +380,7 @@
       {
         "id": "sku-fact-4",
         "kind": "product",
-        "text": "It has 6-inch ultra-plush foam for sink-in comfort.",
+        "text": "The sofa has 6-inch ultra-plush foam; the description associates it with sink-in comfort.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -380,7 +390,7 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "Sloped wooden legs elevate the sofa and make cleaning underneath easier.",
+        "text": "The sofa has sloped wooden legs, described as making it easier to clean underneath.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -390,8 +400,8 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "Listed dimensions are 153 cm long × 84 cm deep × 93.5 cm high.",
-        "status": "supported",
+        "text": "The product information lists dimensions as 153 cm × 84 cm × 93.5 cm; the page’s FAQ gives a conflicting length, so the dimensions are unresolved.",
+        "status": "unverified",
         "sourceIds": [
           "source-selected-product"
         ],
@@ -400,7 +410,7 @@
       {
         "id": "sku-fact-7",
         "kind": "product",
-        "text": "The sofa has a 3-year warranty.",
+        "text": "The product information states a 3 Years Conditional Warranty.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -418,7 +428,7 @@
       {
         "factId": "sku-fact-2",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-4",
+        "passageId": "source-selected-product-passage-16",
         "quote": "The luxury-touch polyester fabric feels soft and inviting, while the 6” ultra-plush foam gives you that sink-in comfort that makes standing up feel optional."
       },
       {
@@ -430,14 +440,14 @@
       {
         "factId": "sku-fact-4",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-4",
+        "passageId": "source-selected-product-passage-16",
         "quote": "The luxury-touch polyester fabric feels soft and inviting, while the 6” ultra-plush foam gives you that sink-in comfort that makes standing up feel optional."
       },
       {
         "factId": "sku-fact-5",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-23",
-        "quote": "Read more Product information Dimension 153cm x 84cm x 93.5cm (60.2\" x 33\" x 36.6\") Length 153cm (60.2\") Depth 84cm (33\") Height 93.5cm (36.6\") Material Fabric Size 2 Seater Item Weight 35.9kg Color Canyon Rose Model Sofa Bubbles Warranty 3 Years Conditional Warranty Assembly Required Yes, Provided by Sleepyhead Experts Additional Details Features 360 GSM luxury-touch polyester fabric 6” curated foam for ultra-plush seating Wooden sloped elevated legs for easy maintenance 3-year warranty for long-term peace of mind Benefits Feels soft, warm, and inviting."
+        "passageId": "source-selected-product-passage-17",
+        "quote": "The sloped wooden legs keep things light, airy, and easy to clean underneath, because comfort shouldn’t come with extra chores."
       },
       {
         "factId": "sku-fact-6",
@@ -450,9 +460,15 @@
         "sourceId": "source-selected-product",
         "passageId": "source-selected-product-passage-23",
         "quote": "Read more Product information Dimension 153cm x 84cm x 93.5cm (60.2\" x 33\" x 36.6\") Length 153cm (60.2\") Depth 84cm (33\") Height 93.5cm (36.6\") Material Fabric Size 2 Seater Item Weight 35.9kg Color Canyon Rose Model Sofa Bubbles Warranty 3 Years Conditional Warranty Assembly Required Yes, Provided by Sleepyhead Experts Additional Details Features 360 GSM luxury-touch polyester fabric 6” curated foam for ultra-plush seating Wooden sloped elevated legs for easy maintenance 3-year warranty for long-term peace of mind Benefits Feels soft, warm, and inviting."
+      },
+      {
+        "factId": "sku-selected-variant",
+        "sourceId": "source-selected-variant-record",
+        "passageId": "source-selected-variant-record-passage-1",
+        "quote": "The explicitly selected official product variant is Default Title; SKU SHBU2SSRS; variant ID 52485277941944. Exact saved options: Title: Default Title."
       }
     ],
     "collectedAt": "2026-10-21T10:04:33.654Z",
-    "jobId": "creative-7b1152d4-bbae-471c-9d42-f0a8bafbd50f"
+    "jobId": "creative-58c2f6f4-2f5d-4081-987d-d364013b27f5"
   }
 }

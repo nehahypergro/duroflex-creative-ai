@@ -501,7 +501,162 @@
     "Asset folder roles inferred from page sections; inspect before reuse.",
     "Only media exposed in HTML / official product JSON is discoverable; protected or client-only assets may be missing."
   ],
-  "audit": null,
+  "audit": {
+    "pageUrl": "https://mysleepyhead.com/products/single-seater-rx6-recliner-in-lilly-pink-color",
+    "snapshot": "snapshot-1794509781517-c537b9",
+    "identityStatus": "matched",
+    "identityNote": "The selected record identifies Default Title, SKU SHRECRX6FLP, variant 52400339583160. The selected page title and its Fabric / Lilly Pink option agree with the named RX6 single-seater fabric recliner.",
+    "facts": [
+      {
+        "id": "sku-selected-variant",
+        "kind": "product",
+        "text": "The explicitly selected official product variant is Default Title; SKU SHRECRX6FLP; variant ID 52400339583160. Exact saved options: Title: Default Title.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-variant-record"
+        ],
+        "essential": true
+      },
+      {
+        "id": "sku-fact-1",
+        "kind": "product",
+        "text": "Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink).",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-2",
+        "kind": "product",
+        "text": "The page lists the option as Fabric / Lilly Pink.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-3",
+        "kind": "product",
+        "text": "Material: Fabric.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-4",
+        "kind": "product",
+        "text": "The recliner has a solid wood frame.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-5",
+        "kind": "product",
+        "text": "The seat has pocket springs, described as providing extra cushioning and bounce.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-6",
+        "kind": "product",
+        "text": "It has three modes: sit, lounge, and recline.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-7",
+        "kind": "product",
+        "text": "A manual lever function changes the position between sitting, lounging, and reclining.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-8",
+        "kind": "product",
+        "text": "The backrest and knee-rest have a striped quilted texture.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      }
+    ],
+    "evidence": [
+      {
+        "factId": "sku-fact-1",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-18",
+        "quote": "Home Recliners Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink) Skip to product information 4.4/5 ★ | 4 4.1/5 ★ | 11 Link Close share Copy link Open media 1 in modal Open media 2 in modal Open media 3 in modal Open media 4 in modal Open media 5 in modal Open media 6 in modal Open media 7 in modal Open media 8 in modal Open media 9 in modal 1 / of 9 Sink-in comfort Extra Neck Support Contemporary Form Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink) Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink) Sink-in comfort & extra neck support for business class-like feel. ★★★★★ ★★★★★ 4.7/5 (106 reviews) Fabric / Lilly Pink 4.4/5 ★ | 4 4.1/5 ★ | 11 Regular price ₹ 18,499 Sale price MRP: Regular price ₹ 24,099 ₹ 18,499 23% OFF (Inclusive of all taxes) Sale Sold out Taxes included."
+      },
+      {
+        "factId": "sku-fact-2",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-18",
+        "quote": "Home Recliners Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink) Skip to product information 4.4/5 ★ | 4 4.1/5 ★ | 11 Link Close share Copy link Open media 1 in modal Open media 2 in modal Open media 3 in modal Open media 4 in modal Open media 5 in modal Open media 6 in modal Open media 7 in modal Open media 8 in modal Open media 9 in modal 1 / of 9 Sink-in comfort Extra Neck Support Contemporary Form Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink) Recliner RX6 - Single Seater Fabric Recliner (Lilly Pink) Sink-in comfort & extra neck support for business class-like feel. ★★★★★ ★★★★★ 4.7/5 (106 reviews) Fabric / Lilly Pink 4.4/5 ★ | 4 4.1/5 ★ | 11 Regular price ₹ 18,499 Sale price MRP: Regular price ₹ 24,099 ₹ 18,499 23% OFF (Inclusive of all taxes) Sale Sold out Taxes included."
+      },
+      {
+        "factId": "sku-fact-3",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-37",
+        "quote": "Read more Product information Dimension 80cmx90cmx102.5cm (31.4\"x35.4\"x40.3\") Length 80cm (31.4\") Depth 90cm (35.4\") Height 102.5cm (40.3\") Material Fabric Size 1 Seater Item Weight 33.1kg Color Lilly Pink Model RX6 Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Mechanism Manual Additional Details Features Pocket springs for plush comfort 3 Reclining position 3 Years Warranty Benefits Redefine relaxation with its plush features Extra padded neck rest that cradles you like a pro, akin to a business class seat, offering unparalleled comfort Sink into the pocket spring seat for unwinding after a long day Built to last, with durability as its middle name Its solid wood frame is like Fort Knox for your comfort, not only strong but also boasting resistance to mould and pesky termites Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
+      },
+      {
+        "factId": "sku-fact-4",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-5",
+        "quote": "It rocks a robust solid wood frame, promising a long-lasting and steady addition to your home sweet home."
+      },
+      {
+        "factId": "sku-fact-5",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-11",
+        "quote": "To kick your comfort up a notch, we've added pocket springs to the seat, giving you extra cushioning, bounce, and an all-around plush vibe."
+      },
+      {
+        "factId": "sku-fact-6",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-8",
+        "quote": "With three modes – sit, lounge, and recline – it's got all the moves to help you find your ideal comfy zone."
+      },
+      {
+        "factId": "sku-fact-7",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-14",
+        "quote": "Changing your recliner's position is a breeze thanks to the manual lever function, letting you seamlessly switch between sitting, lounging, and reclining."
+      },
+      {
+        "factId": "sku-fact-8",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-10",
+        "quote": "The backrest and knee-rest sport a stylish striped quilted texture that not only looks great but also feels soft against your skin."
+      },
+      {
+        "factId": "sku-selected-variant",
+        "sourceId": "source-selected-variant-record",
+        "passageId": "source-selected-variant-record-passage-1",
+        "quote": "The explicitly selected official product variant is Default Title; SKU SHRECRX6FLP; variant ID 52400339583160. Exact saved options: Title: Default Title."
+      }
+    ],
+    "collectedAt": "2026-11-12T18:56:21.517Z",
+    "jobId": "creative-3f33b9e6-69df-405d-8b6c-a319474b3be4"
+  },
   "productFields": {
     "version": 1,
     "entries": [

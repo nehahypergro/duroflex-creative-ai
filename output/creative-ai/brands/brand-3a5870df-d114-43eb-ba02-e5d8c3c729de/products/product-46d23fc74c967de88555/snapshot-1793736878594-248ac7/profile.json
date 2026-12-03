@@ -469,7 +469,7 @@
     "pageUrl": "https://mysleepyhead.com/products/sofa-kiki-3-seater-sofa-green-color",
     "snapshot": "snapshot-1793736878594-248ac7",
     "identityStatus": "matched",
-    "identityNote": "Matched: the requested Sofa Kiki 3 Seater Sofa (Fabric, Sapling Green) agrees with the selected page title and its displayed Sapling Green / 3 Seater option. The saved catalogue record labels the selected option Default Title; this does not indicate a different product.",
+    "identityNote": "The requested Sofa Kiki three-seater in Fabric, Sapling Green agrees with the selected page. The saved variant record labels its option Default Title; no size or colour is inferred from that label.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -484,7 +484,7 @@
       {
         "id": "sku-fact-1",
         "kind": "product",
-        "text": "Sofa Kiki - 3 Seater Sofa (Fabric, Sapling Green).",
+        "text": "Sofa Kiki - 3 Seater Sofa (Fabric, Sapling Green)",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -494,7 +494,7 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "The selected page displays Sapling Green / 3 Seater.",
+        "text": "Sofa Kiki is a fabric sofa with a sturdy solid-wood frame.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -504,7 +504,7 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "The sofa has a solid wood frame.",
+        "text": "The sofa has a sculpted bucket-seat build and deep-set seating.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -514,7 +514,7 @@
       {
         "id": "sku-fact-4",
         "kind": "product",
-        "text": "The wood used is termite and mould-resistant.",
+        "text": "The premium polyester upholstery has vertical stitch details along the back, seat and arms.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -524,7 +524,7 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "The product information lists high-density foam and describes the comfort level as medium firm.",
+        "text": "The wood used is termite and mould-resistant.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -534,7 +534,7 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "The product information lists premium 230 GSM polyester fabric.",
+        "text": "“premium 230 GSM polyester fabric that is durable and easy to maintain”",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -544,7 +544,7 @@
       {
         "id": "sku-fact-7",
         "kind": "product",
-        "text": "The sofa features vertical stitch details along the back, seat and arms.",
+        "text": "“3 Years Conditional Warranty”",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -554,7 +554,7 @@
       {
         "id": "sku-fact-8",
         "kind": "product",
-        "text": "The product information lists a 3 Years Conditional Warranty.",
+        "text": "Assembly Required DIY (Do-It-Yourself)",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -566,44 +566,44 @@
       {
         "factId": "sku-fact-1",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-1",
-        "quote": "Sofa Kiki - 3 Seater Sofa (Fabric, Sapling Green) The Kiki Sofa is soft, comfortable, and roomy."
-      },
-      {
-        "factId": "sku-fact-2",
-        "sourceId": "source-selected-product",
         "passageId": "source-selected-product-passage-15",
         "quote": "Home Sofas Sofa Kiki - 3 Seater Sofa (Fabric, Sapling Green) Skip to product information 4.2/5 ★ | 485 4.0/5 ★ | 115 Link Close share Copy link Open media 1 in modal Open media 2 in modal Open media 3 in modal Open media 4 in modal Open media 5 in modal Open media 6 in modal Open media 7 in modal 1 / of 7 Contemporary Look Steady Build Premium Fabric Sofa Kiki - 3 Seater Sofa (Fabric, Sapling Green) Sofa Kiki - 3 Seater Sofa (Fabric, Sapling Green) Sculpted bucket silhouette meets steady build and fresh comfort. ★★★★★ ★★★★★ 4.7/5 (86 reviews) Sapling Green / 3 Seater 4.2/5 ★ | 485 4.0/5 ★ | 115 Regular price ₹ 15,299 Sale price MRP: Regular price ₹ 23,599 ₹ 15,299 35% OFF (Inclusive of all taxes) Sale Sold out Taxes included."
       },
       {
+        "factId": "sku-fact-2",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-51",
+        "quote": "It features a sturdy solid‑wood frame, sculpted bucket‑seat build, deep‑set seating, all‑around high‑density foam cushions for support and comfort, and premium 230 GSM polyester fabric that is durable and easy to maintain. .Covered in lavish upholstery and made with a solid, sturdy wood frame, this sofa is built to last."
+      },
+      {
         "factId": "sku-fact-3",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-3",
-        "quote": "Covered in lavish upholstery and made with a solid, sturdy wood frame, this sofa is built to last."
+        "passageId": "source-selected-product-passage-51",
+        "quote": "It features a sturdy solid‑wood frame, sculpted bucket‑seat build, deep‑set seating, all‑around high‑density foam cushions for support and comfort, and premium 230 GSM polyester fabric that is durable and easy to maintain. .Covered in lavish upholstery and made with a solid, sturdy wood frame, this sofa is built to last."
       },
       {
         "factId": "sku-fact-4",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-4",
-        "quote": "The wood used is termite and mould-resistant."
+        "passageId": "source-selected-product-passage-41",
+        "quote": "Bringing a stylish, cozy flair to any space, it features premium polyester upholstery and vertical stitch details along the back, seat and arms, creating a stylish finishing touch."
       },
       {
         "factId": "sku-fact-5",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-31",
-        "quote": "Read more Product information Dimension 204cm x 76cm x 74cm (80.3\" x 29.9\" x 29.1\") Length 204cm (80.3\") Depth 76cm (29.9\") Height 74cm (29.1\") Material Fabric Size 3 Seater Item Weight 32.4kg Color Sapling Green Model Sofa Kiki Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features Quality verfied High density foam 10 days replacement Benefits Bucket Design - Compact yet comfortable High Quality 230 GSM polyester fabric Comfort Level - Medium firm Solid wood frame for long durability Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
+        "passageId": "source-selected-product-passage-20",
+        "quote": "The wood used is termite and mould-resistant."
       },
       {
         "factId": "sku-fact-6",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-31",
-        "quote": "Read more Product information Dimension 204cm x 76cm x 74cm (80.3\" x 29.9\" x 29.1\") Length 204cm (80.3\") Depth 76cm (29.9\") Height 74cm (29.1\") Material Fabric Size 3 Seater Item Weight 32.4kg Color Sapling Green Model Sofa Kiki Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features Quality verfied High density foam 10 days replacement Benefits Bucket Design - Compact yet comfortable High Quality 230 GSM polyester fabric Comfort Level - Medium firm Solid wood frame for long durability Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
+        "passageId": "source-selected-product-passage-51",
+        "quote": "It features a sturdy solid‑wood frame, sculpted bucket‑seat build, deep‑set seating, all‑around high‑density foam cushions for support and comfort, and premium 230 GSM polyester fabric that is durable and easy to maintain. .Covered in lavish upholstery and made with a solid, sturdy wood frame, this sofa is built to last."
       },
       {
         "factId": "sku-fact-7",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-41",
-        "quote": "Bringing a stylish, cozy flair to any space, it features premium polyester upholstery and vertical stitch details along the back, seat and arms, creating a stylish finishing touch."
+        "passageId": "source-selected-product-passage-31",
+        "quote": "Read more Product information Dimension 204cm x 76cm x 74cm (80.3\" x 29.9\" x 29.1\") Length 204cm (80.3\") Depth 76cm (29.9\") Height 74cm (29.1\") Material Fabric Size 3 Seater Item Weight 32.4kg Color Sapling Green Model Sofa Kiki Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features Quality verfied High density foam 10 days replacement Benefits Bucket Design - Compact yet comfortable High Quality 230 GSM polyester fabric Comfort Level - Medium firm Solid wood frame for long durability Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
       },
       {
         "factId": "sku-fact-8",
@@ -619,7 +619,7 @@
       }
     ],
     "collectedAt": "2026-11-03T20:14:38.593Z",
-    "jobId": "creative-df75eb60-669a-4df6-b829-c170accb953c"
+    "jobId": "creative-b128064d-90a0-4433-83db-1465d9bb8054"
   },
   "productFields": {
     "version": 1,

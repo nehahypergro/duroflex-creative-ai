@@ -1033,7 +1033,7 @@
     "pageUrl": "https://mysleepyhead.com/products/original-3-layered-bodyiq-orthopedic-memory-foam-mattress-grey",
     "snapshot": "snapshot-1791902256703-12c7f0",
     "identityStatus": "matched",
-    "identityNote": "The title matches the named Original mattress. The saved selected catalogue record identifies the Queen variant, SKU SHORG720060000500GREY. The page’s Single default metadata describes a different default and does not override the selected record.",
+    "identityNote": "The selected product title matches. The saved catalogue record identifies the Queen / 72 X 60 (183 cm x 152 cm) / 5 (12.7cm) variant, SKU SHORG720060000500GREY, variant ID 53482058383544. The page’s different default metadata SKU does not override that selected record.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -1048,7 +1048,7 @@
       {
         "id": "sku-fact-1",
         "kind": "product",
-        "text": "Product: Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey.",
+        "text": "Product title: Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1058,8 +1058,8 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "Selected variant: Queen / 72 X 60 (183 cm x 152 cm) / 5 (12.7cm); SKU SHORG720060000500GREY; variant ID 53482058383544.",
-        "status": "unverified",
+        "text": "The product title identifies the mattress as Memory Foam.",
+        "status": "supported",
         "sourceIds": [
           "source-selected-product"
         ],
@@ -1067,26 +1067,6 @@
       },
       {
         "id": "sku-fact-3",
-        "kind": "product",
-        "text": "Material: Memory Foam.",
-        "status": "supported",
-        "sourceIds": [
-          "source-selected-product"
-        ],
-        "essential": false
-      },
-      {
-        "id": "sku-fact-4",
-        "kind": "product",
-        "text": "“Original is a medium firm mattress featuring Sleepyhead’s BodyIQ Orthopedic Memory Foam technology.”",
-        "status": "supported",
-        "sourceIds": [
-          "source-selected-product"
-        ],
-        "essential": false
-      },
-      {
-        "id": "sku-fact-5",
         "kind": "product",
         "text": "“It uses a three-layer system: a soft foam top layer for comfort, a BodyIQ Orthopedic Memory Foam layer that adapts to your body and relieves pressure, and a high-resilient foam base for strong support and durability.”",
         "status": "supported",
@@ -1096,9 +1076,9 @@
         "essential": false
       },
       {
-        "id": "sku-fact-6",
+        "id": "sku-fact-4",
         "kind": "product",
-        "text": "“It contours to your body shape, weight, and sleep position to provide personalized support throughout the night.”",
+        "text": "“It has a medium firm feel with a balance of plush comfort on top and strong underlying support for stability and proper alignment.”",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1106,19 +1086,9 @@
         "essential": false
       },
       {
-        "id": "sku-fact-7",
+        "id": "sku-fact-5",
         "kind": "product",
-        "text": "“Zero partner disturbance: Ensures peaceful sleep by minimizing disturbance from partner movements.”",
-        "status": "supported",
-        "sourceIds": [
-          "source-selected-product"
-        ],
-        "essential": false
-      },
-      {
-        "id": "sku-fact-8",
-        "kind": "product",
-        "text": "“Yes, it comes with a 10-year warranty and a 100-night free trial.”",
+        "text": "“It comes with a 10-year warranty and a 100-night free trial.”",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1136,41 +1106,23 @@
       {
         "factId": "sku-fact-2",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-6",
-        "quote": "Home Mattresses Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey Skip to product information Link Close share Copy link Open media 1 in modal Open media 2 in modal Open media 3 in modal Open media 4 in modal Open media 5 in modal Open media 6 in modal 1 / of 6 Zero Motion Transfer Pressure Relief Sleep 100 Night Free Trial Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey Pressure relieving comfort with BodyIQ Memory Foam ★★★★★ ★★★★★ 4.5/5 (25473 reviews) Single / 72 X 35 (183 cm x 89 cm) / 5 (12.7cm) Size Single Variant sold out or unavailable Double Variant sold out or unavailable Queen Variant sold out or unavailable King Variant sold out or unavailable Dimensions 72 X 35 (183 cm x 89 cm) Variant sold out or unavailable 72 X 36 (183 cm x 92 cm) Variant sold out or unavailable 75 X 35 (191 cm x 89 cm) Variant sold out or unavailable 75 X 36 (191 cm x 92 cm) Variant sold out or unavailable 78 X 35 (198 cm x 89 cm) Variant sold out or unavailable 78 X 36 (198 cm x 92 cm) Variant sold out or unavailable 72 x 48 (183 cm x 122 cm) Variant sold out or unavailable 75 x 48 (191 cm x 122 cm) Variant sold out or unavailable 78 x 48 (198 cm x 122 cm) Variant sold out or unavailable 72 X 60 (183 cm x 152 cm) Variant sold out or unavailable 75 X 60 (191 cm x 152 cm) Variant sold out or unavailable 78 X 60 (198 cm x 152 cm) Variant sold out or unavailable 72 X 70 (183 cm x 178 cm) Variant sold out or unavailable 72 X 72 (183 cm x 183 cm) Variant sold out or unavailable 75 X 70 (191 cm x 178 cm) Variant sold out or unavailable 75 X 72 (191 cm x 183 cm) Variant sold out or unavailable 78 X 70 (198 cm x 178 cm) Variant sold out or unavailable 78 X 72 (198 cm x 183 cm) Variant sold out"
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Original - 3 Layered BodyIQ Orthopedic Memory Foam Mattress - Grey Enhanced comfort and support: Smartly contours to mirror every body shape, weight, and sleep position."
       },
       {
         "factId": "sku-fact-3",
-        "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-13",
-        "quote": "Read more Product information Mattres Feel Medium Firm Dimension 72\" x 35\" x 5\" Length 72\" Depth 35\" Heigth 5\" Material Memory Foam Size Single Color Grey Model Original Warranty 10 Years Assembly Required DIY (Do-It-Yourself) Additional Details Features 100 Nights Trial BodyIQ orthopedic memory foam technology Personalised comfort and orthopedic support Benefits Free home delivery 10 Years Warranty Technology that smartly adapts to any body shape Warranty Period 10 Years warranty Care Instructions Always place the mattress on flat surface Returns & Replacements Returnable under 100 Nights Trial Policy FREE SHIPPING BEST PRICE GUARANTEE 100 NIGHTS TRIAL Bought Together Overview Reviews FAQs Product added to cart Add to cart Couldn't load pickup availability Refresh Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving"
-      },
-      {
-        "factId": "sku-fact-4",
-        "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-34",
-        "quote": "Original is a medium firm mattress featuring Sleepyhead’s BodyIQ Orthopedic Memory Foam technology."
-      },
-      {
-        "factId": "sku-fact-5",
         "sourceId": "source-selected-product",
         "passageId": "source-selected-product-passage-42",
         "quote": "It uses a three-layer system: a soft foam top layer for comfort, a BodyIQ Orthopedic Memory Foam layer that adapts to your body and relieves pressure, and a high-resilient foam base for strong support and durability."
       },
       {
-        "factId": "sku-fact-6",
+        "factId": "sku-fact-4",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-35",
-        "quote": "It contours to your body shape, weight, and sleep position to provide personalized support throughout the night."
+        "passageId": "source-selected-product-passage-46",
+        "quote": "It has a medium firm feel with a balance of plush comfort on top and strong underlying support for stability and proper alignment."
       },
       {
-        "factId": "sku-fact-7",
-        "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-12",
-        "quote": "Zero partner disturbance: Ensures peaceful sleep by minimizing disturbance from partner movements."
-      },
-      {
-        "factId": "sku-fact-8",
+        "factId": "sku-fact-5",
         "sourceId": "source-selected-product",
         "passageId": "source-selected-product-passage-48",
         "quote": "Yes, it comes with a 10-year warranty and a 100-night free trial."
@@ -1183,6 +1135,6 @@
       }
     ],
     "collectedAt": "2026-10-13T14:37:36.703Z",
-    "jobId": "creative-2c3142bd-ba5e-411f-8104-f61ac904fe9f"
+    "jobId": "creative-7bbe9968-71a4-4211-a464-ae62d9109fde"
   }
 }

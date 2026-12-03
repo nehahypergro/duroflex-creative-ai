@@ -6691,7 +6691,7 @@
     "pageUrl": "https://www.duroflexworld.com/products/back-magic-pro-plus-orthopedic-mattress?variant=51542131605636",
     "snapshot": "snapshot-1793832655231-91b9d5",
     "identityStatus": "matched",
-    "identityNote": "The selected page title matches Back Magic Pro Plus Orthopedic Mattress. The saved selected record establishes Queen / 72 x 60 (183 cm x 152 cm) / 6 (15.2 cm); the differing page metadata SKU is not treated as a selected-variant conflict.",
+    "identityNote": "Product title matches. The exact saved selected variant is Queen / 72 x 60 (183 cm x 152 cm) / 6 (15.2 cm), SKU BMPROPL720060000600DBLUE, variant 51542132588676. The page metadata SKU is not treated as a selected-variant conflict.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -6706,7 +6706,7 @@
       {
         "id": "sku-fact-1",
         "kind": "product",
-        "text": "Back Magic Pro Plus Orthopedic Mattress",
+        "text": "Product title: Back Magic Pro Plus Orthopedic Mattress.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -6716,7 +6716,7 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "Selected Queen option: 72 x 60 (183 cm x 152 cm) / 6 (15.2 cm).",
+        "text": "Selected variant: Queen / 72 x 60 (183 cm x 152 cm) / 6 (15.2 cm); SKU BMPROPL720060000600DBLUE; variant ID 51542132588676. Exact saved options: Size: Queen; Dimension: 72 x 60 (183 cm x 152 cm); Height: 6 (15.2 cm).",
         "status": "unverified",
         "sourceIds": [
           "source-selected-product"
@@ -6726,7 +6726,7 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "Material: Rebonded Foam.",
+        "text": "Made from high-density rebonded foam.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -6746,7 +6746,7 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "Made from high-density rebonded foam, it combines firm orthopedic support with ergonomic design.",
+        "text": "The product is described as medium firm and supportive, targeting orthopedic support.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -6756,7 +6756,7 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "It is medium firm and supportive, targeting orthopedic support.",
+        "text": "The product specification lists a Tight Top style.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -6774,14 +6774,14 @@
       {
         "factId": "sku-fact-2",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-3",
-        "quote": "x 42 (198 cm x 107 cm) | 6 (15.2 cm) Double | 84 x 42 (214 cm x 107 cm) | 6 (15.2 cm) Double | 84 x 48 (214 cm x 122 cm) | 6 (15.2 cm) Queen | 72 x 66 (183 cm x 168 cm) | 6 (15.2 cm) Queen | 72 x 60 (183 cm x 152 cm) | 6 (15.2 cm) Queen | 75 x 60 (191 cm x 152 cm) | 6 (15.2 cm) Queen | 75 x 66 (191 cm x 168 cm) | 6 (15.2 cm) Queen | 78 x 60 (198 cm x 152 cm) | 6 (15.2 cm) Queen | 78 x 66 (198 cm x 168 cm) | 6 (15.2 cm) Queen | 84 x 60 (214 cm x 152 cm) | 6 (15.2 cm) Queen | 72 x 60 (183 cm x 152 cm) | 8 (20.3 cm) Queen | 72 x 66 (183 cm x 168 cm) | 8 (20.3 cm) Queen | 75 x 60 (191 cm x 152 cm) | 8 (20.3 cm) Queen | 75 x 66 (191 cm x 168 cm) | 8 (20.3 cm) Queen | 78 x 60 (198 cm x 152 cm) | 8 (20.3 cm) Queen | 78 x 66 (198 cm x 168 cm) | 8 (20.3 cm) Queen | 84 x 60 (214 cm x 152 cm) | 8 (20.3 cm) Queen | 84 x 66 (214 cm x 168 cm) | 8 (20.3 cm) Queen | 84 x 66 (214 cm x 168 cm) | 6 (15.2 cm) King | 78 x 72 (198 cm x 183 cm) | 6 (15.2 cm) King | 72 x 70 (183 cm x 178 cm) | 6 (15.2 cm) King | 72 x 72 (183 cm x 183 cm) | 6 (15.2 cm) King | 78 x 70 (198 cm x 178 cm) | 6 (15.2 cm) King | 75 x 70 (191 cm x 178 cm) | 6 (15.2 cm) King | 75 x 72 (191 cm x 183 cm) | 6 (15.2 cm) King | 84 x 72 (214 cm x 183 cm) | 6 (15.2 cm) King | 84 x 70 (214 cm x 178 cm) | 8 (20.3 cm) King | 72 x 70 (183 cm x 178 cm) | 8 (20.3 cm) King | 72 x 72 (183 cm x 183 cm) | 8 (20.3 cm) King | 75 x 70 (191 cm x 178 cm) | 8 (20.3 cm) King | 75 x 72 (191 cm x 183 cm) | 8 (20.3 cm) King | 78 x 70 (198 cm x 178 cm) | 8 (20.3 cm) King | 78 x 72 (198 cm x 183 cm) | 8 (20.3 cm) King | 84 x 72 (214 cm x 183 cm) | 8 (20.3 cm) King | 84 x 70 (214 cm x 178 cm) | 6 (15.2 cm) Custom | 84 x 72 (214 cm x 183 cm) | 6 (15.2 cm) Custom | 84 x 72 (214 cm x 183 cm) | 8 (20.3 cm) Qty ( 0 in cart) Decrease quantity for Back"
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Back Magic Pro Plus Orthopedic Mattress Product Details Overview Reviews Mattress Quiz --> FAQs Home Back Magic Pro Plus Orthopedic Mattress Skip to product information Zoom Open media 1 in modal --> --> Link Close share Copy link Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link Zoom Open media 8 in modal --> --> Link Close share Copy link Zoom Open media 9 in modal --> --> Link Close share Copy link Skip to product information Zoom Open media 1 in modal Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link Zoom Open media 8 in modal --> --> Link Close share Copy link Zoom Open media 9 in modal --> --> Link Close share Copy link 4.6/5 (17 reviews) Back Magic Pro Plus Orthopedic Mattress Back Magic Pro Plus Orthopedic Mattress Advanced Orthopedic Support for Everyday Back Care Claim your Free Gift Hamper upto ₹2,099* *T&C applied See My Hamper ₹ Unlock Gold Voucher ₹8,000 on orders above ₹2L · ₹15,000 above ₹2.5L · ₹30,000 above ₹3L ₹8,000 on orders above ₹2L ₹15,000 above ₹2.5L ₹30,000 above ₹3L ₹8,000 on orders above ₹2L Size Choose a size Custom | 84 x 72 (214 cm x 183 cm) | 6 (15.2 cm) Custom | 84 x 72 (214 cm x 183 cm) | 8 (20.3 cm)"
       },
       {
         "factId": "sku-fact-3",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-15",
-        "quote": "Size Double Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 75\" (191 cm) Depth 42\" (107 cm) Height 6\" (15.2 cm) Material Size Double Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 78\" (198 cm) Depth 42\" (107 cm) Height 6\" (15.2 cm) Material Size Double Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 84\" (213 cm) Depth 42\" (107 cm) Height 6\" (15.2 cm) Material Size Double Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 84\" (213 cm) Depth 48\" (122 cm) Height 6\" (15.2 cm) Material Size Double Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 72\" (183 cm) Depth 66\" (168 cm) Height 6\" (15.2 cm) Material Rebonded Foam Size Queen Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 72\" (183 cm) Depth 60\" (152 cm) Height 6\" (15.2 cm) Material Rebonded Foam Size Queen Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 75\" (191 cm) Depth 60\" (152 cm) Height 6\" (15.2 cm) Material Rebonded Foam Size Queen Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly"
+        "passageId": "source-selected-product-passage-56",
+        "quote": "Made from high-density rebonded foam, it combines firm orthopedic support with ergonomic design."
       },
       {
         "factId": "sku-fact-4",
@@ -6792,14 +6792,14 @@
       {
         "factId": "sku-fact-5",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-56",
-        "quote": "Made from high-density rebonded foam, it combines firm orthopedic support with ergonomic design."
+        "passageId": "source-selected-product-passage-70",
+        "quote": "It is medium firm and supportive, targeting orthopedic support."
       },
       {
         "factId": "sku-fact-6",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-70",
-        "quote": "It is medium firm and supportive, targeting orthopedic support."
+        "passageId": "source-selected-product-passage-10",
+        "quote": "Product specifications + Features Details Mattress Feel Medium Firm Length 72\" (183 cm) Depth 30\" (76 cm) Height 6\" (15.2 cm) Material Rebonded Foam Size Single Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 72\" (183 cm) Depth 30\" (76 cm) Height 8\" (20.3 cm) Material Rebonded Foam Size Single Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 72\" (183 cm) Depth 35\" (89 cm) Height 6\" (15.2 cm) Material Rebonded Foam Size Single Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 72\" (183 cm) Depth 35\" (89 cm) Height 8\" (20.3 cm) Material Rebonded Foam Size Single Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 72\" (183 cm) Depth 36\" (91 cm) Height 6\" (15.2 cm) Material Rebonded Foam Size Single Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 72\" (183 cm) Depth 36\" (91 cm) Height 8\" (20.3 cm) Material Rebonded Foam Size Single Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Firm Length 75\" (191 cm) Depth 30\" (76 cm) Height 6\" (15.2 cm) Material Rebonded Foam Size Single Top Style Tight Top Color Dark Blue Warranty 15 Years Assembly Required DIY (Do It Yourself) Product specifications"
       },
       {
         "factId": "sku-selected-variant",
@@ -6809,7 +6809,7 @@
       }
     ],
     "collectedAt": "2026-11-04T22:50:55.231Z",
-    "jobId": "creative-7721718d-9e12-4fc7-940a-f4825899f933"
+    "jobId": "creative-bb4b689d-ab5f-48ac-97ba-012d830b0808"
   },
   "productFields": {
     "version": 1,

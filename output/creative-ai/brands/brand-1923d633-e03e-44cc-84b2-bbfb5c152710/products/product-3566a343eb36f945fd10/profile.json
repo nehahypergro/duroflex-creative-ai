@@ -922,7 +922,7 @@
     "pageUrl": "https://www.duroflexworld.com/products/cocoon-cool-grey-fabric-3-seater-sofa",
     "snapshot": "snapshot-1792056680392-bbf483",
     "identityStatus": "matched",
-    "identityNote": "Matched: the selected page title is “Cocoon Cool Grey Fabric 3 Seater Sofa,” and its SKU matches the selected catalogue record, COCOONSOFAFABGREY3S. The selected variant is Default Title; no additional size or configuration is inferred.",
+    "identityNote": "Matched: the selected saved catalogue record is Default Title, SKU COCOONSOFAFABGREY3S, and the official page title is Cocoon Cool Grey Fabric 3 Seater Sofa. No additional size or configuration is inferred.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -947,7 +947,7 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "Material: Fabric.",
+        "text": "Seating capacity: 3 Seater.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -957,7 +957,7 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "Dimensions: 226 cm x 101 cm x 92.5 cm.",
+        "text": "Material: Fabric.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -967,7 +967,7 @@
       {
         "id": "sku-fact-4",
         "kind": "product",
-        "text": "Grid-tufted backrest.",
+        "text": "Color: Cool Grey.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -977,7 +977,7 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "Bolstered armrests for extra cushioning.",
+        "text": "Dimensions: 226 cm x 101 cm x 92.5 cm.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -987,7 +987,7 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "Channel tufting on seat.",
+        "text": "Grid-tufted backrest.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -997,7 +997,7 @@
       {
         "id": "sku-fact-7",
         "kind": "product",
-        "text": "Extra-deep seating.",
+        "text": "Bolstered armrests for extra cushioning.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1007,7 +1007,7 @@
       {
         "id": "sku-fact-8",
         "kind": "product",
-        "text": "Soil, Stain, Oil & Water repellant fabric.",
+        "text": "Channel tufting on seat.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1072,6 +1072,6 @@
       }
     ],
     "collectedAt": "2026-10-15T09:31:20.392Z",
-    "jobId": "creative-48ef689f-ed5a-4927-ae86-e5bd65254bb1"
+    "jobId": "creative-01673668-08c2-43eb-97b4-c774ee19ed4e"
   }
 }

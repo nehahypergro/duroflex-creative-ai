@@ -1926,7 +1926,146 @@
     "Asset folder roles inferred from page sections; inspect before reuse.",
     "Only media exposed in HTML / official product JSON is discoverable; protected or client-only assets may be missing."
   ],
-  "audit": null,
+  "audit": {
+    "pageUrl": "https://mysleepyhead.com/products/flip-dual-sided-foam-mattress-with-firm-soft-sides-grey",
+    "snapshot": "snapshot-1794727296338-5cffd3",
+    "identityStatus": "matched",
+    "identityNote": "The requested Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey matches the selected page title. The saved variant record selects Queen / 72 X 60 (183 cm x 152 cm) / 4 (10.16cm); the page’s default metadata SKU does not establish a variant conflict.",
+    "facts": [
+      {
+        "id": "sku-selected-variant",
+        "kind": "product",
+        "text": "The explicitly selected official product variant is Queen / 72 X 60 (183 cm x 152 cm) / 4 (10.16cm); SKU SHFLIP720060000400GREY; variant ID 53482089382072. Exact saved options: Size: Queen; Dimensions: 72 X 60 (183 cm x 152 cm); Height: 4 (10.16cm).",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-variant-record"
+        ],
+        "essential": true
+      },
+      {
+        "id": "sku-fact-1",
+        "kind": "product",
+        "text": "Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-2",
+        "kind": "product",
+        "text": "The selected option is Queen / 72 X 60 (183 cm x 152 cm).",
+        "status": "unverified",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-3",
+        "kind": "product",
+        "text": "The selected height option is 4 (10.16cm).",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-4",
+        "kind": "product",
+        "text": "The mattress material is foam.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-5",
+        "kind": "product",
+        "text": "The mattress has a soft comfort-foam layer on one side and a high-density, hard foam layer on the other; flip it to switch between the two feels.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-6",
+        "kind": "product",
+        "text": "The top layer features a soft knit fabric with loose pores that effectively wick away body humidity.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-7",
+        "kind": "product",
+        "text": "“Warranty: 7 Years”",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      }
+    ],
+    "evidence": [
+      {
+        "factId": "sku-fact-1",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey Experience the versatility and comfort of Sleepyhead Flip, the mattress that offers you two choices in one."
+      },
+      {
+        "factId": "sku-fact-2",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-15",
+        "quote": "Home Mattresses Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey Skip to product information Link Close share Copy link Open media 1 in modal Open media 2 in modal Open media 3 in modal Open media 4 in modal Open media 5 in modal Open media 6 in modal Open media 7 in modal 1 / of 7 Dual Side Usage Firm Back Support 100 Night Free Trial Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey Flip - Dual Sided Foam Mattress with Firm & Soft Sides - Grey Dual Side Usage - Firm and Soft ★★★★★ ★★★★★ 4.5/5 (1994 reviews) Single / 72 X 35 (183 cm x 89 cm) / 5 (12.7cm) Size Single Variant sold out or unavailable Double Variant sold out or unavailable Queen Variant sold out or unavailable King Variant sold out or unavailable Dimensions 72 X 35 (183 cm x 89 cm) Variant sold out or unavailable 72 X 36 (183 cm x 92 cm) Variant sold out or unavailable 75 X 35 (191 cm x 89 cm) Variant sold out or unavailable 75 X 36 (191 cm x 92 cm) Variant sold out or unavailable 78 X 35 (198 cm x 89 cm) Variant sold out or unavailable 78 X 36 (198 cm x 92 cm) Variant sold out or unavailable 72 x 48 (183 cm x 122 cm) Variant sold out or unavailable 75 x 48 (191 cm x 122 cm) Variant sold out or unavailable 78 x 48 (198 cm x 122 cm) Variant sold out or unavailable 72 X 60 (183 cm x 152 cm) Variant sold out or unavailable 78 X 60 (198 cm x 152 cm) Variant sold out or unavailable 75 X 60 (191 cm x 152 cm) Variant sold out or unavailable 72 X 70 (183 cm x 178 cm) Variant sold out or unavailable 72 X 72 (183 cm x 183 cm) Variant sold out or unavailable 75 X 70 (191 cm x 178 cm) Variant sold out or unavailable 75 X 72 (191 cm x 183 cm) Variant sold out or unavailable 78 X 70 (198 cm x 178 cm) Variant sold out or unavailable 78 X 72 (198 cm x 183 cm) Variant sold out or unavailable Height"
+      },
+      {
+        "factId": "sku-fact-3",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-16",
+        "quote": "5 (12.7cm) Variant sold out or unavailable 6 (15.2cm) Variant sold out or unavailable 4 (10.16cm) Variant sold out or unavailable 8 (20.3cm) Variant sold out or unavailable Regular price ₹ 6,329 Sale price MRP: Regular price ₹ 9,899 ₹ 6,329 36% OFF (Inclusive of all taxes) Sale Sold out Taxes included."
+      },
+      {
+        "factId": "sku-fact-4",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-32",
+        "quote": "Read more Product information Mattres Feel Dual Side Comfort (Firm & Soft feel) Dimension 72\" x 35\" x 5\" Length 72\" Depth 35\" Heigth 5\" Material Foam Size Single Color Grey Model Flip Warranty 7 Years Assembly Required DIY (Do-It-Yourself) Additional Details Features 100 Nights Trial Dual comfort (Firm and Soft) High density foam Benefits Free home delivery 7 Years Warranty Soft Knit fabric removes body humidity built up during sleep Warranty Period 7 Years Warranty Care Instructions Always place the mattress on flat surface Returns & Replacements Returnable under 100 Nights Trial Policy FREE SHIPPING BEST PRICE GUARANTEE 100 NIGHTS TRIAL Bought Together Overview Reviews FAQs Product added to cart Add to cart Couldn't load pickup availability Refresh Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Who says you can't have it all?"
+      },
+      {
+        "factId": "sku-fact-5",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-60",
+        "quote": "The mattress has a soft comfort‑foam layer on one side for a plush, contouring feel and a high‑density, hard foam layer on the other side for strong support; you simply flip it over to switch between the two feels."
+      },
+      {
+        "factId": "sku-fact-6",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-35",
+        "quote": "The top layer features a soft knit fabric with loose pores that effectively wick away body humidity, ensuring a fresh and breathable sleep environment."
+      },
+      {
+        "factId": "sku-fact-7",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-32",
+        "quote": "Read more Product information Mattres Feel Dual Side Comfort (Firm & Soft feel) Dimension 72\" x 35\" x 5\" Length 72\" Depth 35\" Heigth 5\" Material Foam Size Single Color Grey Model Flip Warranty 7 Years Assembly Required DIY (Do-It-Yourself) Additional Details Features 100 Nights Trial Dual comfort (Firm and Soft) High density foam Benefits Free home delivery 7 Years Warranty Soft Knit fabric removes body humidity built up during sleep Warranty Period 7 Years Warranty Care Instructions Always place the mattress on flat surface Returns & Replacements Returnable under 100 Nights Trial Policy FREE SHIPPING BEST PRICE GUARANTEE 100 NIGHTS TRIAL Bought Together Overview Reviews FAQs Product added to cart Add to cart Couldn't load pickup availability Refresh Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Dual Side Usage Who says you can't have it all?"
+      },
+      {
+        "factId": "sku-selected-variant",
+        "sourceId": "source-selected-variant-record",
+        "passageId": "source-selected-variant-record-passage-1",
+        "quote": "The explicitly selected official product variant is Queen / 72 X 60 (183 cm x 152 cm) / 4 (10.16cm); SKU SHFLIP720060000400GREY; variant ID 53482089382072. Exact saved options: Size: Queen; Dimensions: 72 X 60 (183 cm x 152 cm); Height: 4 (10.16cm)."
+      }
+    ],
+    "collectedAt": "2026-11-15T07:21:36.338Z",
+    "jobId": "creative-6957b50b-bcdd-46f5-86e0-79d523037552"
+  },
   "productFields": {
     "version": 1,
     "entries": [

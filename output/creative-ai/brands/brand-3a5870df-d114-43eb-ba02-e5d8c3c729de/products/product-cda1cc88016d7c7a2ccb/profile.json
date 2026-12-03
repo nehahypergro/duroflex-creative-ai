@@ -609,7 +609,7 @@
     "pageUrl": "https://mysleepyhead.com/products/napster-sofa-bed-indigo-blue",
     "snapshot": "snapshot-1793835433616-bd16fc",
     "identityStatus": "matched",
-    "identityNote": "Matched: the selected saved record is variant 52455656849592, SKU SHNAP720060000750IB, with option Title: Default Title. The selected page names the Napster 3-seater sofa cum bed in Fabric, Indigo Blue. No dimensions are inferred from images.",
+    "identityNote": "Matched: the selected saved catalogue record is variant 52455656849592, SKU SHNAP720060000750IB, labelled Default Title. The selected page title identifies Napster Sofa Cum Bed 3 seater (Fabric, Indigo Blue); the page’s product information also states 3 Seater and Indigo Blue.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -634,7 +634,7 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "Material: Fabric.",
+        "text": "Made with premium warp knit polyester fabric and firm high-density foam.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -644,8 +644,8 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "“Itsouter layer is crafted from premium 100% warp knit polyester fabric that’s smooth to the touch but tough enough for everyday lounging.”",
-        "status": "unverified",
+        "text": "Additional Details Features Versatile 5-in-1 design Easy fold-out mechanism 3-Seater capacity Super simple unboxing.",
+        "status": "supported",
         "sourceIds": [
           "source-selected-product"
         ],
@@ -654,7 +654,7 @@
       {
         "id": "sku-fact-4",
         "kind": "product",
-        "text": "“High-density foam that offers plush comfort with the firmness your back actually needs.”",
+        "text": "By night, it transforms into a spacious queen-size bed (72 x 60 x 7.5 inches).",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -664,7 +664,7 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "“Versatile 5-in-1 design”",
+        "text": "2 Supportive Cushions for lumbar support = Happy Back",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -674,7 +674,7 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "“Easy fold-out mechanism”",
+        "text": "Warranty 3 Years Conditional Warranty",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -684,17 +684,7 @@
       {
         "id": "sku-fact-7",
         "kind": "product",
-        "text": "“Turns Into a Plush Queen-Size Bed”",
-        "status": "supported",
-        "sourceIds": [
-          "source-selected-product"
-        ],
-        "essential": false
-      },
-      {
-        "id": "sku-fact-8",
-        "kind": "product",
-        "text": "“3 Years Conditional Warranty”",
+        "text": "Care Instructions Wipe clean with dry cloth",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -706,32 +696,32 @@
       {
         "factId": "sku-fact-1",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-1",
-        "quote": "Napster Sofa Cum Bed 3 seater (Fabric, Indigo Blue) Ever looked at your sofa and thought, “This should totally be a bed”?"
+        "passageId": "source-selected-product-passage-13",
+        "quote": "Home Sofabeds Napster Sofa Cum Bed 3 seater (Fabric, Indigo Blue) Skip to product information 4.7/5 ★ | 133 4.7/5 ★ | 133 Link Close share Copy link Open media 1 in modal Open media 2 in modal Play video Open media 3 in modal Open media 4 in modal Open media 5 in modal Open media 6 in modal Open media 7 in modal Open media 8 in modal 1 / of 8 Spacious Seat 5-in-1 Usage Sag Resistant Napster Sofa Cum Bed 3 seater (Fabric, Indigo Blue) Napster Sofa Cum Bed 3 seater (Fabric, Indigo Blue) Sofa cum Bed with easy-fold mechanism for comfort that adapts to you. ★★★★★ ★★★★★ 4.5/5 (115 reviews) Indigo Blue 4.7/5 ★ | 133 4.7/5 ★ | 133 Regular price ₹ 8,999 Sale price MRP: Regular price ₹ 14,999 ₹ 8,999 40% OFF (Inclusive of all taxes) Sale Sold out Taxes included."
       },
       {
         "factId": "sku-fact-2",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-27",
-        "quote": "Read more Product information Dimension 152.4cm x 74.9cm x 71.1cm (72\" x 60\" x 7.5 \") Length 152.4cm (72\") Depth 74.9cm (60\") Height 71.1cm (7.5\") Material Fabric Size 3 Seater Item Weight 16kg Color Indigo Blue Model Napster Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features Versatile 5-in-1 design Easy fold-out mechanism 3-Seater capacity Super simple unboxing."
+        "passageId": "source-selected-product-passage-7",
+        "quote": "Made with premium warp knit polyester fabric and firm high-density foam, it offers the perfect mix of support and snuggle."
       },
       {
         "factId": "sku-fact-3",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-46",
-        "quote": "Itsouter layer is crafted from premium 100% warp knit polyester fabric that’s smooth to the touch but tough enough for everyday lounging."
+        "passageId": "source-selected-product-passage-27",
+        "quote": "Read more Product information Dimension 152.4cm x 74.9cm x 71.1cm (72\" x 60\" x 7.5 \") Length 152.4cm (72\") Depth 74.9cm (60\") Height 71.1cm (7.5\") Material Fabric Size 3 Seater Item Weight 16kg Color Indigo Blue Model Napster Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features Versatile 5-in-1 design Easy fold-out mechanism 3-Seater capacity Super simple unboxing."
       },
       {
         "factId": "sku-fact-4",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-47",
-        "quote": "High-density foam that offers plush comfort with the firmness your back actually needs."
+        "passageId": "source-selected-product-passage-5",
+        "quote": "By night, it transforms into a spacious queen-size bed (72 x 60 x 7.5 inches), perfect for you or your always-crashing friends."
       },
       {
         "factId": "sku-fact-5",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-27",
-        "quote": "Read more Product information Dimension 152.4cm x 74.9cm x 71.1cm (72\" x 60\" x 7.5 \") Length 152.4cm (72\") Depth 74.9cm (60\") Height 71.1cm (7.5\") Material Fabric Size 3 Seater Item Weight 16kg Color Indigo Blue Model Napster Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features Versatile 5-in-1 design Easy fold-out mechanism 3-Seater capacity Super simple unboxing."
+        "passageId": "source-selected-product-passage-28",
+        "quote": "Free Home Delivery 100% Manufactured in India Benefits Turns Into a Plush Queen-Size Bed 2 Supportive Cushions for lumbar support = Happy Back Easy to use, fold-out mechanism Made with with premium durable materials for long-lasting support Available in 2 colour Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
       },
       {
         "factId": "sku-fact-6",
@@ -746,12 +736,6 @@
         "quote": "Free Home Delivery 100% Manufactured in India Benefits Turns Into a Plush Queen-Size Bed 2 Supportive Cushions for lumbar support = Happy Back Easy to use, fold-out mechanism Made with with premium durable materials for long-lasting support Available in 2 colour Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
       },
       {
-        "factId": "sku-fact-8",
-        "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-27",
-        "quote": "Read more Product information Dimension 152.4cm x 74.9cm x 71.1cm (72\" x 60\" x 7.5 \") Length 152.4cm (72\") Depth 74.9cm (60\") Height 71.1cm (7.5\") Material Fabric Size 3 Seater Item Weight 16kg Color Indigo Blue Model Napster Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features Versatile 5-in-1 design Easy fold-out mechanism 3-Seater capacity Super simple unboxing."
-      },
-      {
         "factId": "sku-selected-variant",
         "sourceId": "source-selected-variant-record",
         "passageId": "source-selected-variant-record-passage-1",
@@ -759,7 +743,7 @@
       }
     ],
     "collectedAt": "2026-11-04T23:37:13.616Z",
-    "jobId": "creative-b20ded75-48ae-4f5a-911b-3ffb615344da"
+    "jobId": "creative-d35a51e2-a858-4622-aad8-18181260d4ec"
   },
   "productFields": {
     "version": 1,

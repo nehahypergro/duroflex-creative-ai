@@ -485,7 +485,7 @@
     "pageUrl": "https://www.duroflexworld.com/products/duro-octave-sofa-3s-fab-dian003",
     "snapshot": "snapshot-1791916674368-4c38e7",
     "identityStatus": "matched",
-    "identityNote": "The selected catalogue record’s SKU matches the selected page SKU. The page title identifies the Octave 3 Seater Water & Stain Repellent Fabric - Honey; no conflict is evident. The record’s selected option is Default Title.",
+    "identityNote": "The selected page title and SKU match the requested Octave 3 Seater Water & Stain Repellent Fabric - Honey. The selected catalogue record names its variant Default Title.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -500,7 +500,7 @@
       {
         "id": "sku-fact-1",
         "kind": "product",
-        "text": "Octave 3 Seater Water & Stain Repellent Fabric - Honey (SKU OCTAVESOFA3SFABDIAN003).",
+        "text": "Octave 3 Seater Water & Stain Repellent Fabric - Honey",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -510,7 +510,7 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "The product is fabric.",
+        "text": "The product is fabric-upholstered.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -520,7 +520,7 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "“Wide seats & high back design for superior support.”",
+        "text": "The selected page states: “Water & Stain Repellent Fabric.”",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -530,7 +530,7 @@
       {
         "id": "sku-fact-4",
         "kind": "product",
-        "text": "“Curated 7\" premium Duroflex foam with zig-zag spring for superior cushioned comfort.”",
+        "text": "Wide seats & high back design for superior support.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -540,7 +540,7 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "“Soft, abrasion-resistant material.”",
+        "text": "Curated 7\" premium Duroflex foam with zig-zag spring for superior cushioned comfort.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -550,7 +550,7 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "Dimensions: 82.6\" x 36.6\" x 33\" (210 x 93 x 84 cm).",
+        "text": "Available in linear and day-bed configurations.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -560,7 +560,7 @@
       {
         "id": "sku-fact-7",
         "kind": "product",
-        "text": "“The product comes with a 3 Years of conditional warranty.”",
+        "text": "The product comes with a 3 Years of conditional warranty.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -570,7 +570,7 @@
       {
         "id": "sku-fact-8",
         "kind": "product",
-        "text": "Assembly Required: Yes, Provided by Duroflex Experts.",
+        "text": "Assembly required: Yes, Provided by Duroflex Experts.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -594,14 +594,14 @@
       {
         "factId": "sku-fact-3",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-4",
-        "quote": "Start video shopping with our Expert Call now Wide seats & high back design Linear & day-bed configurations Curated 7\" premium Duroflex foam 3 premium fabric options Know more about the product Features + Wide seats & high back design for superior support."
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Octave 3 Seater Water & Stain Repellent Fabric - Honey Product Details Overview Reviews Mattress Quiz --> FAQs --> Home Octave 3 Seater Water & Stain Repellent Fabric - Honey Skip to product information Zoom Open media 1 in modal --> --> Link Close share Copy link Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link Skip to product information Zoom Open media 1 in modal Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link 4.6/5 (25 reviews) Octave 3 Seater Water & Stain Repellent Fabric - Honey Octave 3 Seater Water & Stain Repellent Fabric - Honey Regular price ₹ 58,163.00 (Incl of all Taxes) Regular price MRP: ₹ 77 550.00 Sale price ₹ 58,163.00 24% off 25% off (Incl of all Taxes) Unit price /  per  Sale Sold out OCTAVESOFA3SFABDIAN003 35 25121010800010200 ₹ Unlock Gold Voucher ₹8,000 on orders above ₹2L · ₹15,000 above ₹2.5L · ₹30,000 above ₹3L ₹8,000 on orders above ₹2L ₹15,000 above ₹2.5L ₹30,000 above ₹3L ₹8,000 on orders above ₹2L Color Honey Dried herb Sedona sage Dark earth Pistachio shell Cappuccino Celestial blue Seating Capacity 3 Seater 1 Seater 2 Seater 2s + Day Bed LH 2s + Day Bed RH 3 Seater + Day Bed LH 3 Seater + Day Bed RH"
       },
       {
         "factId": "sku-fact-4",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-5",
-        "quote": "Available in linear and day-bed configurations Curated 7\" premium Duroflex foam with zig-zag spring for superior cushioned comfort. 3 premium fabric options 16 colour options Soft, abrasion-resistant material."
+        "passageId": "source-selected-product-passage-4",
+        "quote": "Start video shopping with our Expert Call now Wide seats & high back design Linear & day-bed configurations Curated 7\" premium Duroflex foam 3 premium fabric options Know more about the product Features + Wide seats & high back design for superior support."
       },
       {
         "factId": "sku-fact-5",
@@ -612,8 +612,8 @@
       {
         "factId": "sku-fact-6",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-6",
-        "quote": "Product specifications + Features Details Dimensions 82.6\" x 36.6\" x 33\" (210 x 93 x 84 cm) Color Name Honey Length 82.6\" (210 cm) Width 36.6\" (93 cm) Height 33\" (84 cm) Gross weight(Kg) 90 Net weight(Kg) 80 Warranty 3 Years Warranty Assembly Required Yes, Provided by Duroflex Experts Care instructions + Prevent Moisture Exposure Avoid exposure to water or prolonged moisture Keep Away From Sunligh Keep away from direct heat or sunlight Vacuum or Brush Weekly Vacuum periodically with a soft bristle brush Place on a Solid Floor Avoid food/drink spills."
+        "passageId": "source-selected-product-passage-5",
+        "quote": "Available in linear and day-bed configurations Curated 7\" premium Duroflex foam with zig-zag spring for superior cushioned comfort. 3 premium fabric options 16 colour options Soft, abrasion-resistant material."
       },
       {
         "factId": "sku-fact-7",
@@ -635,6 +635,6 @@
       }
     ],
     "collectedAt": "2026-10-13T18:37:54.368Z",
-    "jobId": "creative-e30c5b06-c441-40b0-85e5-03f733ea4f00"
+    "jobId": "creative-ed41a642-916a-4344-9823-d4ef34145936"
   }
 }

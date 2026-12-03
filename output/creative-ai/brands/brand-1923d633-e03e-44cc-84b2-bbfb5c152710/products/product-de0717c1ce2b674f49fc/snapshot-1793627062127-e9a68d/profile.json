@@ -3754,7 +3754,7 @@
     "pageUrl": "https://www.duroflexworld.com/products/quboid-qube-cell-technology-cooling-mattress",
     "snapshot": "snapshot-1793627062127-e9a68d",
     "identityStatus": "matched",
-    "identityNote": "The selected page title matches “Quboid Arctic Ice Qube Cell Technology Mattress.” The saved selected variant is Queen / 72 x 60 (183 cm x 152 cm) / 8 (20.3 cm), SKU QUBCF720060000800CRM, variant ID 51541037908100. The different metadata SKU does not override the saved selected variant.",
+    "identityNote": "The selected page title matches “Quboid Arctic Ice Qube Cell Technology Mattress.” The saved exact variant is Queen / 72 x 60 (183 cm x 152 cm) / 8 (20.3 cm); the different page metadata SKU does not override the selected variant record.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -3769,7 +3769,7 @@
       {
         "id": "sku-fact-1",
         "kind": "product",
-        "text": "Quboid Arctic Ice Qube Cell Technology Mattress",
+        "text": "Product: Quboid Arctic Ice Qube Cell Technology Mattress.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -3779,7 +3779,7 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "Selected option: Queen / 72 x 60 (183 cm x 152 cm) / 8 (20.3 cm).",
+        "text": "Selected variant: Queen / 72 x 60 (183 cm x 152 cm) / 8 (20.3 cm).",
         "status": "unverified",
         "sourceIds": [
           "source-selected-product"
@@ -3789,7 +3789,7 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "Qube Cell Technology uses a unique cube-like foam structure that combines high-density and high-resilient foam.",
+        "text": "The product specifications state a Medium Soft mattress feel.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -3799,7 +3799,7 @@
       {
         "id": "sku-fact-4",
         "kind": "product",
-        "text": "The 3 Zone Copper Infused NRG Layer de-stresses your muscles.",
+        "text": "The product specifications list High Density Foam as the material.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -3809,7 +3809,7 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "The NRG grooves contours the curves of the body and enables circulation.",
+        "text": "Qube Cell Technology uses a unique cube-like foam structure that combines high-density and high-resilient foam, offering both luxurious comfort and precise body support, while maximizing airflow for a cooler sleep.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -3819,7 +3819,7 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "The 3-Zone Technology gives differentiated body support.",
+        "text": "The 3 Zone Copper Infused NRG Layer de-stresses your muscles.",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -3829,8 +3829,8 @@
       {
         "id": "sku-fact-7",
         "kind": "product",
-        "text": "Fabric Comprises 40% Recycled Yarns",
-        "status": "supported",
+        "text": "Fabric Comprises 40% Recycled Yarns.",
+        "status": "unverified",
         "sourceIds": [
           "source-selected-product"
         ],
@@ -3863,26 +3863,26 @@
       {
         "factId": "sku-fact-3",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-32",
-        "quote": "Revolutionizing Comfort and Support Qube Cell Technology uses a unique cube-like foam structure that combines high-density and high-resilient foam, offering both luxurious comfort and precise body support, while maximizing airflow for a cooler sleep."
+        "passageId": "source-selected-product-passage-8",
+        "quote": "specifications + Features Details Mattress Feel Medium Soft Length 75\" (191 cm) Depth 48\" (122 cm) Height 8\" (20.3 cm) Material High Density Foam Size Double Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 78\" (198 cm) Depth 48\" (122 cm) Height 8\" (20.3 cm) Material High Density Foam Size Double Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 72\" (183 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 72\" (183 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 75\" (191 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 75\" (191 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 78\" (198 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications +"
       },
       {
         "factId": "sku-fact-4",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-33",
-        "quote": "The 3 Zone Copper Infused NRG Layer de-stresses your muscles."
+        "passageId": "source-selected-product-passage-8",
+        "quote": "specifications + Features Details Mattress Feel Medium Soft Length 75\" (191 cm) Depth 48\" (122 cm) Height 8\" (20.3 cm) Material High Density Foam Size Double Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 78\" (198 cm) Depth 48\" (122 cm) Height 8\" (20.3 cm) Material High Density Foam Size Double Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 72\" (183 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 72\" (183 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 75\" (191 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 75\" (191 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Soft Length 78\" (198 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material High Density Foam Size Queen Top Style Tight Top Color Cream Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications +"
       },
       {
         "factId": "sku-fact-5",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-34",
-        "quote": "The NRG grooves contours the curves of the body and enables circulation."
+        "passageId": "source-selected-product-passage-32",
+        "quote": "Revolutionizing Comfort and Support Qube Cell Technology uses a unique cube-like foam structure that combines high-density and high-resilient foam, offering both luxurious comfort and precise body support, while maximizing airflow for a cooler sleep."
       },
       {
         "factId": "sku-fact-6",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-35",
-        "quote": "The 3-Zone Technology gives differentiated body support."
+        "passageId": "source-selected-product-passage-33",
+        "quote": "The 3 Zone Copper Infused NRG Layer de-stresses your muscles."
       },
       {
         "factId": "sku-fact-7",
@@ -3904,7 +3904,7 @@
       }
     ],
     "collectedAt": "2026-11-02T13:44:22.127Z",
-    "jobId": "creative-cae700de-04ab-4d46-bafd-34da2afd1e8a"
+    "jobId": "creative-779df103-7a7b-4d4c-854b-4e716605a56a"
   },
   "productFields": {
     "version": 1,

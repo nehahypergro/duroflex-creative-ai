@@ -1065,7 +1065,162 @@
     "Asset folder roles inferred from page sections; inspect before reuse.",
     "Only media exposed in HTML / official product JSON is discoverable; protected or client-only assets may be missing."
   ],
-  "audit": null,
+  "audit": {
+    "pageUrl": "https://mysleepyhead.com/products/prime-premium-bodyiq-orthopedic-memory-foam-mattress",
+    "snapshot": "snapshot-1794727302021-b546de",
+    "identityStatus": "matched",
+    "identityNote": "The selected product title matches the page title. The saved selected catalogue record identifies Queen / 72 x 60 (183 cm x 152 cm) / 6 (15.2cm), SKU SHPRM720060000600FP. The different page metadata SKU is not treated as a selected-variant conflict; the page’s default display is not the selected variant.",
+    "facts": [
+      {
+        "id": "sku-selected-variant",
+        "kind": "product",
+        "text": "The explicitly selected official product variant is Queen / 72 x 60 (183 cm x 152 cm) / 6 (15.2cm); SKU SHPRM720060000600FP; variant ID 52531737591992. Exact saved options: Size: Queen; Dimensions: 72 x 60 (183 cm x 152 cm); Height: 6 (15.2cm).",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-variant-record"
+        ],
+        "essential": true
+      },
+      {
+        "id": "sku-fact-1",
+        "kind": "product",
+        "text": "Prime - Premium BodyIQ Orthopedic Memory Foam Mattress.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-2",
+        "kind": "product",
+        "text": "The selected variant is Queen, with the page listing a 72 x 60 (183 cm x 152 cm) dimension option.",
+        "status": "unverified",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-3",
+        "kind": "product",
+        "text": "Material: Memory Foam.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-4",
+        "kind": "product",
+        "text": "The mattress has three foam layers: Advanced convoluted comfort foam, BodyIQ orthopedic memory foam and Ultra support foam.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-5",
+        "kind": "product",
+        "text": "The product description offers a choice between plush Advanced Convoluted Comfort Foam and firm Ultra Support Foam in a two-sided design.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-6",
+        "kind": "product",
+        "text": "The product has a premium knitted, breathable fabric cover.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-7",
+        "kind": "product",
+        "text": "The product has a washable zipper cover.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-8",
+        "kind": "product",
+        "text": "The listed mattress feel is Medium Firm.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      }
+    ],
+    "evidence": [
+      {
+        "factId": "sku-fact-1",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-13",
+        "quote": "Read more Product information Mattress Feel Medium Firm Dimension 72\" x 36\" x 6\" Length 72\" (183 cm) Depth 36\" (91 cm) Heigth 6\" (15.2 cm) Size Single Color White Model Prime Warranty 10 Years Warranty Assembly Required DIY (Do-It-Yourself) Mattres Feel Medium Firm Material Memory Foam Additional Details Features BodyIQ Orthopedic Memory Foam: Crafted through thorough scientific processes, India's exclusive innovation, intelligently adapting to and accommodating any sleeping posture."
+      },
+      {
+        "factId": "sku-fact-2",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-6",
+        "quote": "Home Mattresses Prime - Premium BodyIQ Orthopedic Memory Foam Mattress Skip to product information 4.7/5 ★ | 120 4.7/5 ★ | 120 Link Close share Copy link Open media 1 in modal Open media 2 in modal Open media 3 in modal Open media 4 in modal Open media 5 in modal Open media 6 in modal Open media 7 in modal 1 / of 7 Zero Motion Transfer Pressure Relief Sleep Prime - Premium BodyIQ Orthopedic Memory Foam Mattress Prime - Premium BodyIQ Orthopedic Memory Foam Mattress Pressure relieving comfort with BodyIQ Memory Foam ★★★★★ ★★★★★ 4.5/5 (75 reviews) Single / 72 x 36 (183 cm x 92 cm) / 6 (15.2cm) Size Single Variant sold out or unavailable Double Variant sold out or unavailable Queen Variant sold out or unavailable King Variant sold out or unavailable Dimensions 72 x 36 (183 cm x 92 cm) Variant sold out or unavailable 75 x 36 (191 cm x 92 cm) Variant sold out or unavailable 78 x 36 (198 cm x 92 cm) Variant sold out or unavailable 72 x 48 (183 cm x 122 cm) Variant sold out or unavailable 75 x 48 (191 cm x 122 cm) Variant sold out or unavailable 78 x 48 (198 cm x 122 cm) Variant sold out or unavailable 72 x 60 (183 cm x 152 cm) Variant sold out or unavailable 75 x 60 (191 cm x 152 cm) Variant sold out or unavailable 78 x 60 (198 cm x 152 cm) Variant sold out or unavailable 72 x 72 (183 cm x 183 cm) Variant sold out or unavailable 75 x 72 (191 cm x 183 cm) Variant sold out or unavailable 78 x 72 (198 cm x 183 cm) Variant sold out or unavailable Height 6 (15.2cm) Variant sold out or unavailable 8 (20.3cm) Variant sold out or unavailable 4.7/5 ★ | 120 4.7/5 ★ | 120 Regular price ₹ 12,853 Sale price MRP: Regular price ₹ 13,529 ₹ 12,853 5% OFF (Inclusive of all taxes) Sale Sold out Taxes included."
+      },
+      {
+        "factId": "sku-fact-3",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-13",
+        "quote": "Read more Product information Mattress Feel Medium Firm Dimension 72\" x 36\" x 6\" Length 72\" (183 cm) Depth 36\" (91 cm) Heigth 6\" (15.2 cm) Size Single Color White Model Prime Warranty 10 Years Warranty Assembly Required DIY (Do-It-Yourself) Mattres Feel Medium Firm Material Memory Foam Additional Details Features BodyIQ Orthopedic Memory Foam: Crafted through thorough scientific processes, India's exclusive innovation, intelligently adapting to and accommodating any sleeping posture."
+      },
+      {
+        "factId": "sku-fact-4",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-15",
+        "quote": "Now you won't be disturbed by your partner's movements while you sleep Benefits Multi-layered Support: With 3 layers - Advanced convoluted comfort foam, BodyIQ orthopedic memory foam and Ultra support foam Luxurious Quilted Fabric: Experience the ultimate in softness and comfort with our premium knitted, breathable fabric cover."
+      },
+      {
+        "factId": "sku-fact-5",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Prime - Premium BodyIQ Orthopedic Memory Foam Mattress Two-sided design: Offers a choice between plush Advanced Convoluted Comfort Foam and firm Ultra Support Foam for personalized comfort."
+      },
+      {
+        "factId": "sku-fact-6",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-15",
+        "quote": "Now you won't be disturbed by your partner's movements while you sleep Benefits Multi-layered Support: With 3 layers - Advanced convoluted comfort foam, BodyIQ orthopedic memory foam and Ultra support foam Luxurious Quilted Fabric: Experience the ultimate in softness and comfort with our premium knitted, breathable fabric cover."
+      },
+      {
+        "factId": "sku-fact-7",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-16",
+        "quote": "It wicks moisture and dries quickly, it is abrasion and pilling-resistant Washable zipper cover Warranty Period 10 Years Warranty Care Instructions Always place the mattress on flat surface Returns & Replacements 10 days Replacement Policy FREE SHIPPING BEST PRICE GUARANTEE AESTHETIC LOOK Bought Together Overview Reviews FAQs Product added to cart Add to cart Couldn't load pickup availability Refresh Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Pressure Relieving Comfort Get ready to elevate your sleep game with the Sleepyhead Prime Mattress Introducing the Sleepyhead Prime Mattress, a game-changer in the world of sleep technology."
+      },
+      {
+        "factId": "sku-fact-8",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-13",
+        "quote": "Read more Product information Mattress Feel Medium Firm Dimension 72\" x 36\" x 6\" Length 72\" (183 cm) Depth 36\" (91 cm) Heigth 6\" (15.2 cm) Size Single Color White Model Prime Warranty 10 Years Warranty Assembly Required DIY (Do-It-Yourself) Mattres Feel Medium Firm Material Memory Foam Additional Details Features BodyIQ Orthopedic Memory Foam: Crafted through thorough scientific processes, India's exclusive innovation, intelligently adapting to and accommodating any sleeping posture."
+      },
+      {
+        "factId": "sku-selected-variant",
+        "sourceId": "source-selected-variant-record",
+        "passageId": "source-selected-variant-record-passage-1",
+        "quote": "The explicitly selected official product variant is Queen / 72 x 60 (183 cm x 152 cm) / 6 (15.2cm); SKU SHPRM720060000600FP; variant ID 52531737591992. Exact saved options: Size: Queen; Dimensions: 72 x 60 (183 cm x 152 cm); Height: 6 (15.2cm)."
+      }
+    ],
+    "collectedAt": "2026-11-15T07:21:42.021Z",
+    "jobId": "creative-438c9654-cf8b-4a8b-8de3-0409776f814f"
+  },
   "productFields": {
     "version": 1,
     "entries": [

@@ -1340,7 +1340,7 @@
     "pageUrl": "https://www.duroflexworld.com/products/new-posture-perfect?variant=51541059862660",
     "snapshot": "snapshot-1792609721322-766fee",
     "identityStatus": "matched",
-    "identityNote": "The requested name matches the selected page title. The selected Queen / 72 x 60 (183 cm x 152 cm) / 8 (20.3 cm) option appears in the page’s variant list. The different metadata SKU reflects another default option, not a conflict with the saved selected variant.",
+    "identityNote": "The requested product title matches the selected page. The saved catalogue record identifies the Queen / 72 x 60 / 8 variant; the page metadata SKU is not treated as a conflicting selected variant.",
     "facts": [
       {
         "id": "sku-selected-variant",
@@ -1355,7 +1355,7 @@
       {
         "id": "sku-fact-1",
         "kind": "product",
-        "text": "Posture Perfect Pocket Spring Orthopedic Mattress.",
+        "text": "Posture Perfect Pocket Spring Orthopedic Mattress",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1365,8 +1365,8 @@
       {
         "id": "sku-fact-2",
         "kind": "product",
-        "text": "Selected variant: Queen / 72 x 60 (183 cm x 152 cm) / 8 (20.3 cm).",
-        "status": "unverified",
+        "text": "Queen | 72 x 60 (183 cm x 152 cm) | 8 (20.3 cm)",
+        "status": "supported",
         "sourceIds": [
           "source-selected-product"
         ],
@@ -1375,7 +1375,7 @@
       {
         "id": "sku-fact-3",
         "kind": "product",
-        "text": "The mattress combines pocket springs and memory foam.",
+        "text": "A pocket spring mattress with memory foam",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1385,7 +1385,7 @@
       {
         "id": "sku-fact-4",
         "kind": "product",
-        "text": "The mattress core features a 3-zoned pocket spring layer.",
+        "text": "The core of the mattress features a 3-zoned pocket spring layer",
         "status": "supported",
         "sourceIds": [
           "source-selected-product"
@@ -1395,8 +1395,8 @@
       {
         "id": "sku-fact-5",
         "kind": "product",
-        "text": "For the Queen 72 x 60 (183 cm x 152 cm) option, the listed mattress feel is Medium.",
-        "status": "unverified",
+        "text": "It has a Euro top finish with memory foam quilting",
+        "status": "supported",
         "sourceIds": [
           "source-selected-product"
         ],
@@ -1405,8 +1405,8 @@
       {
         "id": "sku-fact-6",
         "kind": "product",
-        "text": "For the Queen 72 x 60 (183 cm x 152 cm) option, the listed top style is Euro Top.",
-        "status": "unverified",
+        "text": "With zero motion transfer, your sleep stays peaceful — no matter how much your partner moves beside you.",
+        "status": "supported",
         "sourceIds": [
           "source-selected-product"
         ],
@@ -1415,8 +1415,8 @@
       {
         "id": "sku-fact-7",
         "kind": "product",
-        "text": "For the Queen 72 x 60 (183 cm x 152 cm) option, the listed color is White.",
-        "status": "unverified",
+        "text": "The product comes with a 10 Years of conditional warranty.",
+        "status": "supported",
         "sourceIds": [
           "source-selected-product"
         ],
@@ -1451,20 +1451,20 @@
       {
         "factId": "sku-fact-5",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-12",
-        "quote": "48\" (122 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Double Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 48\" (122 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Double Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 72\" (183 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 72\" (183 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 75\" (191 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 75\" (191 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top"
+        "passageId": "source-selected-product-passage-55",
+        "quote": "It has a Euro top finish with memory foam quilting, zero motion transfer technology, and uses 40% recycled yarn in its eco-friendly fabric."
       },
       {
         "factId": "sku-fact-6",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-12",
-        "quote": "48\" (122 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Double Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 48\" (122 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Double Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 72\" (183 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 72\" (183 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 75\" (191 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 75\" (191 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top"
+        "passageId": "source-selected-product-passage-45",
+        "quote": "With zero motion transfer, your sleep stays peaceful — no matter how much your partner moves beside you."
       },
       {
         "factId": "sku-fact-7",
         "sourceId": "source-selected-product",
-        "passageId": "source-selected-product-passage-12",
-        "quote": "48\" (122 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Double Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 48\" (122 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Double Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 72\" (183 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 72\" (183 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 75\" (191 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 75\" (191 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 60\" (152 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top Color White Warranty 10 Years Assembly Required DIY (Do It Yourself) Product specifications + Features Details Mattress Feel Medium Length 78\" (198 cm) Depth 66\" (168 cm) Height 8\" (20.3 cm) Material Pocket Spring Size Queen Top Style Euro Top"
+        "passageId": "source-selected-product-passage-29",
+        "quote": "The product comes with a 10 Years of conditional warranty."
       },
       {
         "factId": "sku-selected-variant",
@@ -1474,6 +1474,6 @@
       }
     ],
     "collectedAt": "2026-10-21T19:08:41.322Z",
-    "jobId": "creative-4cd1ae63-49be-4cd5-9a44-33aaff398afd"
+    "jobId": "creative-0eb3254e-16b3-4dbe-8441-a2d161efea4d"
   }
 }

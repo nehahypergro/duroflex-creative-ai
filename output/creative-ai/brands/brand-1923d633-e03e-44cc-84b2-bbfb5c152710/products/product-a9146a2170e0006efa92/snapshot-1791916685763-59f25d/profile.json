@@ -499,5 +499,160 @@
     "Asset folder roles inferred from page sections; inspect before reuse.",
     "Only media exposed in HTML / official product JSON is discoverable; protected or client-only assets may be missing."
   ],
-  "audit": null
+  "audit": {
+    "pageUrl": "https://www.duroflexworld.com/products/duro-crescendo-sofa-3day-bed-lh-complea-fern30",
+    "snapshot": "snapshot-1791916685763-59f25d",
+    "identityStatus": "matched",
+    "identityNote": "The requested name matches the selected page title and SKU. The page also lists “Black forest” as its Color Name despite the title saying “Golden Orange”; this colour discrepancy is unresolved.",
+    "facts": [
+      {
+        "id": "sku-selected-variant",
+        "kind": "product",
+        "text": "The explicitly selected official product variant is Default Title; SKU CRESCENDO3DBLHCOMLFERN30; variant ID 50650320437380.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-variant-record"
+        ],
+        "essential": true
+      },
+      {
+        "id": "sku-fact-1",
+        "kind": "product",
+        "text": "Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-2",
+        "kind": "product",
+        "text": "SKU CRESCENDO3DBLHCOMLFERN30",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-3",
+        "kind": "product",
+        "text": "The product title identifies its material as leatherette fabric.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-4",
+        "kind": "product",
+        "text": "Lounger on the left side when viewed from the front",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-5",
+        "kind": "product",
+        "text": "7-way adjustable headrests",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-6",
+        "kind": "product",
+        "text": "Curated 7\" premium Duroflex foam with zig-zag spring for superior cushioned comfort.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-7",
+        "kind": "product",
+        "text": "Glossy gun metal finish legs",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-8",
+        "kind": "product",
+        "text": "The specifications list “Color Name Black forest”; this conflicts with the product title’s “Golden Orange” colour, and the source does not resolve the discrepancy.",
+        "status": "unverified",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      }
+    ],
+    "evidence": [
+      {
+        "factId": "sku-fact-1",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Product Details Overview Reviews Mattress Quiz --> FAQs --> Home Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Skip to product information Zoom Open media 1 in modal --> --> Link Close share Copy link Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link Skip to product information Zoom Open media 1 in modal Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link 4.6/5 (10 reviews) Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Lounger on the left side when viewed from the front Regular price ₹ 87,188.00 (Incl of all Taxes) Regular price MRP: ₹ 96 875.00 Sale price ₹ 87,188.00 9% off 10% off (Incl of all Taxes) Unit price /  per  Sale Sold out CRESCENDO3DBLHCOMLFERN30 38 25123011101010201 ₹ Unlock Gold Voucher ₹8,000 on orders above ₹2L · ₹15,000 above ₹2.5L · ₹30,000 above ₹3L ₹8,000 on orders above ₹2L ₹15,000 above ₹2.5L ₹30,000 above ₹3L ₹8,000 on orders above ₹2L Color Golden Orange Tobacco Brown Black forest Pewter Grey Pebble Seating Capacity 3s + Day Bed LH 1"
+      },
+      {
+        "factId": "sku-fact-2",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Product Details Overview Reviews Mattress Quiz --> FAQs --> Home Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Skip to product information Zoom Open media 1 in modal --> --> Link Close share Copy link Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link Skip to product information Zoom Open media 1 in modal Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link 4.6/5 (10 reviews) Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Lounger on the left side when viewed from the front Regular price ₹ 87,188.00 (Incl of all Taxes) Regular price MRP: ₹ 96 875.00 Sale price ₹ 87,188.00 9% off 10% off (Incl of all Taxes) Unit price /  per  Sale Sold out CRESCENDO3DBLHCOMLFERN30 38 25123011101010201 ₹ Unlock Gold Voucher ₹8,000 on orders above ₹2L · ₹15,000 above ₹2.5L · ₹30,000 above ₹3L ₹8,000 on orders above ₹2L ₹15,000 above ₹2.5L ₹30,000 above ₹3L ₹8,000 on orders above ₹2L Color Golden Orange Tobacco Brown Black forest Pewter Grey Pebble Seating Capacity 3s + Day Bed LH 1"
+      },
+      {
+        "factId": "sku-fact-3",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Product Details Overview Reviews Mattress Quiz --> FAQs --> Home Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Skip to product information Zoom Open media 1 in modal --> --> Link Close share Copy link Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link Skip to product information Zoom Open media 1 in modal Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link 4.6/5 (10 reviews) Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Lounger on the left side when viewed from the front Regular price ₹ 87,188.00 (Incl of all Taxes) Regular price MRP: ₹ 96 875.00 Sale price ₹ 87,188.00 9% off 10% off (Incl of all Taxes) Unit price /  per  Sale Sold out CRESCENDO3DBLHCOMLFERN30 38 25123011101010201 ₹ Unlock Gold Voucher ₹8,000 on orders above ₹2L · ₹15,000 above ₹2.5L · ₹30,000 above ₹3L ₹8,000 on orders above ₹2L ₹15,000 above ₹2.5L ₹30,000 above ₹3L ₹8,000 on orders above ₹2L Color Golden Orange Tobacco Brown Black forest Pewter Grey Pebble Seating Capacity 3s + Day Bed LH 1"
+      },
+      {
+        "factId": "sku-fact-4",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Product Details Overview Reviews Mattress Quiz --> FAQs --> Home Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Skip to product information Zoom Open media 1 in modal --> --> Link Close share Copy link Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link Skip to product information Zoom Open media 1 in modal Zoom Open media 2 in modal --> --> Link Close share Copy link Zoom Open media 3 in modal --> --> Link Close share Copy link Zoom Open media 4 in modal --> --> Link Close share Copy link Zoom Open media 5 in modal --> --> Link Close share Copy link Zoom Open media 6 in modal --> --> Link Close share Copy link Zoom Open media 7 in modal --> --> Link Close share Copy link 4.6/5 (10 reviews) Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Cresendo 3 Seater with LH Lounger Leatherette fabric - Golden Orange Lounger on the left side when viewed from the front Regular price ₹ 87,188.00 (Incl of all Taxes) Regular price MRP: ₹ 96 875.00 Sale price ₹ 87,188.00 9% off 10% off (Incl of all Taxes) Unit price /  per  Sale Sold out CRESCENDO3DBLHCOMLFERN30 38 25123011101010201 ₹ Unlock Gold Voucher ₹8,000 on orders above ₹2L · ₹15,000 above ₹2.5L · ₹30,000 above ₹3L ₹8,000 on orders above ₹2L ₹15,000 above ₹2.5L ₹30,000 above ₹3L ₹8,000 on orders above ₹2L Color Golden Orange Tobacco Brown Black forest Pewter Grey Pebble Seating Capacity 3s + Day Bed LH 1"
+      },
+      {
+        "factId": "sku-fact-5",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-4",
+        "quote": "Start video shopping with our Expert Call now 7-way adjustable headrests Linear & day bed configurations Curated 7\" premium Duroflex foam Glossy gun metal finish legs Premium leatherette material Know more about the product Features + 7-way adjustable headrests Available in linear and day-bed configurations Curated 7\" premium Duroflex foam with zig-zag spring for superior cushioned comfort."
+      },
+      {
+        "factId": "sku-fact-6",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-4",
+        "quote": "Start video shopping with our Expert Call now 7-way adjustable headrests Linear & day bed configurations Curated 7\" premium Duroflex foam Glossy gun metal finish legs Premium leatherette material Know more about the product Features + 7-way adjustable headrests Available in linear and day-bed configurations Curated 7\" premium Duroflex foam with zig-zag spring for superior cushioned comfort."
+      },
+      {
+        "factId": "sku-fact-7",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-5",
+        "quote": "Glossy gun metal finish legs Premium leatherette material 5 rich colour options Product specifications + Features Details Dimensions 95.2\" x 75.9\" x 77.5\" (242 x 193 x 97) Color Name Black forest Length 95.2\" (242 cm) Width 75.9\" (193 cm) Height 77.5\" (97 cm) Gross weight(Kg) 112 Net weight(Kg) 100 Warranty 3 Years Warranty Assembly Required Yes, Provided by Duroflex Experts Care instructions + Prevent Moisture Exposure Avoid exposure to water or prolonged moisture Keep Away From Sunligh Keep away from direct heat or sunlight Vacuum or Brush Weekly Vacuum periodically with a soft bristle brush Place on a Solid Floor Avoid food/drink spills."
+      },
+      {
+        "factId": "sku-fact-8",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-5",
+        "quote": "Glossy gun metal finish legs Premium leatherette material 5 rich colour options Product specifications + Features Details Dimensions 95.2\" x 75.9\" x 77.5\" (242 x 193 x 97) Color Name Black forest Length 95.2\" (242 cm) Width 75.9\" (193 cm) Height 77.5\" (97 cm) Gross weight(Kg) 112 Net weight(Kg) 100 Warranty 3 Years Warranty Assembly Required Yes, Provided by Duroflex Experts Care instructions + Prevent Moisture Exposure Avoid exposure to water or prolonged moisture Keep Away From Sunligh Keep away from direct heat or sunlight Vacuum or Brush Weekly Vacuum periodically with a soft bristle brush Place on a Solid Floor Avoid food/drink spills."
+      },
+      {
+        "factId": "sku-selected-variant",
+        "sourceId": "source-selected-variant-record",
+        "passageId": "source-selected-variant-record-passage-1",
+        "quote": "The explicitly selected official product variant is Default Title; SKU CRESCENDO3DBLHCOMLFERN30; variant ID 50650320437380."
+      }
+    ],
+    "collectedAt": "2026-10-13T18:38:05.763Z",
+    "jobId": "creative-684754c8-997e-4f42-9aab-62730a8023b9"
+  }
 }

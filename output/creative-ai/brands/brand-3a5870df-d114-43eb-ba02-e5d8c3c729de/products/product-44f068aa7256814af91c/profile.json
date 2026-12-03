@@ -411,5 +411,160 @@
     "Asset folder roles inferred from page sections; inspect before reuse.",
     "Only media exposed in HTML / official product JSON is discoverable; protected or client-only assets may be missing."
   ],
-  "audit": null
+  "audit": {
+    "pageUrl": "https://mysleepyhead.com/products/sofa-bae-3-2-seater-sofa-set-grey-color",
+    "snapshot": "snapshot-1791916749638-31a972",
+    "identityStatus": "matched",
+    "identityNote": "Matched: the selected official SKU SHBE32SSSSG (variant ID 52455651737784; catalogue option “Default Title”) is bound to the supplied Sofa Bae 3+2 Seater Sofa Set page, which identifies the displayed option as Stone Grey / 3+2 Seater. No size or colour is inferred from image pixels.",
+    "facts": [
+      {
+        "id": "sku-selected-variant",
+        "kind": "product",
+        "text": "The explicitly selected official product variant is Default Title; SKU SHBE32SSSSG; variant ID 52455651737784.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-variant-record"
+        ],
+        "essential": true
+      },
+      {
+        "id": "sku-fact-1",
+        "kind": "product",
+        "text": "Sofa Bae - 3+2 Seater Sofa Set (Fabric, Stone Grey).",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-2",
+        "kind": "product",
+        "text": "The selected page displays the option as “Stone Grey / 3+2 Seater.”",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-3",
+        "kind": "product",
+        "text": "The product material is fabric.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-4",
+        "kind": "product",
+        "text": "Dimension: 3s - 190cm x 87cm x 92.5cm (74.8\" x 34.2\" x 36.4\"); 2s - 137cm x 87cm x 92.5cm (53.9\" x 34.2\" x 36.4\"). Length: 3s - 190cm (74.8\"); 2s - 137cm (52.9\"). Depth: 3s - 87cm (34.2\"); 2s - 87cm (34.2\"). Height: 3s - 92.5cm (36.4\"); 2s - 92.5cm (36.4\").",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-5",
+        "kind": "product",
+        "text": "The seat cushions are removable, so it’s super easy to keep clean.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-6",
+        "kind": "product",
+        "text": "Features include high density foam.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-7",
+        "kind": "product",
+        "text": "The product information specifies high quality 230 GSM polyester fabric.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      },
+      {
+        "id": "sku-fact-8",
+        "kind": "product",
+        "text": "The frame is made of hardwood.",
+        "status": "supported",
+        "sourceIds": [
+          "source-selected-product"
+        ],
+        "essential": false
+      }
+    ],
+    "evidence": [
+      {
+        "factId": "sku-fact-1",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-1",
+        "quote": "Sofa Bae - 3+2 Seater Sofa Set (Fabric, Stone Grey) A sofa designed to redefine the way you lounge."
+      },
+      {
+        "factId": "sku-fact-2",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-8",
+        "quote": "Home Sofas Sofa Bae - 3+2 Seater Sofa Set (Fabric, Stone Grey) Skip to product information 4.2/5 ★ | 1.3K 4.0/5 ★ | 224 Link Close share Copy link Open media 1 in modal Open media 2 in modal Open media 3 in modal Open media 4 in modal Open media 5 in modal Open media 6 in modal Open media 7 in modal Open media 8 in modal 1 / of 8 Adjustable Lounger Steady Build Fresh Feel Sofa Bae - 3+2 Seater Sofa Set (Fabric, Stone Grey) Sofa Bae - 3+2 Seater Sofa Set (Fabric, Stone Grey) Configurable sofa lounger designed for modern homes ★★★★★ ★★★★★ 4.8/5 (40 reviews) Stone Grey / 3+2 Seater 4.2/5 ★ | 1.3K 4.0/5 ★ | 224 Regular price ₹ 27,839 Sale price MRP: Regular price ₹ 45,999 ₹ 27,839 39% OFF (Inclusive of all taxes) Sale Sold out Taxes included."
+      },
+      {
+        "factId": "sku-fact-3",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-17",
+        "quote": "Read more Product information Dimension 3s - 190cm x 87cm x 92.5cm (74.8\" x 34.2\" x 36.4\")2s - 137cm x 87cm x 92.5cm (53.9\" x 34.2\" x 36.4\") Length 3s - 190cm (74.8\")2s - 137cm (52.9\") Depth 3s - 87cm (34.2\")2s - 87cm (34.2\") Height 3s - 92.5cm (36.4\")2s - 92.5cm (36.4\") Material Fabric Size 3+2 Seater Item Weight 72.3kg Color Stone Grey Model Sofa Bae Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features High density foam 10 days replacement Quality verfied Benefits Removeable seat cushion for better cleaning High quality 230 GSM polyester fabric Comfort Level - Medium firm Solid wood frame for long durability Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
+      },
+      {
+        "factId": "sku-fact-4",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-17",
+        "quote": "Read more Product information Dimension 3s - 190cm x 87cm x 92.5cm (74.8\" x 34.2\" x 36.4\")2s - 137cm x 87cm x 92.5cm (53.9\" x 34.2\" x 36.4\") Length 3s - 190cm (74.8\")2s - 137cm (52.9\") Depth 3s - 87cm (34.2\")2s - 87cm (34.2\") Height 3s - 92.5cm (36.4\")2s - 92.5cm (36.4\") Material Fabric Size 3+2 Seater Item Weight 72.3kg Color Stone Grey Model Sofa Bae Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features High density foam 10 days replacement Quality verfied Benefits Removeable seat cushion for better cleaning High quality 230 GSM polyester fabric Comfort Level - Medium firm Solid wood frame for long durability Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
+      },
+      {
+        "factId": "sku-fact-5",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-3",
+        "quote": "The seat cushions are removable, so it’s super easy to keep clean."
+      },
+      {
+        "factId": "sku-fact-6",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-17",
+        "quote": "Read more Product information Dimension 3s - 190cm x 87cm x 92.5cm (74.8\" x 34.2\" x 36.4\")2s - 137cm x 87cm x 92.5cm (53.9\" x 34.2\" x 36.4\") Length 3s - 190cm (74.8\")2s - 137cm (52.9\") Depth 3s - 87cm (34.2\")2s - 87cm (34.2\") Height 3s - 92.5cm (36.4\")2s - 92.5cm (36.4\") Material Fabric Size 3+2 Seater Item Weight 72.3kg Color Stone Grey Model Sofa Bae Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features High density foam 10 days replacement Quality verfied Benefits Removeable seat cushion for better cleaning High quality 230 GSM polyester fabric Comfort Level - Medium firm Solid wood frame for long durability Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
+      },
+      {
+        "factId": "sku-fact-7",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-17",
+        "quote": "Read more Product information Dimension 3s - 190cm x 87cm x 92.5cm (74.8\" x 34.2\" x 36.4\")2s - 137cm x 87cm x 92.5cm (53.9\" x 34.2\" x 36.4\") Length 3s - 190cm (74.8\")2s - 137cm (52.9\") Depth 3s - 87cm (34.2\")2s - 87cm (34.2\") Height 3s - 92.5cm (36.4\")2s - 92.5cm (36.4\") Material Fabric Size 3+2 Seater Item Weight 72.3kg Color Stone Grey Model Sofa Bae Warranty 3 Years Conditional Warranty Assembly Required DIY (Do-It-Yourself) Additional Details Features High density foam 10 days replacement Quality verfied Benefits Removeable seat cushion for better cleaning High quality 230 GSM polyester fabric Comfort Level - Medium firm Solid wood frame for long durability Warranty Period 3 Years Warranty Care Instructions Wipe clean with dry cloth Get your furniture cleaned professionally every 6-8 months Do not drag the furniture to relocate it, as this might weaken the joints Instead, lift the wooden furniture if you want to move it Assembly Required DIY Returns & Replacements 10 days Replacement Policy Disclaimer While we strive for accuracy, fabric colors may vary due to screen settings and lighting. #Fabrics also feature natural \"dye lot\" variations of 5–10% between batches."
+      },
+      {
+        "factId": "sku-fact-8",
+        "sourceId": "source-selected-product",
+        "passageId": "source-selected-product-passage-27",
+        "quote": "This sofa has solid support as the frame is made of hardwood."
+      },
+      {
+        "factId": "sku-selected-variant",
+        "sourceId": "source-selected-variant-record",
+        "passageId": "source-selected-variant-record-passage-1",
+        "quote": "The explicitly selected official product variant is Default Title; SKU SHBE32SSSSG; variant ID 52455651737784."
+      }
+    ],
+    "collectedAt": "2026-10-13T18:39:09.638Z",
+    "jobId": "creative-bfc86265-0c1c-4edd-b85f-1b51f70822ad"
+  }
 }
