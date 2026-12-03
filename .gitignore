@@ -22,3 +22,7 @@ __pycache__/
 # Local QA captures and disposable browser/test workspaces.
 qa/
 tmp/
+
+# Coding-agent local state (session working copies, local launch settings).
+.claude/
+

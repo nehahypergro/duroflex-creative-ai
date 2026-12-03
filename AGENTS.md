@@ -1,3 +1,20 @@
+# Read first: standing rules (summary)
+
+This file is long and its dated sections are newest first. Some coding tools read only the start of it, so the standing rules are summarised here. The sections below give each rule's reason, tests and docs; when they say more, they win.
+
+- **Two brands, one engine.** Only Duroflex and Sleepyhead. Fix engine, workflow, storage, cost and export bugs in the shared code, never as a brand-specific copy. Brand knowledge (guides, research, products, preferences, `creative-direction.json`, rooms, wardrobe, casting) stays in its own brand. Never copy it to the other brand, Creative Starter AI or any other project ("Creative AI brand isolation", "Shared engine fixes").
+- **Pin new behaviour per new job.** A change to how jobs plan, draw, check or correct is pinned on new jobs (`<name>Version: 1`). Earlier jobs keep their saved contract. Never rewrite saved projects, checks, verdicts or costs to make a replay pass.
+- **Regression test for every observed failure.** It must fail before the fix and pass after, with relevant runs for both brands (`docs/creative-ai-regression-policy.md`). `npm test` runs offline; `npm run test:admin` covers sign-in, access and the console.
+- **Paid calls.** Never send an ambiguous paid request again. Reconcile it, except in the few explicit-click cases documented below (Continue anyway, Re-run check, confirmed cancels and outages). The local Studio never resumes paid work by itself, so don't restart it while a job runs.
+- **Costs.** Report them to Neha in INR, as estimates with the dated exchange rate in `output/cost-tracking/currency.json`. Unknown usage is never zero.
+- **Sources.** Each brand's official website and the current brief are accepted source truth. Never invent claims, prices, offers or dates, and keep exact wording.
+- **Git (the GitHub repo is public).**
+  - Never commit `.env`, `work/` (login database, setup token, client reference pictures), `docs/qa/` (internal QA and security reports) or `.claude/`.
+  - `output/` is ignored. Only the deliberate brand-data snapshot is tracked, added with `git add -f` (`docs/brand-data-snapshot-20261113.md`).
+  - Commit or push only when Neha asks.
+- **Code style.** Many files are long single lines. Don't reformat code you aren't changing, and write new code in normal multi-line style.
+- **Working with Neha.** Explain plainly and calmly, in short sentences. Neha decides product, cost and client questions, so ask when a choice is Neha's to make.
+
 # Creative AI brand isolation
 
 ## Live test batch fixes (17 Nov 2026)
