@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "key": "a1f5678b56034fc91a48b3e400b3531cd68e9e84d7497d587ec8561e646acecf",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-c50d1614592ab87f4bb9",
+  "variantId": "51130792411268",
+  "photoHashes": [
+    "a6fc5df2356531f6534dcad287e9e23dcbddefd606cd600229090b217e5438c0",
+    "e467eaba73696e11ba4e22cefb2d9786e256bcb0359fae0b90c20b187cbd505b",
+    "682619b055095245464825d5b439db97700176b2527b334d4717e36362b8e29c"
+  ],
+  "features": [
+    {
+      "feature": "Elongated rectangular pillow with a contoured top: two raised long sides and a lower central channel.",
+      "where": "Pillow shape"
+    },
+    {
+      "feature": "Light gray cover with a dense raised honeycomb pattern of small hexagonal cells.",
+      "where": "Cover, across the top and visible side faces"
+    },
+    {
+      "feature": "Rounded corners and softly curved edges.",
+      "where": "Pillow perimeter"
+    },
+    {
+      "feature": "A bright turquoise pillow view has many small dark round perforations across its top face.",
+      "where": "Top face in the isolated product view"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Blue upholstered or textured bedroom wall behind a bed with white bedding and a gray throw; one image uses a plain pale studio backdrop.",
+  "jobId": "creative-c441407c-b366-4aab-a416-275c9942251f",
+  "createdAt": "2026-11-17T19:05:48.922Z"
+}

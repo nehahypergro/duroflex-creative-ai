@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "key": "e3ae85afa3c700b3498c216c75f435960d50be18496afbdf41b105ed5e8dfa31",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-dfb69ef80bb5fad29770",
+  "variantId": "51541059993732",
+  "photoHashes": [
+    "f6c25382dff68f44151cde3fb9e06905ba6f1ad13b9d436f74e0349cf186ece2",
+    "513bc81d136dd07f8d34388d700dad80b649341585bf8c438eff1084cdf085bd",
+    "e79afa5148563298ea973d1726a64b1f8c88ab395f2b8fb1bbbc119bfde3b304"
+  ],
+  "features": [
+    {
+      "feature": "Rectangular mattress with a white quilted top patterned in repeating curved geometric shapes and small tufted indentations.",
+      "where": "Top surface"
+    },
+    {
+      "feature": "Dark blue piping outlines the top edge, above a pale blue horizontal side band.",
+      "where": "Around the upper perimeter"
+    },
+    {
+      "feature": "White vertically ribbed side wall with a thin dark blue horizontal stripe near its lower edge.",
+      "where": "Side wall"
+    },
+    {
+      "feature": "White fabric carry handles outlined in dark blue appear along the long side.",
+      "where": "Long side wall"
+    },
+    {
+      "feature": "Rectangular dark blue label with red, white and turquoise lettering.",
+      "where": "Side wall near a lower corner"
+    }
+  ],
+  "labelWords": "duroflex\nDUROPEDIC\nPOSTURE PERFECT",
+  "photoBackdrop": "A pale blue paneled bedroom with framed landscape art, bedside cabinets, plants, a chandelier, a blue tufted headboard and a light rug.",
+  "jobId": "creative-cb2c7b41-f065-47fc-b76d-1ef720e91036",
+  "createdAt": "2026-11-17T19:06:42.528Z"
+}

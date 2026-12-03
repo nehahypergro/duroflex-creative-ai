@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "key": "16feda6ad4c767de5fe5378628d31a9ef07ed54597b45f1f0abfd23562251e2e",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-985736dbde7586ad61c7",
+  "variantId": "52485277941944",
+  "photoHashes": [
+    "d4981e082cd0e2785811205071150a5c29539215dab717aa8ef47b11e4e1c752",
+    "63004fb150bf2842f73446ba2d4fac9914153b8d099661b585c7606208b2191e",
+    "0c6587ae7f97ac9e68875269c12315ebc30d5757d956d72aec7ed49bf07251a2"
+  ],
+  "features": [
+    {
+      "feature": "Compact two-seat sofa with a low, broad body, rounded back and thick rounded arms that curve inward.",
+      "where": "Overall sofa shape"
+    },
+    {
+      "feature": "Muted canyon-rose upholstery with a visible fine woven texture, covering the back, arms, seat and front base.",
+      "where": "Upholstery"
+    },
+    {
+      "feature": "Backrest has narrow vertical stitched channels and two staggered rows of deep tufted dimples.",
+      "where": "Backrest"
+    },
+    {
+      "feature": "Two separate rectangular seat cushions sit side by side, with a visible centre seam.",
+      "where": "Seat"
+    },
+    {
+      "feature": "Two visible outward-angled black tapered legs have light metallic-colored caps at their tips.",
+      "where": "Front legs"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "One photo shows a colorful staged room with pink and turquoise geometric walls, a wood floor, a multicolored rug, a globe floor lamp, books and a side table; the other photos use a pink graphic studio background.",
+  "jobId": "creative-58c2f6f4-2f5d-4081-987d-d364013b27f5",
+  "createdAt": "2026-11-17T15:12:39.088Z"
+}

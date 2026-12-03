@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "key": "51cc53a97c3ab0ef0315afe21fb33a404cd50e9136c06413926d5b04da0df538",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-68147125abc89e2cad92",
+  "variantId": "51541064253572",
+  "photoHashes": [
+    "7c4fb4c8b1c87e2fbf4d212e9b424e7e3e6eaf738f4689e8f1cd3eaa639ffdc5",
+    "2cfedf840ca256f21b795c128b34b55f3bb51f532d2c41f74a8ab39234ca2b33",
+    "ea3a20fe4fe09b1e99103214071e4b9d26d1a73e63b0f8eab9cea76a994acda9",
+    "fc224c94f032ded40280a856b311655058b869e0f8d42256fa07731d6512804a",
+    "81db550f2a83f415129a4cc2aa0ad1a4205ec1c884af3396e373eb6d334c33ed",
+    "2b98069eded709383e568a65161ea315991b333f3facae315bcba501ec68546d"
+  ],
+  "room": {
+    "architecture": "Sculptural, softly irregular plaster walls; generous openings; natural stone or pale matte flooring; simple ceilings.",
+    "style": "Organic rustic biophilic: earthy, tactile, nature-led forms balanced with restrained contemporary simplicity.",
+    "materials": "Textured ochre plaster, weathered natural wood, woven jute and rattan, stone, and matte finishes.",
+    "palette": "Ochre, warm sand, cream, natural timber brown, muted leaf green, and soft stone gray.",
+    "mood": "Grounded, sun-warmed, calm, and quietly restorative.",
+    "present": true,
+    "furniture": "Low, substantial timber pieces with organic edges; simple forms and natural woven accents.",
+    "lighting": "Soft daylight with warm pools of light from understated woven pendants.",
+    "decor": "Handmade ceramic vessels, leafy plants, woven rugs, and unpolished natural objects."
+  },
+  "limbo": {
+    "palette": "Warm off-white, forest green, black, and muted natural-material tones.",
+    "present": true,
+    "shapes": "Textured pale ground; fine rules, a circular magnified inset, and staggered horizontal layer forms.",
+    "devices": "Thin leader lines connect labels to mattress layers; circular inset enlarges the pinhole structure."
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 3,
+    "sourceAssetId": "sku-product-image-4",
+    "sourceSha256": "ea3a20fe4fe09b1e99103214071e4b9d26d1a73e63b0f8eab9cea76a994acda9",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 320,
+      "top": 350,
+      "width": 160,
+      "height": 140
+    },
+    "shows": "Pinhole texture in natural latex foam"
+  },
+  "jobId": "creative-5604ef1c-76c1-4f2a-b92f-c746c79e62e8",
+  "createdAt": "2026-11-25T05:58:44.910Z"
+}

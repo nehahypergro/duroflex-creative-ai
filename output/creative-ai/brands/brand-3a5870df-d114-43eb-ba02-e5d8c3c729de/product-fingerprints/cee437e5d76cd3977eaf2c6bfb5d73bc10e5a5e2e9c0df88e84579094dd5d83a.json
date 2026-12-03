@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "key": "cee437e5d76cd3977eaf2c6bfb5d73bc10e5a5e2e9c0df88e84579094dd5d83a",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-44f068aa7256814af91c",
+  "variantId": "52455651737784",
+  "photoHashes": [
+    "a1e7bafb4ada718341b768dabd0ab1fa0ee359541c12db8a29bae2fdb3b73be2",
+    "8f09de78ffbfac7b98f784b82b017bf27c9c233fcb9de2f39234b6cbd6d75ca1",
+    "6c10374697350b7756d3ecce7f71b34b467ceff07475de3211faa94ac952cc38"
+  ],
+  "features": [
+    {
+      "feature": "Matching stone-grey fabric two-piece sofa set: one three-seat sofa and one two-seat sofa.",
+      "where": "The sofa set"
+    },
+    {
+      "feature": "Both sofas have broad, straight-sided, square arms and upright backs.",
+      "where": "Arms and backrests"
+    },
+    {
+      "feature": "Backrests are divided into broad padded sections with vertical stitched channels.",
+      "where": "Backrests"
+    },
+    {
+      "feature": "Separate seat cushions have visible seams; the front lower panels have vertical stitched divisions.",
+      "where": "Seats and front bases"
+    },
+    {
+      "feature": "Short, black, tapered feet lift both sofas off the floor.",
+      "where": "Under each sofa"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "A staged grey living room with a large curtained window, ladder shelf, wall shelf, hanging round mirror, floor lamp, wooden coffee table, beige rug and wood flooring.",
+  "jobId": "creative-bfc86265-0c1c-4edd-b85f-1b51f70822ad",
+  "createdAt": "2026-11-17T15:21:09.944Z"
+}

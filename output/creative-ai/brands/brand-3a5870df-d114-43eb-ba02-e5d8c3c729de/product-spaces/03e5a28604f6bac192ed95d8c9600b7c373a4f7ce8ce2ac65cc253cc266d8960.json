@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "key": "03e5a28604f6bac192ed95d8c9600b7c373a4f7ce8ce2ac65cc253cc266d8960",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-26551f9a44f4603e3890",
+  "variantId": "52531737591992",
+  "photoHashes": [
+    "de64eb4de2f67082702936c424ecfec23c86cde5cdd5bf9ddafd5d437041ac7d",
+    "2efa081a207c3cc40f110dbddeeba689ad422337b7612ac9771534656d06712e",
+    "4ed35a935883ede4384eaa89fa5c0b066458fe92ff64f0d29043c911f50d80dd",
+    "aa730c8d190360bcd817e5ef277e4d19842b7c7f2975d0256a04762e2f499b1f",
+    "0105741954e6c5c77e04ce9601d015eef4e7c562633b841472dfb40cf23dcd90",
+    "245072d43b5fa473d837eb9f327425fa9a5009f072e476cfded008ae46174bbf"
+  ],
+  "room": {
+    "architecture": "Warm peach and ochre walls with dark wood trim, pale wood flooring and no visible ceiling or windows",
+    "style": "Playful mid-century modern with warm color blocking, clean geometric accents and natural wood",
+    "materials": "Walnut-toned wood, woven upholstery, quilted fabric, pale wood flooring and a soft patterned rug",
+    "palette": "Terracotta, peach, ochre, walnut, cream, pale grey and orange accents",
+    "mood": "Warm, cheerful and restful with a relaxed retro character",
+    "present": true,
+    "furniture": "Simple wooden platform bed and compact wood bedside tables",
+    "lighting": "Soft, even warm-toned ambient light",
+    "decor": "Geometric abstract art, a round clock, leafy plant, framed photo and a few books"
+  },
+  "limbo": {
+    "palette": "White, light and charcoal grey, orange, lavender and teal",
+    "present": true,
+    "shapes": "Exploded horizontal mattress layers with rounded corners; circular numbered callouts and thin leader lines",
+    "devices": "Numbered callouts and leader lines identify each layer in the exploded diagram"
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 3,
+    "sourceAssetId": "sku-product-image-4",
+    "sourceSha256": "4ed35a935883ede4384eaa89fa5c0b066458fe92ff64f0d29043c911f50d80dd",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 100,
+      "top": 50,
+      "width": 550,
+      "height": 250
+    },
+    "shows": "Quilted white mattress-cover fabric"
+  },
+  "jobId": "creative-438c9654-cf8b-4a8b-8de3-0409776f814f",
+  "createdAt": "2026-11-25T04:00:29.862Z"
+}

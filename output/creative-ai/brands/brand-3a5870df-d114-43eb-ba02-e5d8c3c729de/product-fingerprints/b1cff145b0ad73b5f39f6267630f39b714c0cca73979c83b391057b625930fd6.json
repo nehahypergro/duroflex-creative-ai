@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "b1cff145b0ad73b5f39f6267630f39b714c0cca73979c83b391057b625930fd6",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-6f9744f296e8981956a1",
+  "variantId": "52485277876408",
+  "photoHashes": [
+    "2cb3c53f16823a1b4410e81427c97a2f15fe50be651f877fffe8032608a973a2",
+    "c3972e68bb577b78a1f4cd545709728256270372c54a080d45ede91488e0a38d",
+    "b031c16b3f0052e42b8008c15856579854fa76225aa3b6b714b4dfb482754319",
+    "526bfabe9dd73306622bd19d3cb19f7186c6f76fc608109363a1f258efe5dc70"
+  ],
+  "features": [
+    {
+      "feature": "Wide three-seat sofa upholstered in textured teal-blue fabric.",
+      "where": "Overall body"
+    },
+    {
+      "feature": "High back with two rows of evenly spaced deep button tufts and vertical stitched channels.",
+      "where": "Backrest"
+    },
+    {
+      "feature": "Two separate, long rectangular seat cushions.",
+      "where": "Seat"
+    },
+    {
+      "feature": "Broad, rounded arms that curve outward from the back and down to the base.",
+      "where": "Both sides"
+    },
+    {
+      "feature": "Slender, outward-angled dark legs with gold-tone tips.",
+      "where": "Under the base"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Bright staged room with pink, turquoise and lavender geometric walls, a wood floor, multicolour abstract rug, globe floor lamp and small side table.",
+  "jobId": "creative-f9d7da4e-c8b5-4964-9425-2798b46df10e",
+  "createdAt": "2026-11-25T06:04:39.058Z"
+}

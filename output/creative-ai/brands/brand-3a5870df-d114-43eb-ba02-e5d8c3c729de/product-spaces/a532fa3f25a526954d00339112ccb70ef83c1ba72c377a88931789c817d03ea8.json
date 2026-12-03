@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "key": "a532fa3f25a526954d00339112ccb70ef83c1ba72c377a88931789c817d03ea8",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-6f9744f296e8981956a1",
+  "variantId": "52485277876408",
+  "photoHashes": [
+    "2cb3c53f16823a1b4410e81427c97a2f15fe50be651f877fffe8032608a973a2",
+    "c3972e68bb577b78a1f4cd545709728256270372c54a080d45ede91488e0a38d",
+    "b031c16b3f0052e42b8008c15856579854fa76225aa3b6b714b4dfb482754319",
+    "526bfabe9dd73306622bd19d3cb19f7186c6f76fc608109363a1f258efe5dc70",
+    "731c264a6fec3ca31519a04243bf233fe564bf447a218d1868fa396a54b47e76",
+    "0100989cf8e39b14ba1804f09232346f627fc021aa73f545bf79627f24c9b436",
+    "fc3ac5289be3a2a4389e31109e7562d3bc7d8fa969a8414e78e78a2bd03cea37"
+  ],
+  "room": {
+    "architecture": "Proposal: crisp painted wall planes, an arched color field, a small grid-tile accent, bright trim and warm timber flooring.",
+    "style": "Proposal: playful retro-pop, Memphis-inspired, with saturated color blocking, geometric motifs and rounded forms.",
+    "materials": "Proposal: matte painted walls, warm wood, small-format tile, plush textile and glossy colored glass with metallic accents.",
+    "palette": "Observed: teal, turquoise, hot pink, lavender, coral, pale blue, warm wood and white.",
+    "mood": "Observed: upbeat, bold and youthful; a cheerful, imaginative interior.",
+    "present": true,
+    "furniture": "Proposal: compact occasional tables, streamlined accent seating and sculptural floor lighting.",
+    "lighting": "Observed: bright, even daylight-like illumination with a colorful globe floor lamp as an accent.",
+    "decor": "Observed: graphic abstract rug, stacked books, mugs and multicolored globe lamp."
+  },
+  "limbo": {
+    "palette": "Lavender, sky blue, vivid pink and coral, with white text and occasional orange-red accents.",
+    "present": true,
+    "shapes": "Layered sweeping curves and broad color bands; rounded-corner panels, circular badge and simple line graphics.",
+    "devices": "Product cutouts on graphic backdrops; white dimension arrows, letter markers, ruler and human silhouette explain scale; large text and badge call out features."
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 2,
+    "sourceAssetId": "sku-product-image-4",
+    "sourceSha256": "c3972e68bb577b78a1f4cd545709728256270372c54a080d45ede91488e0a38d",
+    "source": {
+      "width": 1600,
+      "height": 1600
+    },
+    "box": {
+      "left": 752,
+      "top": 320,
+      "width": 320,
+      "height": 480
+    },
+    "shows": "Fine, nubby woven upholstery"
+  },
+  "jobId": "creative-f9d7da4e-c8b5-4964-9425-2798b46df10e",
+  "createdAt": "2026-11-25T06:03:39.650Z"
+}

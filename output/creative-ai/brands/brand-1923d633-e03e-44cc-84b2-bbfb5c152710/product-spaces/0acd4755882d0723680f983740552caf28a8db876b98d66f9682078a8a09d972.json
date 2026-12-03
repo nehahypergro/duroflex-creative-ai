@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "key": "0acd4755882d0723680f983740552caf28a8db876b98d66f9682078a8a09d972",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-dfb69ef80bb5fad29770",
+  "variantId": "51541059993732",
+  "photoHashes": [
+    "f6c25382dff68f44151cde3fb9e06905ba6f1ad13b9d436f74e0349cf186ece2",
+    "e79afa5148563298ea973d1726a64b1f8c88ab395f2b8fb1bbbc119bfde3b304",
+    "9fa5fbdfbcb53a17d9df6ce36de5b80c5be381b53ce9f5c2000fc3cafd2831ab",
+    "fcd162cc7d7e5a284f2c29bbcc67b3475e44bc4e3ff792729fc5046e538e835d",
+    "513bc81d136dd07f8d34388d700dad80b649341585bf8c438eff1084cdf085bd"
+  ],
+  "room": {
+    "architecture": "Classic paneled walls in soft blue, crisp trim, a pale floor, and a high ceiling.",
+    "style": "Soft contemporary classic bedroom with tailored paneling, restrained symmetry, and cool, serene colors.",
+    "materials": "Painted millwork, pale wood or stone flooring, brushed metal, and softly textured upholstery.",
+    "palette": "Powder blue, white, soft gray, and restrained navy accents.",
+    "mood": "Calm, polished, airy, and restorative.",
+    "present": true,
+    "furniture": "Upholstered bed, simple bedside chests, and streamlined occasional furniture.",
+    "lighting": "A delicate sculptural pendant with soft ambient illumination and understated bedside lamps.",
+    "decor": "Framed landscape and botanical art, fresh flowers, and a few leafy plants."
+  },
+  "limbo": {
+    "palette": "Cool white and pale ice blue with navy and cyan, plus small red accents.",
+    "present": true,
+    "shapes": "Exploded horizontal mattress layers, firmness color bars, five-zone divisions, and faint technical linework.",
+    "devices": "Labels connect to layers with fine leader lines; vertical guides mark body zones, and a pointer highlights the selected firmness."
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 4,
+    "sourceAssetId": "sku-product-image-6",
+    "sourceSha256": "fcd162cc7d7e5a284f2c29bbcc67b3475e44bc4e3ff792729fc5046e538e835d",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 120,
+      "top": 80,
+      "width": 660,
+      "height": 250
+    },
+    "shows": "Quilted white knit with blue stitched pattern"
+  },
+  "jobId": "creative-9e7f90a7-d083-4666-ba17-408571464bbe",
+  "createdAt": "2026-11-24T21:04:24.937Z"
+}

@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "key": "979a3d3fd7cacdc1cf33d4293781213b2d11d66d7566431048eca9bd62ac1d15",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-a9146a2170e0006efa92",
+  "variantId": "50650320437380",
+  "photoHashes": [
+    "04883c63b4c96432e3ca60ee519da47a67ea0fb2489a91bd9b65021c5eca0370",
+    "c388c39be9f81ae75e2370a271f439e8d6520413e9dc71f4d11e597102cd4071",
+    "cde6466a3bf30c1a2131ac53c0ec82ab2945e2ed88f61150ba26a0fb4bec3872",
+    "090c65496264b4589d608c3a69741585b3543bc076e91d7c6b6a72720352c718"
+  ],
+  "features": [
+    {
+      "feature": "L-shaped sofa with a long chaise extending to the viewer’s right in the frontal view.",
+      "where": "Overall silhouette"
+    },
+    {
+      "feature": "Golden-orange to ochre-brown upholstery with a fine pebbled surface.",
+      "where": "Upholstered surfaces"
+    },
+    {
+      "feature": "Three separate seat cushions across the main sofa section, with a long single chaise cushion.",
+      "where": "Seat"
+    },
+    {
+      "feature": "Four upright back sections, each with a narrow horizontal recessed line; four separate padded headrest cushions sit above them.",
+      "where": "Backrest"
+    },
+    {
+      "feature": "Two broad, low padded arms with softly rounded top edges.",
+      "where": "Outer ends of the sofa"
+    },
+    {
+      "feature": "Slim tapered metal legs visible beneath the sofa and chaise.",
+      "where": "Base and chaise underside"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "One photo shows a pale modern room with a tall gridded window, gray walls, a metal shelving unit, and a light rug; the other views use a plain light-gray studio background.",
+  "jobId": "creative-0b70f9f6-93f0-4055-8682-149279d2d30c",
+  "createdAt": "2026-11-25T05:02:39.949Z"
+}

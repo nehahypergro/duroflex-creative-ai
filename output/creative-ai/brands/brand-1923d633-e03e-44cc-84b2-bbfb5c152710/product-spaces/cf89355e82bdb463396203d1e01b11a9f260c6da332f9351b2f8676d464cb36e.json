@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "key": "cf89355e82bdb463396203d1e01b11a9f260c6da332f9351b2f8676d464cb36e",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-0c4782a0d37b3e0ad5d9",
+  "variantId": "51907413803140",
+  "photoHashes": [
+    "01e87e5f9a30801326262ad7ec29749c67ead92bf9395f70843e4fc43fb3ce4c",
+    "90fe678fce9d03e91daee4c7980869d843b160993cad9f8f9b1a46c0df422288",
+    "abc5112997c1dbb4daa0e3b4a94917a3633f454a82ad031c6c640fa611a9faff",
+    "2ff6d61412cd2b9589e9867c30aa6b863fa1dce1eec6ee2b64ee80d2f736c345",
+    "a8ddff1f9fb6cf002ab931d53542797356d121a5186a086b2159ec2af9e400a5",
+    "72e29dd08fe74d1df860a1258be740c4feacaeefea6d6bfa6d6d69d7991d9a60",
+    "d248cbed49eae7321f02395a0fecfb79b3919d00586df0dbc5b091c9fa9fd0da"
+  ],
+  "room": {
+    "architecture": "Geometric wall panelling, tall sheer-draped windows, light stone-toned floor and a simple ceiling.",
+    "style": "Warm contemporary luxe: strong architectural lines, rich natural finishes and restrained colour contrast.",
+    "materials": "Dark stained walnut, soft woven textiles, pale stone or polished plaster, and matte finishes.",
+    "palette": "Deep walnut, mustard gold, warm ivory, camel and midnight navy.",
+    "mood": "Warm, grounded and quietly dramatic.",
+    "present": true,
+    "furniture": "Sculptural wood side tables, streamlined upholstered seating and low-profile occasional furniture.",
+    "lighting": "Filtered daylight with warm, soft ambient illumination and gentle accent lighting.",
+    "decor": "Minimal ceramic vessels, a few organic botanical accents and bold geometric textiles."
+  },
+  "limbo": {
+    "palette": "Dark charcoal gray with white graphics",
+    "present": true,
+    "shapes": "Human silhouette, ruler ticks, and thin dimension lines",
+    "devices": "Scale silhouette and measurement labels show sofa dimensions"
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 3,
+    "sourceAssetId": "sku-product-image-3",
+    "sourceSha256": "abc5112997c1dbb4daa0e3b4a94917a3633f454a82ad031c6c640fa611a9faff",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 250,
+      "top": 420,
+      "width": 550,
+      "height": 200
+    },
+    "shows": "Mustard fabric's chunky woven texture"
+  },
+  "jobId": "creative-da73c3cd-0042-4321-b2d5-09f111390294",
+  "createdAt": "2026-11-25T06:27:05.808Z"
+}

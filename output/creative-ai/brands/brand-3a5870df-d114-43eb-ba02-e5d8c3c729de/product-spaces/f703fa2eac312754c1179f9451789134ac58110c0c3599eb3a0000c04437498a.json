@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "key": "f703fa2eac312754c1179f9451789134ac58110c0c3599eb3a0000c04437498a",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-0770bdd3ff733c7cf1df",
+  "variantId": "53482058383544",
+  "photoHashes": [
+    "18734c0cf322cbbb2f871cde8e6b5dc0c811db5509fb72853cd1df928d70b51a",
+    "b92ec26f07bccb23a17a627aa296a819b0c32102ffcbffa0085b1550e4612bd2",
+    "568230a7d8ab95bbc87e5576c875037dfac534b010bb009d13deae0ade02e7a3",
+    "49ceb582204cef57741885ecf189be42cbfe65e9b087053db7a6b25997404f24",
+    "870c0121b6760c823e8ba29d7210c50f91740dd7278cfd2bb6ec210db298fcdd"
+  ],
+  "room": {
+    "architecture": "Photo evidence: pastel peach and blue walls, smooth concrete-look floor, simple ceiling, and minimal architectural trim.",
+    "style": "Playful contemporary creator-bedroom with Gen-Z pop accents; inferred from room photos 1 and 4.",
+    "materials": "Matte painted walls, concrete-look flooring, upholstered surfaces, and simple wood-look shelving.",
+    "palette": "Pastel peach and blue with warm beige, gray, vivid pink and cyan light, and colorful accents.",
+    "mood": "Creative, youthful, energetic, and softly playful.",
+    "present": true,
+    "furniture": "Upholstered platform bed, simple floating shelves, compact side tables, and a small display ledge.",
+    "lighting": "Soft ambient light with saturated pink and cyan LED accents and gentle indirect glow.",
+    "decor": "Playful abstract rug, small collectibles, books, plant, cameras, and practical creative-work accessories."
+  },
+  "limbo": {
+    "palette": "White, pale orange, charcoal, gray, and pink accents; graphic palette visible in infographic photos 2 and 3 and official photo 5.",
+    "present": true,
+    "shapes": "Fine grid, bold circles, starbursts, rounded dark panels, layered slabs, and a wavy banner.",
+    "devices": "Connector lines and dots map callouts to layers; labels, icons, a firmness scale, and comparison table explain features."
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 1,
+    "sourceAssetId": "sku-protected-4996062d-c581-40cd-a82a-78e53539501b",
+    "sourceSha256": "18734c0cf322cbbb2f871cde8e6b5dc0c811db5509fb72853cd1df928d70b51a",
+    "source": {
+      "width": 2000,
+      "height": 2000
+    },
+    "box": {
+      "left": 900,
+      "top": 920,
+      "width": 600,
+      "height": 240
+    },
+    "shows": "Fine ribbed gray mattress-cover fabric"
+  },
+  "jobId": "creative-ddcabc33-48c4-46cb-ae26-8ebae81ec392",
+  "createdAt": "2026-11-24T21:38:48.676Z"
+}

@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "key": "326edfb67574599afbea600da950e6b450cab0a7b9713eb90a11cde95d5439e6",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-45b3f915e4bf3558c623",
+  "variantId": "51476984103044",
+  "photoHashes": [
+    "ad3fb00548b57dd45a0b81febb5a5b782310169de41c827cee72adf1ba2150b1",
+    "a3c6e5f81e6ccce5e0a17ccecb37d7051e8349ee144dcac4f401f31c518b349f",
+    "45378c239a54023409f39e49825bdd2b36ee3a36f3fb70d32dcabadec19cb66f",
+    "4ba942d0aad14cc96f95d4346a1411914e6766abb9ab7ed95af7ddf7b17042f2"
+  ],
+  "features": [
+    {
+      "feature": "Rectangular mattress with a gently rounded top edge and substantial side wall.",
+      "where": "Overall mattress"
+    },
+    {
+      "feature": "Top cover has closely spaced wavy stripes in pale blue, white and light gray.",
+      "where": "Top surface"
+    },
+    {
+      "feature": "Narrow dark-blue piping outlines the top edge, above a broad white horizontal side band.",
+      "where": "Top perimeter and upper side"
+    },
+    {
+      "feature": "Dark navy side wall has fine vertical ribbed stripes.",
+      "where": "Side wall"
+    },
+    {
+      "feature": "Prominent dark-blue rectangular patch has red DUROFLEX and white DUROPEDIC lettering.",
+      "where": "Front side wall"
+    },
+    {
+      "feature": "Small silver-gray badge with blue airboost lettering sits above the larger brand patch.",
+      "where": "Front side wall"
+    }
+  ],
+  "labelWords": "DUROFLEX DUROPEDIC",
+  "photoBackdrop": "Warm minimalist bedroom with pale wood floors, gridded windows, a beige upholstered bed, woven rug, bonsai and stone garden elements; one image uses a dark gray studio background.",
+  "jobId": "creative-ab578582-fec7-4b41-831a-8ac659cefca9",
+  "createdAt": "2026-11-22T09:43:19.196Z"
+}

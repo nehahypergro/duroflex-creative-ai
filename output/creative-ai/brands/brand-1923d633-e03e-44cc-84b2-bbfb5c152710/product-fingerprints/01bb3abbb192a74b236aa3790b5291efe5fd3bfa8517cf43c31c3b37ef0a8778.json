@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "01bb3abbb192a74b236aa3790b5291efe5fd3bfa8517cf43c31c3b37ef0a8778",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-dfb69ef80bb5fad29770",
+  "variantId": "51541059993732",
+  "photoHashes": [
+    "f6c25382dff68f44151cde3fb9e06905ba6f1ad13b9d436f74e0349cf186ece2",
+    "e79afa5148563298ea973d1726a64b1f8c88ab395f2b8fb1bbbc119bfde3b304",
+    "9fa5fbdfbcb53a17d9df6ce36de5b80c5be381b53ce9f5c2000fc3cafd2831ab",
+    "fcd162cc7d7e5a284f2c29bbcc67b3475e44bc4e3ff792729fc5046e538e835d"
+  ],
+  "features": [
+    {
+      "feature": "Rectangular mattress with a flat, white quilted top covered in repeated raised geometric and curved motifs stitched in pale blue.",
+      "where": "Top surface"
+    },
+    {
+      "feature": "Narrow light-blue band directly below the top, edged with dark-blue patterned piping.",
+      "where": "Upper side perimeter"
+    },
+    {
+      "feature": "White side wall with fine vertical channels and two narrow blue horizontal stripes.",
+      "where": "Side wall"
+    },
+    {
+      "feature": "Dark-blue patterned fabric trim runs around the lower perimeter.",
+      "where": "Bottom edge"
+    },
+    {
+      "feature": "Dark navy rectangular label with white “DUROPEDIC” lettering.",
+      "where": "Side wall near the lower edge"
+    }
+  ],
+  "labelWords": "DUROPEDIC",
+  "photoBackdrop": "The photos show a pale-blue paneled bedroom with a tufted blue headboard, framed pictures, chandelier, bedside tables and plants, alongside bright white graphic studio backdrops.",
+  "jobId": "creative-9e7f90a7-d083-4666-ba17-408571464bbe",
+  "createdAt": "2026-11-24T21:08:36.794Z"
+}

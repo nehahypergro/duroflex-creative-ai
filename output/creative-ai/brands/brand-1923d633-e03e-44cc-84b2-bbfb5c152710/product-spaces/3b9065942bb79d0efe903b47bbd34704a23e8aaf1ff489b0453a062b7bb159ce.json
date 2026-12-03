@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "key": "3b9065942bb79d0efe903b47bbd34704a23e8aaf1ff489b0453a062b7bb159ce",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-45b3f915e4bf3558c623",
+  "variantId": "51476984103044",
+  "photoHashes": [
+    "ad3fb00548b57dd45a0b81febb5a5b782310169de41c827cee72adf1ba2150b1",
+    "a3c6e5f81e6ccce5e0a17ccecb37d7051e8349ee144dcac4f401f31c518b349f",
+    "45378c239a54023409f39e49825bdd2b36ee3a36f3fb70d32dcabadec19cb66f",
+    "4ba942d0aad14cc96f95d4346a1411914e6766abb9ab7ed95af7ddf7b17042f2",
+    "90dae45f716a4f10ffaef8f9eb8fb3ea7d40a7ac0bff729ffd8a88ca8169c1fa",
+    "1418f27310d22e5124297259af692fcdc231af38b7279a352a4facd1a41563b1",
+    "4be8c56c8164199f9e826f9f4ceaee1683d86f01b75556781cadc36c745e14ea"
+  ],
+  "room": {
+    "architecture": "Warm neutral walls, timber-framed shoji-style screens, slatted wood details and pale plank flooring",
+    "style": "Japandi-inspired Zen minimalism with Japanese screens, natural textures and restrained forms",
+    "materials": "Light oak, woven natural-fibre rugs, linen-like upholstery, plaster and perforated timber",
+    "palette": "Warm ivory, sand, pale oak, taupe and muted moss green",
+    "mood": "Quiet, balanced and restorative",
+    "present": true,
+    "furniture": "Low-profile upholstered beds, simple timber accents and minimal low furnishings",
+    "lighting": "Soft diffuse daylight through screened windows; warm, unobtrusive ambient light",
+    "decor": "Sculptural stones, bonsai, moss, sparse branches and understated ceramic vessels"
+  },
+  "limbo": {
+    "palette": "Charcoal gradient, pale ice blue, navy, white and bright cyan",
+    "present": true,
+    "shapes": "Rounded rectangular panels, colour blocks, circles and fine connector lines",
+    "devices": "Feature callouts, layer cross-sections, icons and firmness diagrams clarify construction and comfort"
+  },
+  "texture": null,
+  "jobId": "creative-37735ea7-b4d5-410c-b2ff-19d6f5a0b36c",
+  "createdAt": "2026-11-25T03:58:21.555Z"
+}

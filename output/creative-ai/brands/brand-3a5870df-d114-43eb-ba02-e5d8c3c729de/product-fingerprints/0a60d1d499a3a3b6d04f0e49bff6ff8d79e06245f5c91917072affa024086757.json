@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "key": "0a60d1d499a3a3b6d04f0e49bff6ff8d79e06245f5c91917072affa024086757",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-0770bdd3ff733c7cf1df",
+  "variantId": "53482058383544",
+  "photoHashes": [
+    "18734c0cf322cbbb2f871cde8e6b5dc0c811db5509fb72853cd1df928d70b51a",
+    "870c0121b6760c823e8ba29d7210c50f91740dd7278cfd2bb6ec210db298fcdd",
+    "b92ec26f07bccb23a17a627aa296a819b0c32102ffcbffa0085b1550e4612bd2"
+  ],
+  "features": [
+    {
+      "feature": "Rectangular mattress with softly rounded corners and a low-profile shape.",
+      "where": "Overall mattress"
+    },
+    {
+      "feature": "Light gray top cover with fine, closely spaced dark stripes and a broad, angular zigzag pattern in darker gray.",
+      "where": "Top surface"
+    },
+    {
+      "feature": "Dark charcoal-gray woven-looking side wall, edged with bright orange piping along the top and bottom seams.",
+      "where": "Side wall and perimeter"
+    },
+    {
+      "feature": "Orange-and-white lowercase “sleepyhead” logo with small white “original” lettering.",
+      "where": "Side wall near a corner"
+    }
+  ],
+  "labelWords": "sleepyhead original",
+  "photoBackdrop": "Lifestyle photo shows a beige upholstered bed in a room with blue and pink accent lighting, floating shelves, a wavy full-length mirror, a pegboard, and a colorful rug; other photos use a white grid graphic background.",
+  "jobId": "creative-1a371706-07b3-4cf9-91bc-a949f72a57de",
+  "createdAt": "2026-11-17T19:05:49.333Z"
+}

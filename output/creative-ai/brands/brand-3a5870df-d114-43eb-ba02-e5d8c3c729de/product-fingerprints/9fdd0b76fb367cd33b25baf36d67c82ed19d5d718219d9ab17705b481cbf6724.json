@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "9fdd0b76fb367cd33b25baf36d67c82ed19d5d718219d9ab17705b481cbf6724",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-b41e929d2487954d0cef",
+  "variantId": "52400345055416",
+  "photoHashes": [
+    "8d093b10b940c7148c35421179329f7587d05801cc5363d15fc90a18443dd06e",
+    "48fe253d2648a06c87b779eba89a5b52c1bc7c343a4e1996cbb7337a808d90e5",
+    "734d0c0b06e4481e82ffd460f4f3ba03cb1bfc5dae9511703922f4a3f084583b",
+    "99a17c38e765369604ac13b316c624da4bed4a9dada66425f27dff79bb352a3a"
+  ],
+  "features": [
+    {
+      "feature": "Set includes a wider three-seat sofa and a shorter two-seat sofa, both upholstered in dark sesame-gray fabric.",
+      "where": "Overall sofa set"
+    },
+    {
+      "feature": "Both sofas have broad, boxy, straight-sided arms and tall, slightly reclined backs.",
+      "where": "Arms and backrests"
+    },
+    {
+      "feature": "Backrests have individually divided padded sections with visible vertical seams and horizontal stitched divisions.",
+      "where": "Back cushions"
+    },
+    {
+      "feature": "Seat cushions are upholstered in the same fabric, with visible seams dividing the seating sections.",
+      "where": "Seat surfaces"
+    },
+    {
+      "feature": "Short tapered feet in a warm medium-brown wood tone lift both sofas above the floor.",
+      "where": "Under each sofa"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Mostly a plain light-gray studio wall and floor; one image shows a staged living room with a window, gray curtains, plants, a round mirror, rug and small tables.",
+  "jobId": "creative-d2362cd0-e079-4bb6-8058-7ff31f7f924a",
+  "createdAt": "2026-11-25T06:24:08.235Z"
+}

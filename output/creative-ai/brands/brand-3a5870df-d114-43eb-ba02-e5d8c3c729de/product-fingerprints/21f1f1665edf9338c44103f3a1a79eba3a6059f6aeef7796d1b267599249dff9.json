@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "21f1f1665edf9338c44103f3a1a79eba3a6059f6aeef7796d1b267599249dff9",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-011cb9ef3fe43edc657b",
+  "variantId": "52400339583160",
+  "photoHashes": [
+    "5ff808908ab341432773548ccef1467a4814e087b66d9fef345841d0e375004d",
+    "822b4c4978564a1216fff00304ab6dce6f7f169221e71d1e0baee5ec3fe5d7ee",
+    "0cb508bd439454dede51c4a1e47459d82ab69d3dec3324b2346975403f54817d",
+    "85aab0b4ee609f391e36d75cca7f28932037f9cb255f926aa1cd8cef298cede8"
+  ],
+  "features": [
+    {
+      "feature": "Single-seat recliner upholstered in dusty rose-pink fabric.",
+      "where": "Overall chair"
+    },
+    {
+      "feature": "Tall padded back with a broad rounded headrest and vertical channel stitching on the lower back panel.",
+      "where": "Backrest"
+    },
+    {
+      "feature": "Broad rounded padded arms, with a smooth upholstered outer side panel.",
+      "where": "Arms and sides"
+    },
+    {
+      "feature": "Seat cushion has parallel vertical stitched channels; the matching padded footrest is divided into sections and extends on a dark metal mechanism.",
+      "where": "Seat and footrest"
+    },
+    {
+      "feature": "Black recessed oval recliner release lever.",
+      "where": "Outer side panel"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "One photo shows a warm room with a white bookcase, books, plants and a woven rug; the other photos use a plain light-gray studio backdrop.",
+  "jobId": "creative-3f33b9e6-69df-405d-8b6c-a319474b3be4",
+  "createdAt": "2026-11-25T06:38:12.777Z"
+}

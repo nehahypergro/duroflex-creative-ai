@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "key": "4d097905a521fc9e4d57068064410dc2e8df10e378c14e4fe559df8afb75c20b",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-de0717c1ce2b674f49fc",
+  "variantId": "51541037908100",
+  "photoHashes": [
+    "2b0539b96a8d13f0f6270f667055defc0a7b22b9dfe90d536671c8079134f0d7",
+    "8c09abdde35088ddc64bd50850392ca7173a3bf87d1b5dce12e4deb487e58ff9",
+    "2ba3b96fe21008f6a94c9bc199c87a4fe1ecbaddd832daaf92efe318a9937cd0",
+    "0ad3d68dd1f06d3eb0b66e70d942101ae40d332541f70892ef5bc18a3ab396a1",
+    "e631a09f953e1d3b45f726e59ea018dc8c3c4940e9146a81d826f50aa808d0e1",
+    "c7ce627efa372d394d2ed803fa267f2a9fe2b03dcda8e0d9bebede1fe53a5ab8"
+  ],
+  "room": {
+    "architecture": "Dark vertical-ribbed feature wall, pale concrete side wall, clean floor and restrained ceiling.",
+    "style": "Contemporary industrial minimalism with strong dark linear surfaces and simple upholstered forms.",
+    "materials": "Black ribbed wall finish, exposed-looking concrete, grey woven upholstery and matte dark flooring.",
+    "palette": "Charcoal, black, cool grey and white, with restrained red-orange accents.",
+    "mood": "Calm, sleek and slightly dramatic.",
+    "present": true,
+    "furniture": "Low-profile platform bed, broad upholstered headboard and compact minimal side tables.",
+    "lighting": "Soft directional ambient light with subtle bedside illumination and controlled contrast.",
+    "decor": "Sparse functional objects and understated textiles; keep surfaces uncluttered."
+  },
+  "limbo": {
+    "palette": "Deep maroon grid with orange, blue, purple and white layers; also white-to-warm-orange gradients with red accents.",
+    "present": true,
+    "shapes": "Fine grid, translucent stacked slanted layer panels, colored blocks and a mattress outline.",
+    "devices": "Leader lines and labels identify exploded layers; colored blocks, icons and a pointer compare firmness levels."
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 2,
+    "sourceAssetId": "sku-product-image-5",
+    "sourceSha256": "8c09abdde35088ddc64bd50850392ca7173a3bf87d1b5dce12e4deb487e58ff9",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 20,
+      "top": 40,
+      "width": 220,
+      "height": 220
+    },
+    "shows": "White knit fabric with orange stitched geometric lines"
+  },
+  "jobId": "creative-779df103-7a7b-4d4c-854b-4e716605a56a",
+  "createdAt": "2026-11-25T06:11:06.134Z"
+}

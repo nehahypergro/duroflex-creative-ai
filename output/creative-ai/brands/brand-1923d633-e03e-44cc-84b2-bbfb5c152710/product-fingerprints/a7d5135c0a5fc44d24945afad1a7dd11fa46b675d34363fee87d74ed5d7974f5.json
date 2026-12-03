@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "key": "a7d5135c0a5fc44d24945afad1a7dd11fa46b675d34363fee87d74ed5d7974f5",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-3566a343eb36f945fd10",
+  "variantId": "52328997159044",
+  "photoHashes": [
+    "692973db58de8107e57645d94d437247d71910fc04d07594bad1fe84cdc72ce2",
+    "58f8fa10e71c5528166f756db69b3d7dbdc6892a929314828bcdbf2aba69a509",
+    "74425603ba7a60d15cb90010370ec56cc3d9b4cf2a2a0cd2d12f32d20c27d9d7",
+    "89a64ec29e28ac857d884b04bb490e7d212f4a31561231a21ab44e495b285b63"
+  ],
+  "features": [
+    {
+      "feature": "Wide three-seat sofa with a boxy body and softly rounded outer edges.",
+      "where": "Overall silhouette"
+    },
+    {
+      "feature": "Cool grey fabric upholstery with a fine, subtly textured surface.",
+      "where": "All upholstered surfaces"
+    },
+    {
+      "feature": "Backrest has two rows of broad padded sections, divided by visible vertical and horizontal seams.",
+      "where": "Backrest"
+    },
+    {
+      "feature": "Seat has broad padded sections with straight vertical seam divisions across the front.",
+      "where": "Seat cushions"
+    },
+    {
+      "feature": "Both arms are thick and rounded, topped by a curved padded bolster with visible piping.",
+      "where": "Left and right arms"
+    },
+    {
+      "feature": "Short black feet are visible beneath the sofa.",
+      "where": "Bottom corners"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Concrete modern interior with an orange perforated-block wall, leafy plants and a tan rug; detail shots use a dark navy studio backdrop.",
+  "jobId": "creative-01673668-08c2-43eb-97b4-c774ee19ed4e",
+  "createdAt": "2026-11-25T06:21:31.416Z"
+}

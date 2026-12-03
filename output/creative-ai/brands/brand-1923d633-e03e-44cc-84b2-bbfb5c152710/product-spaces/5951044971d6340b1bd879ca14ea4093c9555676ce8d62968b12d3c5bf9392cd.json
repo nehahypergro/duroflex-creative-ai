@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "key": "5951044971d6340b1bd879ca14ea4093c9555676ce8d62968b12d3c5bf9392cd",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-02901c97d9167e33fbb4",
+  "variantId": "50533517918340",
+  "photoHashes": [
+    "77260268705022c41978d06119111c7424195b5888ebf55d9efe66ffb9104c2b",
+    "1d4c57447e7d1c34ec34a15b28e6fd611303d1fae9583ae6a58f876602baad8a",
+    "0ce96a086ae2bdea8e6c7fe9c25bb4b92dc639880dd48b47a44bf1fc207e0fa6",
+    "54794472b2480019235e4f37c1b749d99cda587076918b6155d69f264bf789b7",
+    "471321846fc17157c6970a88e9cdc2de1e0647c6f5160e40b8a55910a4c816a8",
+    "4fcf599215d714e293ef1d60c3d17992354a49c099f2f0446ee8e9782b9ec073"
+  ],
+  "room": {
+    "architecture": "Proposal: smooth pale walls, tall black-framed glazing, simple ceiling and light-toned hard flooring.",
+    "style": "Contemporary minimalism with restrained industrial accents; proposed from the room photo.",
+    "materials": "Proposal: matte plaster, pale stone or concrete, black metal and light natural wood.",
+    "palette": "Proposal: soft white, pale gray, light wood and charcoal, with muted warm accents.",
+    "mood": "Proposal: calm, airy and quietly refined.",
+    "present": true,
+    "furniture": "Proposal: clean-lined shelving and understated contemporary seating.",
+    "lighting": "Proposal: generous natural daylight, supported by subtle warm ambient lighting.",
+    "decor": "Proposal: sparse books, small ceramics and a neutral textured rug."
+  },
+  "limbo": {
+    "palette": "Plain light gray",
+    "present": true,
+    "shapes": "No graphic shapes; solid studio backdrop",
+    "devices": "No arrows, icons, or feature callouts"
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 2,
+    "sourceAssetId": "sku-product-image-2",
+    "sourceSha256": "1d4c57447e7d1c34ec34a15b28e6fd611303d1fae9583ae6a58f876602baad8a",
+    "source": {
+      "width": 1600,
+      "height": 1600
+    },
+    "box": {
+      "left": 704,
+      "top": 1120,
+      "width": 224,
+      "height": 128
+    },
+    "shows": "Fine woven upholstery fabric"
+  },
+  "jobId": "creative-05871c46-09fc-42d6-b53c-ea757215e3fb",
+  "createdAt": "2026-11-25T11:56:54.219Z"
+}

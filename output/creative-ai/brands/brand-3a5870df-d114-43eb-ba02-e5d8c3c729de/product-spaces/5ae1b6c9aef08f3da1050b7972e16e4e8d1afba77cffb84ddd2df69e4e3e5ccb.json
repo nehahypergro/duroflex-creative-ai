@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "key": "5ae1b6c9aef08f3da1050b7972e16e4e8d1afba77cffb84ddd2df69e4e3e5ccb",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-46d23fc74c967de88555",
+  "variantId": "52400345645240",
+  "photoHashes": [
+    "cad522352b24fd0517f18acb4f9032860fb7af91cd89af649c4c90ee6933dc37",
+    "038f70aa0ccc81485a63e860ade2c1608bcea6734e9d1d701defcfc73f547b94",
+    "7ae7bc3a6e07ab4bca2b8b3ccf39a296e2079be8267dd97051f2d1f4b9783f78",
+    "2af5d288890cf1a7798e4a42427391de7414bfa46fe3dac93866dc0dac8d99a4",
+    "5ad846272416a06819bd6d1d6cea853d446d9c1ca39ca243dc981342f88cfaeb",
+    "98e1b77323f7937370a318e2448bb9b44ad6c2d1676fd9efb73e049df847b5cb",
+    "b6b00e7e694083bf64d69155efde8a813daeacbcf52b36f0288729c706e5bfe5"
+  ],
+  "room": {
+    "architecture": "Smooth pale walls, a simple recessed shelf, wood flooring, and restrained architectural detailing.",
+    "style": "Contemporary mid-century modern: clean forms, rounded silhouettes, tapered legs, and understated geometric accents.",
+    "materials": "Matte painted plaster, warm wood, woven natural-fibre textiles, and softly textured upholstery.",
+    "palette": "Muted green, pale gray, warm wood, sand, and soft blush accents.",
+    "mood": "Calm, warm, uncluttered, and quietly playful.",
+    "present": true,
+    "furniture": "Streamlined seating, small rounded wood side tables, and simple floor lamps with tapered or angled profiles.",
+    "lighting": "Soft, even ambient light with a warm practical accent from a simple floor lamp.",
+    "decor": "Minimal framed abstract art, sculptural geometric objects, a woven rug, and a leafy plant."
+  },
+  "limbo": {
+    "palette": "Plain white and light-to-mid gray studio backgrounds; dimension graphic uses black marks.",
+    "present": true,
+    "shapes": "Simple studio backdrop; graphic adds a human silhouette and straight dimension arrows.",
+    "devices": "Black arrows and centimetre labels indicate overall height, width, depth, and seat height."
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 4,
+    "sourceAssetId": "sku-product-image-5",
+    "sourceSha256": "2af5d288890cf1a7798e4a42427391de7414bfa46fe3dac93866dc0dac8d99a4",
+    "source": {
+      "width": 1600,
+      "height": 1600
+    },
+    "box": {
+      "left": 640,
+      "top": 288,
+      "width": 224,
+      "height": 288
+    },
+    "shows": "Fine woven fabric grain"
+  },
+  "jobId": "creative-b4c073e1-dfe7-412f-aa76-a2e1e606fc47",
+  "createdAt": "2026-11-25T05:02:31.210Z"
+}

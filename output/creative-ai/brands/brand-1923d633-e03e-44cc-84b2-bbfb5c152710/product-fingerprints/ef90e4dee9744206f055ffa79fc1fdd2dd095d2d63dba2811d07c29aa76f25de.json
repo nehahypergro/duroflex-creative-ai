@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "key": "ef90e4dee9744206f055ffa79fc1fdd2dd095d2d63dba2811d07c29aa76f25de",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-8d96fa387fe0ed6c2bc8",
+  "variantId": "67854734164100",
+  "photoHashes": [
+    "7546f2c265fc0b0ca61299ceca65afed8fce7df134f07b3af169704d1aac2f6e",
+    "da9c37d900316e1f203aceed0c20e5adc555c46be722c9b51762228b5e1bfd8e",
+    "262d7d7e38bbbc0182e7236d80e0dfd5feca84c4898ee28c1c42c65bd8c5b374",
+    "5478aa92e6697bdd6789ed8bc347a51ad3863938498c2b073a83f3eac945c15a"
+  ],
+  "features": [
+    {
+      "feature": "Thin rectangular topper with a flat surface and slightly rounded corners.",
+      "where": "Overall shape"
+    },
+    {
+      "feature": "Pale blue and white repeating lengthwise stripe pattern, with short dash-like marks in the stripes.",
+      "where": "Top surface"
+    },
+    {
+      "feature": "The pale blue and white stripe pattern continues down the thin side walls.",
+      "where": "Side walls"
+    },
+    {
+      "feature": "Narrow stitched-looking edge seam runs around the perimeter.",
+      "where": "Topper perimeter"
+    },
+    {
+      "feature": "Broad white elastic bands extend diagonally down from the visible corners to secure the topper.",
+      "where": "Corners"
+    },
+    {
+      "feature": "Small rectangular label with rounded corners, red upper band, dark navy middle band and blue lower band.",
+      "where": "On the top near a corner"
+    }
+  ],
+  "labelWords": "DUROFLEX DUROPEDIC Airboost Duo Comfort Topper",
+  "photoBackdrop": "Modern bedroom with a gray upholstered bed, dark paneled headboard and planter, bright windows with sheer curtains, and a white floor.",
+  "jobId": "creative-dc7a61e4-72d6-4d91-91a9-31930f151d14",
+  "createdAt": "2026-11-22T09:53:15.727Z"
+}

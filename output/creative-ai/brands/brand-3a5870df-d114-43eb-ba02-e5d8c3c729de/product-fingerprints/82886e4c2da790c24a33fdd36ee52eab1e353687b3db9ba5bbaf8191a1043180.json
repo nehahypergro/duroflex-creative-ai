@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "82886e4c2da790c24a33fdd36ee52eab1e353687b3db9ba5bbaf8191a1043180",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-cda1cc88016d7c7a2ccb",
+  "variantId": "52455656849592",
+  "photoHashes": [
+    "981f371e4739b5c4fe5181b97594bf911549b746034fb81cfd902798cb38907b",
+    "b23135a7bffe58eeb5b91b4b1e2a09828ac1b58950c851696adeebbe829169aa",
+    "22db157b345aa7c9325ae6cd009fcd654cb8d2db0be4a218d421ec1b1e38476e",
+    "3776882f7e26855a53760dc1d23cfa5cdc076d4400ffb4ec9ddb76fb9d99c0fa"
+  ],
+  "features": [
+    {
+      "feature": "Upholstered in dark indigo-blue fabric with a subtle fine woven texture.",
+      "where": "Entire sofa"
+    },
+    {
+      "feature": "Wide, low rectangular sofa shape with a broad seat and a tall back with rounded upper corners.",
+      "where": "Overall form"
+    },
+    {
+      "feature": "Two matching rectangular loose cushions sit against the back.",
+      "where": "Seat and back"
+    },
+    {
+      "feature": "Upholstered body has distinct horizontal sections, including a thick seat section above a separate lower base section.",
+      "where": "Front and sides"
+    },
+    {
+      "feature": "Several small silver zipper pulls are visible along seams between the upholstered sections.",
+      "where": "Lower side edges"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Photos show a peach-orange wall and vivid orange studio floor; one room view also has wood flooring, a tripod lamp, framed art and a potted plant.",
+  "jobId": "creative-d35a51e2-a858-4622-aad8-18181260d4ec",
+  "createdAt": "2026-11-25T06:32:50.753Z"
+}

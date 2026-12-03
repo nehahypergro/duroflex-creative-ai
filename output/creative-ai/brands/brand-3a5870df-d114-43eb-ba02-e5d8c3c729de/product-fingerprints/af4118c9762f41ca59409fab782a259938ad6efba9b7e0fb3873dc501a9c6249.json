@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "key": "af4118c9762f41ca59409fab782a259938ad6efba9b7e0fb3873dc501a9c6249",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-827ab7462f52c46c5ad8",
+  "variantId": "53482089382072",
+  "photoHashes": [
+    "5a565efe98a1b4c7b7d2622c711a4d681f530ec78c9b7cbc5bea7fec66dc9ac9",
+    "304da04c7341d1bb0fc4acf574e8cf4cfe69f223acade23b0285a254b1d138a7",
+    "42394745c844f7fa663e3fb3fcd7ca8a05908a69c9394797d6a14a99f4b8c6f3",
+    "e79d7c753bdbe338178f8970b8800df36541d5101f41aaaab001f40505c8505d"
+  ],
+  "features": [
+    {
+      "feature": "Rectangular mattress with softly rounded corners.",
+      "where": "Overall mattress shape"
+    },
+    {
+      "feature": "Light gray top face with repeated fine dark chevron lines arranged in broad panels and an orange stepped zigzag accent.",
+      "where": "Light top face"
+    },
+    {
+      "feature": "Reverse top face is dark gray with repeated pale chevron lines and an orange stepped zigzag accent.",
+      "where": "Dark top face"
+    },
+    {
+      "feature": "Charcoal-gray woven side band edged with bright orange piping along the top and bottom.",
+      "where": "Side walls and perimeter"
+    },
+    {
+      "feature": "Orange-and-white “sleepyhead” branding with “Flip” printed on a long side.",
+      "where": "Long side wall"
+    },
+    {
+      "feature": "White “Soft” and “Firm” words printed at opposite orientations on the end panel.",
+      "where": "End panel"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Bright bedroom with a beige upholstered bed, colorful blue, pink and yellow wavy wall mural, wood floor, window, shelves and lamp; some views use a white grid graphic backdrop.",
+  "jobId": "creative-6957b50b-bcdd-46f5-86e0-79d523037552",
+  "createdAt": "2026-11-25T06:13:55.100Z"
+}

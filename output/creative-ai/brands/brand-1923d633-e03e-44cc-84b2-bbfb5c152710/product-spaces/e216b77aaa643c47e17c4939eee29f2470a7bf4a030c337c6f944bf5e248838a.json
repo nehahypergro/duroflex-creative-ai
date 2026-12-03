@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "key": "e216b77aaa643c47e17c4939eee29f2470a7bf4a030c337c6f944bf5e248838a",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-1866c9dd503945191711",
+  "variantId": "51542132588676",
+  "photoHashes": [
+    "790e970df9e514a7174467dfc75584535345611f66d9a4856bdc051086cafdde",
+    "71d23797c58766900510354347f14d70c91fe265553c15416a9ba9407b296520",
+    "0d15a982b60f4aa68b7189b94a91fcee13bca4e1fc8b48bb31e5c89dfa18956b",
+    "085d0fecf7a4e03840d5471112e90c11b5dae0c6ac28d8198edf67f29fad3e59",
+    "f680f92ee5209150befde6b5b0f60fc5d23020bd02ce77722e3722efe13631e5",
+    "d4fa61b6274aace969642baa376d3b12cc66f6ee40e12ed2bf1f2765136322a8"
+  ],
+  "room": {
+    "architecture": "Dark paneled walls with crisp rectangular moulding, a simple ceiling, and warm-toned wood flooring.",
+    "style": "Moody contemporary luxury with tailored geometry, dark finishes, and restrained natural accents.",
+    "materials": "Matte charcoal paint, stained wood, polished metal, soft upholstery, and a textured neutral rug.",
+    "palette": "Charcoal, deep navy, warm wood brown, muted beige, and small touches of leafy green.",
+    "mood": "Cocooning, refined, and quietly dramatic.",
+    "present": true,
+    "furniture": "Low upholstered bed with a substantial frame, simple bedside tables, and minimal streamlined forms.",
+    "lighting": "Warm pendant lights with focused pools of light and soft ambient illumination.",
+    "decor": "Sparse greenery, understated ceramic vessels, neutral bedding, and a textured floor covering."
+  },
+  "limbo": {
+    "palette": "White and pale gray ground, cyan accents, blue-to-navy blocks, and a red firmness highlight.",
+    "present": true,
+    "shapes": "Horizontal rectangular color blocks, faint technical line drawings, and floating layer diagrams.",
+    "devices": "Kettlebells and firmness labels map softness levels; a red pointer marks medium-firm. Fine leader lines connect layer diagrams to feature labels."
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 3,
+    "sourceAssetId": "sku-product-image-5",
+    "sourceSha256": "0d15a982b60f4aa68b7189b94a91fcee13bca4e1fc8b48bb31e5c89dfa18956b",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 30,
+      "top": 680,
+      "width": 940,
+      "height": 290
+    },
+    "shows": "Blue-gray woven fabric with raised quilted stitching"
+  },
+  "jobId": "creative-bb4b689d-ab5f-48ac-97ba-012d830b0808",
+  "createdAt": "2026-11-25T06:31:47.689Z"
+}

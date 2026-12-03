@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "b4d0173bfd9cd94f0ccfe31c3524cc42f23b336cf71356016104ef30be10ed5f",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-0770bdd3ff733c7cf1df",
+  "variantId": "53482058383544",
+  "photoHashes": [
+    "18734c0cf322cbbb2f871cde8e6b5dc0c811db5509fb72853cd1df928d70b51a",
+    "b92ec26f07bccb23a17a627aa296a819b0c32102ffcbffa0085b1550e4612bd2",
+    "568230a7d8ab95bbc87e5576c875037dfac534b010bb009d13deae0ade02e7a3",
+    "49ceb582204cef57741885ecf189be42cbfe65e9b087053db7a6b25997404f24"
+  ],
+  "features": [
+    {
+      "feature": "Rectangular mattress with a flat top and gently rounded corners.",
+      "where": "Overall mattress"
+    },
+    {
+      "feature": "Gray top cover with fine, closely spaced horizontal lines and a broad darker-gray angular zigzag motif across the center.",
+      "where": "Top surface"
+    },
+    {
+      "feature": "Dark charcoal-gray textured fabric side wall.",
+      "where": "Sides"
+    },
+    {
+      "feature": "Bright orange piping around the top perimeter and orange binding along the lower edge.",
+      "where": "Top and bottom edges"
+    },
+    {
+      "feature": "Orange-and-white “sleepyhead Original” wordmark.",
+      "where": "Long side near one end"
+    }
+  ],
+  "labelWords": "sleepyhead Original",
+  "photoBackdrop": "A colorful bedroom with a beige upholstered bed, blue-and-peach walls lit pink and blue, floating shelves, cameras, toys, and a multicolored rug.",
+  "jobId": "creative-e96f951b-2a70-42be-b66d-f9570f987e43",
+  "createdAt": "2026-11-22T14:01:12.402Z"
+}

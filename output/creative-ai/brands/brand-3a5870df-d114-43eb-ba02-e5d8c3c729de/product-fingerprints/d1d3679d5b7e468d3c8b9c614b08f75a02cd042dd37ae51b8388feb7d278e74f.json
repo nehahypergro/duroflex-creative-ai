@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "d1d3679d5b7e468d3c8b9c614b08f75a02cd042dd37ae51b8388feb7d278e74f",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-46d23fc74c967de88555",
+  "variantId": "52400345645240",
+  "photoHashes": [
+    "cad522352b24fd0517f18acb4f9032860fb7af91cd89af649c4c90ee6933dc37",
+    "038f70aa0ccc81485a63e860ade2c1608bcea6734e9d1d701defcfc73f547b94",
+    "7ae7bc3a6e07ab4bca2b8b3ccf39a296e2079be8267dd97051f2d1f4b9783f78",
+    "2af5d288890cf1a7798e4a42427391de7414bfa46fe3dac93866dc0dac8d99a4"
+  ],
+  "features": [
+    {
+      "feature": "Wide sofa with a low, rounded silhouette and a continuous back.",
+      "where": "Overall shape"
+    },
+    {
+      "feature": "Muted sapling-green fabric upholstery covers the seat, back and arms.",
+      "where": "All visible upholstered surfaces"
+    },
+    {
+      "feature": "Evenly spaced vertical channel seams run down the back and across the seat front.",
+      "where": "Backrest and seat"
+    },
+    {
+      "feature": "Broad rounded arms curve outward, with several curved horizontal seam lines across their tops.",
+      "where": "Both arms"
+    },
+    {
+      "feature": "Dark tapered legs angle outward beneath the sofa.",
+      "where": "Base and corners"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Mostly pale gray studio wall and floor; one staged room with a gray shelf wall, framed art, lamp, plant, rug and side tables.",
+  "jobId": "creative-b4c073e1-dfe7-412f-aa76-a2e1e606fc47",
+  "createdAt": "2026-11-25T05:02:53.143Z"
+}

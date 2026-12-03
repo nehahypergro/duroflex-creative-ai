@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "key": "023e4b27c8cba68234eebadb0d6c56b2b039e8bf27d2ae67f6fde87c70ad76c6",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-a9146a2170e0006efa92",
+  "variantId": "50650320437380",
+  "photoHashes": [
+    "04883c63b4c96432e3ca60ee519da47a67ea0fb2489a91bd9b65021c5eca0370",
+    "c388c39be9f81ae75e2370a271f439e8d6520413e9dc71f4d11e597102cd4071",
+    "cde6466a3bf30c1a2131ac53c0ec82ab2945e2ed88f61150ba26a0fb4bec3872",
+    "090c65496264b4589d608c3a69741585b3543bc076e91d7c6b6a72720352c718",
+    "a960f19813e905e5b8c0da1327f8cc1154e8ecb5031995f0f6b78c7f96b96333",
+    "6a61902bfb51345a40226ac043f3ef9b0270a34acaadfe47a6ec3a02704ba690"
+  ],
+  "room": {
+    "architecture": "Smooth pale walls, tall metal-framed windows, simple ceiling and light geometric timber flooring.",
+    "style": "Contemporary minimalist with clean lines, restrained furnishings and warm natural finishes.",
+    "materials": "Matte painted walls, pale oak flooring, black metal accents and soft woven textiles.",
+    "palette": "Warm white, pale oak, soft beige and charcoal accents.",
+    "mood": "Airy, calm and sunlit.",
+    "present": true,
+    "furniture": "Streamlined occasional tables, open metal shelving and compact modern accent pieces.",
+    "lighting": "Abundant natural daylight, complemented by simple directional task lighting.",
+    "decor": "Edited books, understated ceramics and a few practical display objects."
+  },
+  "limbo": {
+    "palette": "Plain light gray-white",
+    "present": true,
+    "shapes": "No graphic shapes",
+    "devices": "No explanatory devices"
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 2,
+    "sourceAssetId": "sku-product-image-2",
+    "sourceSha256": "c388c39be9f81ae75e2370a271f439e8d6520413e9dc71f4d11e597102cd4071",
+    "source": {
+      "width": 1600,
+      "height": 1600
+    },
+    "box": {
+      "left": 1088,
+      "top": 1120,
+      "width": 192,
+      "height": 160
+    },
+    "shows": "Fine leatherette grain"
+  },
+  "jobId": "creative-0b70f9f6-93f0-4055-8682-149279d2d30c",
+  "createdAt": "2026-11-25T05:02:25.399Z"
+}

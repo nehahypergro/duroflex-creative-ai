@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "0299319ae5d5a0b969d22fe2b65d3c5986c66a1dee15a798d7c9ce4d4668e0bd",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-0c4782a0d37b3e0ad5d9",
+  "variantId": "51907413803140",
+  "photoHashes": [
+    "01e87e5f9a30801326262ad7ec29749c67ead92bf9395f70843e4fc43fb3ce4c",
+    "90fe678fce9d03e91daee4c7980869d843b160993cad9f8f9b1a46c0df422288",
+    "abc5112997c1dbb4daa0e3b4a94917a3633f454a82ad031c6c640fa611a9faff",
+    "2ff6d61412cd2b9589e9867c30aa6b863fa1dce1eec6ee2b64ee80d2f736c345"
+  ],
+  "features": [
+    {
+      "feature": "Wide three-seat sofa upholstered in mustard-yellow textured fabric.",
+      "where": "Overall sofa"
+    },
+    {
+      "feature": "Backrest has two rows of individually padded, vertically segmented cushions.",
+      "where": "Backrest"
+    },
+    {
+      "feature": "Three separate seat cushions, with broad rounded armrests edged by matching fabric piping.",
+      "where": "Seats and arms"
+    },
+    {
+      "feature": "Both outer seats have extendable upholstered footrests; dark recliner mechanism is visible underneath when extended.",
+      "where": "Outer seats and underside"
+    },
+    {
+      "feature": "Small dark circular control is visible on the outer side of an arm.",
+      "where": "Outer arm side"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Staged room with a dark geometric wood-paneled wall, sheer curtain, geometric navy-and-mustard rug, side tables and a plant; other views use a plain charcoal studio backdrop.",
+  "jobId": "creative-da73c3cd-0042-4321-b2d5-09f111390294",
+  "createdAt": "2026-11-25T06:28:21.352Z"
+}

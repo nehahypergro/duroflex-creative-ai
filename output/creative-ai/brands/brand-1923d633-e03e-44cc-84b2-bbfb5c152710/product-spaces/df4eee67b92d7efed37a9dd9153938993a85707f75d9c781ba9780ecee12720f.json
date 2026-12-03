@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "key": "df4eee67b92d7efed37a9dd9153938993a85707f75d9c781ba9780ecee12720f",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-3566a343eb36f945fd10",
+  "variantId": "52328997159044",
+  "photoHashes": [
+    "692973db58de8107e57645d94d437247d71910fc04d07594bad1fe84cdc72ce2",
+    "58f8fa10e71c5528166f756db69b3d7dbdc6892a929314828bcdbf2aba69a509",
+    "74425603ba7a60d15cb90010370ec56cc3d9b4cf2a2a0cd2d12f32d20c27d9d7",
+    "89a64ec29e28ac857d884b04bb490e7d212f4a31561231a21ab44e495b285b63",
+    "fb231a8c334861e23eefd9029b6ded61c3d9ecf630f5ce601bab7b7ba8298a57"
+  ],
+  "room": {
+    "architecture": "Exposed concrete planes, broad skylight, perforated brick screen, polished concrete floor",
+    "style": "Tropical brutalism: monolithic concrete softened by warm brick, natural fibers, and abundant greenery",
+    "materials": "Board-formed concrete, terracotta brick, glass, polished concrete, woven natural fibers",
+    "palette": "Concrete gray, warm taupe, terracotta, leafy green, natural straw",
+    "mood": "Grounded, calm, warm, and light-filled",
+    "present": true,
+    "furniture": "Minimal low-profile contemporary seating and restrained occasional furniture",
+    "lighting": "Soft daylight from skylights and filtered through perforated brick",
+    "decor": "Lush tropical plants, sculptural ceramics, simple framed art, woven natural-fiber rugs"
+  },
+  "limbo": {
+    "palette": "Charcoal navy backdrop with cool gray product tones",
+    "present": true,
+    "shapes": "No graphic shapes",
+    "devices": "No arrows, icons, or feature callouts"
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 4,
+    "sourceAssetId": "sku-product-image-5",
+    "sourceSha256": "89a64ec29e28ac857d884b04bb490e7d212f4a31561231a21ab44e495b285b63",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 280,
+      "top": 170,
+      "width": 400,
+      "height": 350
+    },
+    "shows": "Fine soft fabric nap with subtle weave"
+  },
+  "jobId": "creative-01673668-08c2-43eb-97b4-c774ee19ed4e",
+  "createdAt": "2026-11-25T06:21:03.809Z"
+}

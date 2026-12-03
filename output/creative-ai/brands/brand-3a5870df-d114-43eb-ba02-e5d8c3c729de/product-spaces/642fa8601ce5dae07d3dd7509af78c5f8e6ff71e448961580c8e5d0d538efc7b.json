@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "key": "642fa8601ce5dae07d3dd7509af78c5f8e6ff71e448961580c8e5d0d538efc7b",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-cda1cc88016d7c7a2ccb",
+  "variantId": "52455656849592",
+  "photoHashes": [
+    "981f371e4739b5c4fe5181b97594bf911549b746034fb81cfd902798cb38907b",
+    "b23135a7bffe58eeb5b91b4b1e2a09828ac1b58950c851696adeebbe829169aa",
+    "22db157b345aa7c9325ae6cd009fcd654cb8d2db0be4a218d421ec1b1e38476e",
+    "3776882f7e26855a53760dc1d23cfa5cdc076d4400ffb4ec9ddb76fb9d99c0fa",
+    "99d26e0823b5733ffae299125253546eb0c98b0edc9265870fb666257b3e9fcf",
+    "74b1ddf96687af5be53e7a8d31de2dc70115f51aaf118d4ed7ea0f53f162b3ce",
+    "434257921d4075d4998f4802bf09adaac91770f98a0048592572919ccc1d548c"
+  ],
+  "room": {
+    "architecture": "Peach wall, warm wood-plank floor, simple open ceiling",
+    "style": "Playful contemporary with warm color blocking, botanical accents and cheerful illustrated art",
+    "materials": "Matte painted walls, natural-finish wood flooring, fabric upholstery, ceramic planter",
+    "palette": "Peach, indigo blue, warm wood, leafy green and soft neutral gray",
+    "mood": "Bright, relaxed and welcoming",
+    "present": true,
+    "furniture": "Clean-lined upholstered seating, tripod floor lamp and simple occasional furnishings",
+    "lighting": "Soft, even ambient light with a warm tone",
+    "decor": "Framed playful illustration, leafy potted plant and restrained accessories"
+  },
+  "limbo": {
+    "palette": "Peach, vivid orange, indigo blue, white and black linework",
+    "present": true,
+    "shapes": "Solid-color studio field with a horizontal floor transition; white information strip with simple outlined icons and dimension arrows",
+    "devices": "Feature labels pair with line icons; arrows and measurements communicate product dimensions"
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 2,
+    "sourceAssetId": "sku-product-image-3",
+    "sourceSha256": "b23135a7bffe58eeb5b91b4b1e2a09828ac1b58950c851696adeebbe829169aa",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 350,
+      "top": 530,
+      "width": 400,
+      "height": 100
+    },
+    "shows": "Fine, subtly mottled woven upholstery"
+  },
+  "jobId": "creative-d35a51e2-a858-4622-aad8-18181260d4ec",
+  "createdAt": "2026-11-25T06:32:11.663Z"
+}

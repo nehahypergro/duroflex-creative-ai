@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "key": "5dd3d89bfc71995de9affd0a2294fe9610677528bd1d6b9d30ee505b3a1fdc7a",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-011cb9ef3fe43edc657b",
+  "variantId": "52400339583160",
+  "photoHashes": [
+    "5ff808908ab341432773548ccef1467a4814e087b66d9fef345841d0e375004d",
+    "822b4c4978564a1216fff00304ab6dce6f7f169221e71d1e0baee5ec3fe5d7ee",
+    "0cb508bd439454dede51c4a1e47459d82ab69d3dec3324b2346975403f54817d",
+    "85aab0b4ee609f391e36d75cca7f28932037f9cb255f926aa1cd8cef298cede8",
+    "ea432452435ac4b69ae9e132f07573472fb738b1f805e1032e4760f2745470f6",
+    "b455ea45bc8a21813843e95d3ceb3f3d461e174c861b08492793d052177a9549"
+  ],
+  "room": {
+    "architecture": "Warm neutral painted walls, simple white built-ins, timber plank flooring and understated ceilings.",
+    "style": "Relaxed contemporary with cozy natural accents and restrained eclectic touches.",
+    "materials": "Matte painted plaster, pale wood, white painted shelving, woven natural-fiber rugs and soft upholstery.",
+    "palette": "Dusty rose, warm beige, soft white, natural wood and leafy green.",
+    "mood": "Calm, welcoming and softly lived-in.",
+    "present": true,
+    "furniture": "Comfortable contemporary upholstered seating, simple open bookcases and understated occasional pieces.",
+    "lighting": "Soft, diffuse daylight with gentle warm ambient fill.",
+    "decor": "Leafy houseplants, stacked books, framed art and woven baskets."
+  },
+  "limbo": {
+    "palette": "Plain white and light gray",
+    "present": true,
+    "shapes": "No graphic shapes; plain studio backdrop.",
+    "devices": "No arrows, icons, or diagrams."
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 2,
+    "sourceAssetId": "sku-product-image-3",
+    "sourceSha256": "822b4c4978564a1216fff00304ab6dce6f7f169221e71d1e0baee5ec3fe5d7ee",
+    "source": {
+      "width": 1000,
+      "height": 1000
+    },
+    "box": {
+      "left": 320,
+      "top": 100,
+      "width": 340,
+      "height": 140
+    },
+    "shows": "Fine woven fabric grain"
+  },
+  "jobId": "creative-3f33b9e6-69df-405d-8b6c-a319474b3be4",
+  "createdAt": "2026-11-25T06:37:47.676Z"
+}

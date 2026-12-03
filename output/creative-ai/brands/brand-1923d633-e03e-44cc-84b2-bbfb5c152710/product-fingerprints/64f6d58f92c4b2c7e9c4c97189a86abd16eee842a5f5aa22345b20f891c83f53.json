@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "64f6d58f92c4b2c7e9c4c97189a86abd16eee842a5f5aa22345b20f891c83f53",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-1866c9dd503945191711",
+  "variantId": "51542132588676",
+  "photoHashes": [
+    "790e970df9e514a7174467dfc75584535345611f66d9a4856bdc051086cafdde",
+    "71d23797c58766900510354347f14d70c91fe265553c15416a9ba9407b296520",
+    "0d15a982b60f4aa68b7189b94a91fcee13bca4e1fc8b48bb31e5c89dfa18956b",
+    "085d0fecf7a4e03840d5471112e90c11b5dae0c6ac28d8198edf67f29fad3e59"
+  ],
+  "features": [
+    {
+      "feature": "Rectangular mattress with a dark slate-blue quilted top made of large padded blocks with repeated narrow light striped motifs.",
+      "where": "Top surface"
+    },
+    {
+      "feature": "A light gray textured band runs below the top, above a broad medium-gray vertical side wall.",
+      "where": "Side wall, from top downward"
+    },
+    {
+      "feature": "Two thin light-colored horizontal stripes cross the gray side wall; dark blue patterned binding outlines the top and bottom edges.",
+      "where": "Side wall and perimeter edges"
+    },
+    {
+      "feature": "Dark rectangular product tag with red, white, and cyan lettering and a small yellow plus symbol.",
+      "where": "Side face, near a corner, across the upper side area"
+    },
+    {
+      "feature": "The tag reads “duroflex”, “DUROPEDIC”, and “BACK MAGIC PRO +”.",
+      "where": "Side-face product tag"
+    }
+  ],
+  "labelWords": "duroflex DUROPEDIC BACK MAGIC PRO +",
+  "photoBackdrop": "One photo shows a dark paneled bedroom with an upholstered bed, white pillows, plants, and wood flooring; other views use white or light-gray studio backdrops.",
+  "jobId": "creative-ba959221-a63e-43f9-a1e7-87928098a3c4",
+  "createdAt": "2026-11-22T13:41:43.595Z"
+}

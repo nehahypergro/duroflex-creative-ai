@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "c98ff1a8b1b28c62c8d126151c9412ed800bcdba26ca04953c8543db3658b111",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-68147125abc89e2cad92",
+  "variantId": "51541064253572",
+  "photoHashes": [
+    "7c4fb4c8b1c87e2fbf4d212e9b424e7e3e6eaf738f4689e8f1cd3eaa639ffdc5",
+    "2cfedf840ca256f21b795c128b34b55f3bb51f532d2c41f74a8ab39234ca2b33",
+    "ea3a20fe4fe09b1e99103214071e4b9d26d1a73e63b0f8eab9cea76a994acda9",
+    "fc224c94f032ded40280a856b311655058b869e0f8d42256fa07731d6512804a"
+  ],
+  "features": [
+    {
+      "feature": "Rectangular mattress with a white top and softly rounded corners.",
+      "where": "Overall shape"
+    },
+    {
+      "feature": "Subtle pale-green botanical, flowing-line pattern across the white top panel.",
+      "where": "Top surface"
+    },
+    {
+      "feature": "Olive-green piping outlines the top perimeter.",
+      "where": "Top edge"
+    },
+    {
+      "feature": "White sidewall with a broad olive-green horizontal band and several narrow green-and-white stripes across it.",
+      "where": "Side panels"
+    },
+    {
+      "feature": "Small cream rectangular label with red branding and black text attached near one end of a long side.",
+      "where": "Long side, near corner"
+    }
+  ],
+  "labelWords": "duroflex LiveIn 100% Latex",
+  "photoBackdrop": "Warm beige plaster bedroom with a rough natural-wood platform, woven pendant lamps, cushions, and visible tree foliage.",
+  "jobId": "creative-5604ef1c-76c1-4f2a-b92f-c746c79e62e8",
+  "createdAt": "2026-11-25T05:59:29.386Z"
+}

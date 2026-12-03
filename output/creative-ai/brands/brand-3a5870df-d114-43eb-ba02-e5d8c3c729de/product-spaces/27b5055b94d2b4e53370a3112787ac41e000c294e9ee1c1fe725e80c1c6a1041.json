@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "key": "27b5055b94d2b4e53370a3112787ac41e000c294e9ee1c1fe725e80c1c6a1041",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-827ab7462f52c46c5ad8",
+  "variantId": "53482089382072",
+  "photoHashes": [
+    "5a565efe98a1b4c7b7d2622c711a4d681f530ec78c9b7cbc5bea7fec66dc9ac9",
+    "304da04c7341d1bb0fc4acf574e8cf4cfe69f223acade23b0285a254b1d138a7",
+    "42394745c844f7fa663e3fb3fcd7ca8a05908a69c9394797d6a14a99f4b8c6f3",
+    "e79d7c753bdbe338178f8970b8800df36541d5101f41aaaab001f40505c8505d",
+    "46c81caabe9ac94cea1412843de70edec2cdc002a4d08025301bddf81d5bd4c4",
+    "2c05dc44bbda3f3bb477c8a4399b474a52c50834297728d39b5c5db9c38ea888"
+  ],
+  "room": {
+    "architecture": "Simple bedroom with a large window, smooth painted walls, wood plank flooring, and clean ceiling lines",
+    "style": "Playful contemporary maximalism with retro-inspired color blocking and graphic murals",
+    "materials": "Matte painted walls, warm timber flooring, soft upholstered surfaces, and powder-coated or lacquered accents",
+    "palette": "Peach, cobalt blue, coral, pale yellow, cream, warm wood, and touches of pink light",
+    "mood": "Bright, youthful, imaginative, and relaxed",
+    "present": true,
+    "furniture": "Rounded upholstered bed, compact bedside table, and simple floating shelves",
+    "lighting": "Soft daylight with warm ambient glow and subtle colorful accent lighting",
+    "decor": "Bold abstract framed art, sculptural table lamp, small plants, books, and curved painted wall motifs"
+  },
+  "limbo": {
+    "palette": "White with a fine pale-peach grid, vivid orange, cobalt blue, charcoal, and soft gray",
+    "present": true,
+    "shapes": "Fine square grid, orange starbursts and circular badge, wavy black ribbon, rounded panels and layer cutaways",
+    "devices": "Arrows, connector lines, icons, labels, and diagrams call out mattress layers, dual firmness, and features"
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 2,
+    "sourceAssetId": "sku-product-image-2",
+    "sourceSha256": "304da04c7341d1bb0fc4acf574e8cf4cfe69f223acade23b0285a254b1d138a7",
+    "source": {
+      "width": 1600,
+      "height": 1600
+    },
+    "box": {
+      "left": 1280,
+      "top": 32,
+      "width": 288,
+      "height": 352
+    },
+    "shows": "fine gray chevron knit weave"
+  },
+  "jobId": "creative-6957b50b-bcdd-46f5-86e0-79d523037552",
+  "createdAt": "2026-11-25T06:13:01.938Z"
+}

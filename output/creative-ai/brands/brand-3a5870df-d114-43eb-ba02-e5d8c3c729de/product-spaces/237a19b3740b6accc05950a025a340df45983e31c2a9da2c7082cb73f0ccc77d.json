@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "key": "237a19b3740b6accc05950a025a340df45983e31c2a9da2c7082cb73f0ccc77d",
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "productId": "product-b41e929d2487954d0cef",
+  "variantId": "52400345055416",
+  "photoHashes": [
+    "8d093b10b940c7148c35421179329f7587d05801cc5363d15fc90a18443dd06e",
+    "48fe253d2648a06c87b779eba89a5b52c1bc7c343a4e1996cbb7337a808d90e5",
+    "734d0c0b06e4481e82ffd460f4f3ba03cb1bfc5dae9511703922f4a3f084583b",
+    "99a17c38e765369604ac13b316c624da4bed4a9dada66425f27dff79bb352a3a",
+    "8a7e30c7fee9fc401352ae70cd4ad011b57c0d3acb6db1182ee015c597dbc4bf",
+    "228c1dd62d25c6b039b326ca729a3e54c5adf22b6de97394b4a46eaf2dc0d7e3",
+    "59df7a6c3e4c619303535dcc20569e4b4ff7ff4c9fd2e253ad219010e6346bb7"
+  ],
+  "room": {
+    "architecture": "Photo-derived: light smooth upper walls, simple vertical wall panelling, tall glazed window and pale plank flooring; ceiling not shown",
+    "style": "Contemporary Scandinavian-inspired, inferred from the official room photo",
+    "materials": "Photo-derived: painted wall panelling, pale wood, soft woven textiles, natural-fibre rug and matte ceramics",
+    "palette": "Photo-derived: soft white, dove grey, charcoal, pale wood and leafy green",
+    "mood": "Calm, natural and quietly lived-in",
+    "present": true,
+    "furniture": "Proposal: simple low-profile lounge seating, compact wooden occasional tables and understated storage",
+    "lighting": "Generous window daylight, softened by full-length curtains",
+    "decor": "Photo-derived: round wood-framed mirror, leafy plants, geometric rug, woven basket and restrained tabletop accents"
+  },
+  "limbo": {
+    "palette": "Light-to-mid grey field with charcoal silhouette and black linework",
+    "present": true,
+    "shapes": "Human silhouette, straight measurement lines and arrowheads",
+    "devices": "Arrowed dimension lines and centimetre labels show measurements; silhouette indicates scale"
+  },
+  "texture": {
+    "version": 1,
+    "viewIndex": 4,
+    "sourceAssetId": "sku-product-image-6",
+    "sourceSha256": "99a17c38e765369604ac13b316c624da4bed4a9dada66425f27dff79bb352a3a",
+    "source": {
+      "width": 1600,
+      "height": 1600
+    },
+    "box": {
+      "left": 368,
+      "top": 880,
+      "width": 272,
+      "height": 256
+    },
+    "shows": "Fine grey woven upholstery"
+  },
+  "jobId": "creative-d2362cd0-e079-4bb6-8058-7ff31f7f924a",
+  "createdAt": "2026-11-25T06:23:50.517Z"
+}

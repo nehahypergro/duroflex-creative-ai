@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "key": "f34ee2a31f40dc0b3e2b3750c5005b1c88b124369017698f263559a935e833ee",
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "productId": "product-02901c97d9167e33fbb4",
+  "variantId": "50533517918340",
+  "photoHashes": [
+    "77260268705022c41978d06119111c7424195b5888ebf55d9efe66ffb9104c2b",
+    "1d4c57447e7d1c34ec34a15b28e6fd611303d1fae9583ae6a58f876602baad8a",
+    "0ce96a086ae2bdea8e6c7fe9c25bb4b92dc639880dd48b47a44bf1fc207e0fa6",
+    "54794472b2480019235e4f37c1b749d99cda587076918b6155d69f264bf789b7"
+  ],
+  "features": [
+    {
+      "feature": "Three-seat sofa upholstered in solid honey-ochre fabric.",
+      "where": "Overall upholstery"
+    },
+    {
+      "feature": "Three separate seat cushions and three backrest sections, each with a horizontal seam across its lower portion.",
+      "where": "Seat and back"
+    },
+    {
+      "feature": "Broad padded arms with rounded, sloping outer fronts and inset front panels.",
+      "where": "Both sides"
+    },
+    {
+      "feature": "Low upholstered base with visible seam lines along its front.",
+      "where": "Below the seat cushions"
+    },
+    {
+      "feature": "Four slim, dark metal legs angled outward.",
+      "where": "Under the sofa"
+    }
+  ],
+  "labelWords": "",
+  "photoBackdrop": "Most photos use a pale gray studio background; one shows a bright room with a large window, white wall, rug and bookcase.",
+  "jobId": "creative-e51b694a-6429-4d3e-b5de-4557cf8bd878",
+  "createdAt": "2026-11-24T20:42:43.467Z"
+}
