@@ -1750,6 +1750,30 @@ default:return frame(14,9,36,38)} }
   // "Continue working" (user request, 8 Nov 2026): like Canva's recent designs, show every project
   // (drafts with a product, in progress, ready and needing attention) by most recent edit, the same
   // order as the Projects page; ready work is no longer hidden.
+  function variantCount(products){
+    const keys=new Set();
+    for(const p of products){
+      const variants=p.variants?.length?p.variants:[p];
+      for(const v of variants){
+        const sku=String(v.sku||'').trim();
+        if(sku)keys.add('sku:'+sku);
+        else if(v!==p && v.id)keys.add('variant:'+v.id);
+      }
+    }
+    return keys.size;
+  }
+
+  // Output calibration is independent of whether Studio can render the format.
+  function formatStage(card){
+    if(card.status==='plan'||card.status==='soon'||card.planningOnly)return 'Planning only';
+    if(card.id==='blog-hero'||card.id==='email-banner')return 'Live';
+    if(card.presetKind==='email'&&['Email hero','Email header / banner'].includes(card.preset))return 'Live';
+    const division=card.divisionId||card.group;
+    if(['retail','partners','sales','training'].includes(division)||card.featureId===15||
+       card.presetKind==='email'||card.id==='email-product-block')return 'In calibration';
+    return 'Live';
+  }
+
   function activeWork(projects){
     return projects.filter(p=>!p.local||!!p.productId).slice().sort((a,b)=>String(b.updatedAt||b.createdAt||'').localeCompare(String(a.updatedAt||a.createdAt||'')));
   }
@@ -1813,5 +1837,5 @@ default:return frame(14,9,36,38)} }
     if(!d||d.objective!=='Purchase'||d.messageType==='Offer / price / EMI'||String(d.mandatoryInfo||'').trim())return false;
     return !(d.outputs||[]).some(o=>{const v=o?.staticValues||{};return ['offer','offerText','price','emi'].some(k=>String(v[k]||'').trim());});
   }
-  return {deliveryRows,briefAsk,dateProblem,briefDetails,queuedNote,focusUnsupported,planningBriefNote,offerSuggested,briefPaperSize,applyBriefPaperSize,briefSizeMismatch,displayBannerSizes,displayBannerSets,displayBannerSetNames,displayBanners,displayBannerSlots,displayBannerSummary,displayBannerRows,displayBannerNotes,aplusPageTypes,aplusSlots,aplusSummary,aplusPage,aplusPresetName,aplusNotes,aplusModuleRows,technologyPattern,technologyExclusion,technologyFeatures,applyTechnologyDefault,resultNotes,messageTypes,assetDivisions,assetCatalogue,assetCard,assetCardOutput,startAssetDraft,draftFromReading,productNameCheck,readingBriefName,defaultVariant,openReadingQuestions,resolveReadingQuestion,backupModelNote,assetPlatformNote,assetPlatformNotes,applyMessageType,syncMessageTypeOffer,campaignValidation,campaignGenerationSupported,selectBriefProduct,toolFormats,communicationParts,communicationText,syncCommunicationGoal,autofillSignature,draftAutosaveReady,searchExplanation,browserTitle,projectTitle,projectFormatLabel,projectBriefFocus,nextProjectName,disambiguateProjectNames,shortProductName,briefUnderstanding,useBriefAsset,assetValues,responsiveSlots,assetRequirementSummary,requirementSnapshot,confirmRequirements,confirmationCurrent,fieldProvenance,briefAutofillCandidates,applyBriefAutofill,protectBriefField,undoBriefAutofill,intakeOptions,creativeCount,requiredAssetFields,productRtbs,selectedProductRtbs,rtbItems,suppliedRtbOptions,intakeContext,intakeProgress,catalogueVisuals,retailPrintPresets,retailEntries,retailSizes,retailEntry,applyRetailPreset,applyStaticChange,retailRecipe,retailProfile,pushDestinations,pushPresets,pushImage,applyPushPreset,pushPreview,rcsPresets,rcsImage,rcsCount,rcsPreview,applyRcsPreset,emailPresets,emailImage,applyEmailPreset,amazonTemplates,amazonImageSlots,amazonImageTemplate,staticRecipeForOutput,applyAmazonPreset,assetCollections,collectionPages,pdpSlots,jobProgress,createProgressPoller,navigation,composerStorage,activeWork,sameDownloadSelection,completeSet,carouselDownload,generationProfile,formatPreviews,staticRecipe,staticParts,featureCoverage,validateBrief,workspaces,workspaceFor,startDraft,assetPlan,planIssues,organization,creativeKey,searchMatch,journeys,reviewSummary,feedbackKey,groups,features,fields,formats,languages,uid,clone,newDraft,output,validate,requiredDetails,units,status,designCheck,projectStatusMatches,projectProductName,projectProductId,outputsBadge,refreshFailurePlan,safeAsset,normalizeJob,storage};
+  return {variantCount,formatStage,deliveryRows,briefAsk,dateProblem,briefDetails,queuedNote,focusUnsupported,planningBriefNote,offerSuggested,briefPaperSize,applyBriefPaperSize,briefSizeMismatch,displayBannerSizes,displayBannerSets,displayBannerSetNames,displayBanners,displayBannerSlots,displayBannerSummary,displayBannerRows,displayBannerNotes,aplusPageTypes,aplusSlots,aplusSummary,aplusPage,aplusPresetName,aplusNotes,aplusModuleRows,technologyPattern,technologyExclusion,technologyFeatures,applyTechnologyDefault,resultNotes,messageTypes,assetDivisions,assetCatalogue,assetCard,assetCardOutput,startAssetDraft,draftFromReading,productNameCheck,readingBriefName,defaultVariant,openReadingQuestions,resolveReadingQuestion,backupModelNote,assetPlatformNote,assetPlatformNotes,applyMessageType,syncMessageTypeOffer,campaignValidation,campaignGenerationSupported,selectBriefProduct,toolFormats,communicationParts,communicationText,syncCommunicationGoal,autofillSignature,draftAutosaveReady,searchExplanation,browserTitle,projectTitle,projectFormatLabel,projectBriefFocus,nextProjectName,disambiguateProjectNames,shortProductName,briefUnderstanding,useBriefAsset,assetValues,responsiveSlots,assetRequirementSummary,requirementSnapshot,confirmRequirements,confirmationCurrent,fieldProvenance,briefAutofillCandidates,applyBriefAutofill,protectBriefField,undoBriefAutofill,intakeOptions,creativeCount,requiredAssetFields,productRtbs,selectedProductRtbs,rtbItems,suppliedRtbOptions,intakeContext,intakeProgress,catalogueVisuals,retailPrintPresets,retailEntries,retailSizes,retailEntry,applyRetailPreset,applyStaticChange,retailRecipe,retailProfile,pushDestinations,pushPresets,pushImage,applyPushPreset,pushPreview,rcsPresets,rcsImage,rcsCount,rcsPreview,applyRcsPreset,emailPresets,emailImage,applyEmailPreset,amazonTemplates,amazonImageSlots,amazonImageTemplate,staticRecipeForOutput,applyAmazonPreset,assetCollections,collectionPages,pdpSlots,jobProgress,createProgressPoller,navigation,composerStorage,activeWork,sameDownloadSelection,completeSet,carouselDownload,generationProfile,formatPreviews,staticRecipe,staticParts,featureCoverage,validateBrief,workspaces,workspaceFor,startDraft,assetPlan,planIssues,organization,creativeKey,searchMatch,journeys,reviewSummary,feedbackKey,groups,features,fields,formats,languages,uid,clone,newDraft,output,validate,requiredDetails,units,status,designCheck,projectStatusMatches,projectProductName,projectProductId,outputsBadge,refreshFailurePlan,safeAsset,normalizeJob,storage};
 });
