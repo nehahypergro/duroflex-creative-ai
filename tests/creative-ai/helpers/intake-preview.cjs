@@ -22,8 +22,9 @@ const productImages=new Map();
 for(const brandId of ids)for(const product of products[brandId]){if(product.brandId!==brandId)continue;const base=path.join(root,'output/creative-ai/brands',brandId,'products',product.id);for(const asset of product.assets||[]){if(asset.type!=='image'||asset.status!=='stored')continue;for(const [kind,key]of [['preview','preview'],['original','file']]){if(!asset[key])continue;const file=path.resolve(base,asset[key]);if(!file.startsWith(base+path.sep)||!/[.](png|jpe?g|webp)$/i.test(file))continue;productImages.set('/creative-ai/api/brands/'+brandId+'/products/'+product.id+'/'+asset.id+'/'+kind,{file,type:file.endsWith('.png')?'image/png':file.endsWith('.webp')?'image/webp':'image/jpeg'});}}}
 const server=http.createServer(async(req,res)=>{const u=new URL(req.url,'http://localhost');const json=(v,status=200)=>{res.writeHead(status,{'Content-Type':'application/json'});res.end(JSON.stringify(v));};try{
  if(req.method!=='GET')return json({error:'Interface preview only. Generation and PDF extraction are unavailable here. Your draft is saved on this device.'},501);
- if(productImages.has(u.pathname)){const a=productImages.get(u.pathname);res.writeHead(200,{'Content-Type':a.type,'X-Content-Type-Options':'nosniff'});return res.end(await fs.readFile(a.file));}
+ if(productImages.has(u.pathname)){const a=productImages.get(u.pathname),bytes=await fs.readFile(a.file);res.writeHead(200,{'Content-Type':a.type,'X-Content-Type-Options':'nosniff'});return res.end(bytes);}
  if(logos.has(u.pathname)){const logo=logos.get(u.pathname),bytes=await fs.readFile(logo.file);res.writeHead(200,{'Content-Type':logo.type,'X-Content-Type-Options':'nosniff'});return res.end(bytes);}
+ if(await require('../../../lib/creative-ai/runtime/selected-projects')(root,req,res,u.pathname))return;
  if(u.pathname==='/creative-ai/api/brands')return json(brands);
  if(u.pathname==='/creative-ai/api/jobs')return json([]);
  const match=u.pathname.match(/^\/creative-ai\/api\/brands\/([^/]+)\/(products|assets)$/);if(match&&ids.includes(match[1]))return json(match[2]==='products'?products[match[1]]:{assets:[]});

@@ -1,0 +1,343 @@
+{
+  "brandId": "brand-1923d633-e03e-44cc-84b2-bbfb5c152710",
+  "projects": [
+    {
+      "slide": 10,
+      "title": "Cocoon in Cool Grey",
+      "format": "Website banner",
+      "brief": "Show how the deep three-seater gives people room to settle in together. Keep the sofa the focus of a warmly lit living room.",
+      "images": [
+        {
+          "file": "10-0.png",
+          "thumb": "10-0.webp",
+          "width": 2048,
+          "height": 683
+        }
+      ]
+    },
+    {
+      "slide": 11,
+      "title": "Octave",
+      "format": "Website banner",
+      "brief": "Invite shoppers to unwind by showing a relaxed sitter using the chaise in a sunlit room.",
+      "images": [
+        {
+          "file": "11-0.png",
+          "thumb": "11-0.webp",
+          "width": 1920,
+          "height": 640
+        }
+      ]
+    },
+    {
+      "slide": 12,
+      "title": "Cocoon in Cool Grey",
+      "format": "Story",
+      "brief": "Show a shared moment on the sofa in a vertical frame and invite viewers to explore Cocoon.",
+      "images": [
+        {
+          "file": "12-0.png",
+          "thumb": "12-0.webp",
+          "width": 540,
+          "height": 968
+        }
+      ]
+    },
+    {
+      "slide": 13,
+      "title": "Airboost 6.8 Arctic Ice",
+      "format": "Story",
+      "brief": "Make breathable comfort feel relevant at bedtime with an evening setting and a clear view of the mattress.",
+      "images": [
+        {
+          "file": "13-0.jpg",
+          "thumb": "13-0.webp",
+          "width": 788,
+          "height": 1400
+        }
+      ]
+    },
+    {
+      "slide": 14,
+      "title": "Cocoon · Christmas offer",
+      "format": "Website banner",
+      "brief": "Present the sofa as a Christmas gift with a gold bow and a clear offer of up to 30% off select sofas.",
+      "images": [
+        {
+          "file": "14-0.png",
+          "thumb": "14-0.webp",
+          "width": 1920,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "slide": 15,
+      "title": "Cocoon · Christmas at home",
+      "format": "Website banner",
+      "brief": "Show the Christmas offer through a quiet moment of relaxation on the sofa against red drapes.",
+      "images": [
+        {
+          "file": "15-0.png",
+          "thumb": "15-0.webp",
+          "width": 1920,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "slide": 16,
+      "title": "Cocoon · Republic Day at home",
+      "format": "Website banner",
+      "brief": "Show the sofa in use in a bright room alongside the Republic Day offer of up to 26% off select sofas.",
+      "images": [
+        {
+          "file": "16-0.png",
+          "thumb": "16-0.webp",
+          "width": 1920,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "slide": 17,
+      "title": "Cocoon · Republic Day showcase",
+      "format": "Website banner",
+      "brief": "Frame the grey sofa with flowing tricolour fabric and make the Republic Day discount easy to spot.",
+      "images": [
+        {
+          "file": "17-0.png",
+          "thumb": "17-0.webp",
+          "width": 1920,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "slide": 18,
+      "title": "Cresendo",
+      "format": "Website banner",
+      "brief": "Show the full sofa and chaise against a dark backdrop so shoppers can see the adjustable headrests.",
+      "images": [
+        {
+          "file": "18-0.jpg",
+          "thumb": "18-0.webp",
+          "width": 1450,
+          "height": 483
+        }
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "Octave · After work",
+      "format": "Website banner",
+      "brief": "Show the transition from work to rest with someone stretching out on the chaise in warm evening light.",
+      "images": [
+        {
+          "file": "19-0.png",
+          "thumb": "19-0.webp",
+          "width": 1400,
+          "height": 467
+        }
+      ]
+    },
+    {
+      "slide": 20,
+      "title": "Cresendo · Adjustable comfort",
+      "format": "Website banner",
+      "brief": "Show a sitter using the chaise to help shoppers picture how the adjustable headrests support lounging.",
+      "images": [
+        {
+          "file": "20-0.png",
+          "thumb": "20-0.webp",
+          "width": 2048,
+          "height": 683
+        }
+      ]
+    },
+    {
+      "slide": 21,
+      "title": "Duropedic Airboost",
+      "format": "Website banner",
+      "brief": "Introduce cooler sleep through a clear mattress reveal in a bright, neutral bedroom.",
+      "images": [
+        {
+          "file": "21-0.png",
+          "thumb": "21-0.webp",
+          "width": 1920,
+          "height": 640
+        }
+      ]
+    },
+    {
+      "slide": 22,
+      "title": "Wave Kinet Propel",
+      "format": "Social post",
+      "brief": "Connect closing the laptop with winding down on the mattress. Show the product in a quiet bedroom at night.",
+      "images": [
+        {
+          "file": "22-0.png",
+          "thumb": "22-0.webp",
+          "width": 1150,
+          "height": 1150
+        }
+      ]
+    },
+    {
+      "slide": 23,
+      "title": "Avalon Elite mov.E",
+      "format": "Social post",
+      "brief": "Demonstrate how the yellow three-seater reclines close to a wall with the footrest extended.",
+      "images": [
+        {
+          "file": "23-0.png",
+          "thumb": "23-0.webp",
+          "width": 1639,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "slide": 24,
+      "title": "Airboost 6.8 Arctic Ice",
+      "format": "Social post",
+      "brief": "Use sunlight and airy curtains to convey breathability while keeping the mattress and its label clearly visible.",
+      "images": [
+        {
+          "file": "24-0.png",
+          "thumb": "24-0.webp",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "slide": 25,
+      "title": "Cocoon · Extra-deep seating",
+      "format": "LinkedIn post",
+      "brief": "Show the sofa depth and invite people to share their favourite sofa ritual.",
+      "images": [
+        {
+          "file": "25-0.png",
+          "thumb": "25-0.webp",
+          "width": 1200,
+          "height": 627
+        }
+      ]
+    },
+    {
+      "slide": 26,
+      "title": "Spine Contour Pillow",
+      "format": "Roll-up standee",
+      "brief": "Introduce Ice Dough Memory Foam with an exploded view that shows how the pillow is built.",
+      "images": [
+        {
+          "file": "26-0.png",
+          "thumb": "26-0.webp",
+          "width": 819,
+          "height": 1921
+        }
+      ]
+    },
+    {
+      "slide": 27,
+      "title": "Duropedic Airboost · Breathability",
+      "format": "Social post",
+      "brief": "Show what makes the mattress breathable through a layer reveal and a clear product view.",
+      "images": [
+        {
+          "file": "27-0.png",
+          "thumb": "27-0.webp",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "file": "27-1.png",
+          "thumb": "27-1.webp",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "slide": 28,
+      "title": "LiveIn · Edge details",
+      "format": "Product detail",
+      "brief": "Give shoppers two close views of the quilting, green piping and stitched product label.",
+      "images": [
+        {
+          "file": "28-0.jpg",
+          "thumb": "28-0.webp",
+          "width": 820,
+          "height": 818
+        },
+        {
+          "file": "28-1.jpg",
+          "thumb": "28-1.webp",
+          "width": 818,
+          "height": 818
+        }
+      ]
+    },
+    {
+      "slide": 29,
+      "title": "Duropedic · Quilting",
+      "format": "Product detail",
+      "brief": "Pair a full view in a neutral bedroom with a close look at the blue quilted surface and stitching.",
+      "images": [
+        {
+          "file": "29-0.jpg",
+          "thumb": "29-0.webp",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "file": "29-1.jpg",
+          "thumb": "29-1.webp",
+          "width": 900,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "slide": 30,
+      "title": "Duropedic · Edge profile",
+      "format": "Product detail",
+      "brief": "Show the mattress profile on the bed and bring the side fabric, piping and badge into focus.",
+      "images": [
+        {
+          "file": "30-0.jpg",
+          "thumb": "30-0.webp",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "file": "30-1.jpg",
+          "thumb": "30-1.webp",
+          "width": 900,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "slide": 31,
+      "title": "Avalon Grande",
+      "format": "Recliner campaign",
+      "brief": "Show a relaxed reading moment, then demonstrate the reclined position with the footrest extended.",
+      "images": [
+        {
+          "file": "31-0.jpg",
+          "thumb": "31-0.webp",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "file": "31-1.png",
+          "thumb": "31-1.webp",
+          "width": 1080,
+          "height": 1080
+        }
+      ]
+    }
+  ]
+}

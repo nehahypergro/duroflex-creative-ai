@@ -1,0 +1,117 @@
+{
+  "brandId": "brand-3a5870df-d114-43eb-ba02-e5d8c3c729de",
+  "projects": [
+    {
+      "slide": 39,
+      "title": "Kiki · Sapling Green",
+      "format": "Website banner",
+      "brief": "Make the medium-firm feel easy to picture with a seated model and a clear view of the green sofa.",
+      "images": [
+        {
+          "file": "39-0.jpg",
+          "thumb": "39-0.webp",
+          "width": 1450,
+          "height": 483
+        }
+      ]
+    },
+    {
+      "slide": 40,
+      "title": "Bubbles · Sink-in comfort",
+      "format": "Horizontal banner",
+      "brief": "Show two friends relaxing together and highlight the sofa’s plush foam and generous seating.",
+      "images": [
+        {
+          "file": "40-0.jpg",
+          "thumb": "40-0.webp",
+          "width": 1450,
+          "height": 529
+        }
+      ]
+    },
+    {
+      "slide": 41,
+      "title": "Yolo · Sesame Grey",
+      "format": "Square social post",
+      "brief": "Introduce the grey sofa in a colourful reading room that makes it easy to imagine settling in with a book.",
+      "images": [
+        {
+          "file": "41-0.jpg",
+          "thumb": "41-0.webp",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "slide": 42,
+      "title": "BITE · Gunmetal Grey",
+      "format": "Website banner",
+      "brief": "Draw attention to the tufted upholstery and gold legs against a playful, warm backdrop.",
+      "images": [
+        {
+          "file": "42-0.jpg",
+          "thumb": "42-0.webp",
+          "width": 1450,
+          "height": 483
+        }
+      ]
+    },
+    {
+      "slide": 43,
+      "title": "Bubbles · Canyon Rose",
+      "format": "Square social post",
+      "brief": "Show two friends sharing the Canyon Rose two-seater to make a small room feel sociable.",
+      "images": [
+        {
+          "file": "43-0.png",
+          "thumb": "43-0.webp",
+          "width": 2048,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "slide": 44,
+      "title": "BITE · Gunmetal Grey",
+      "format": "Story",
+      "brief": "Use the vertical frame to highlight the sofa’s tufting and invite viewers to explore BITE.",
+      "images": [
+        {
+          "file": "44-0.png",
+          "thumb": "44-0.webp",
+          "width": 941,
+          "height": 1672
+        }
+      ]
+    },
+    {
+      "slide": 45,
+      "title": "Sleepyhead Original",
+      "format": "Website banner",
+      "brief": "Explain how the medium-firm mattress pairs plush comfort with support for alignment.",
+      "images": [
+        {
+          "file": "45-0.png",
+          "thumb": "45-0.webp",
+          "width": 2048,
+          "height": 683
+        }
+      ]
+    },
+    {
+      "slide": 46,
+      "title": "Kiki · Sapling Green",
+      "format": "Website banner",
+      "brief": "Introduce the medium-firm sofa through a quiet pause in a colourful room, with a clear invitation to explore Kiki.",
+      "images": [
+        {
+          "file": "46-0.png",
+          "thumb": "46-0.webp",
+          "width": 2046,
+          "height": 682
+        }
+      ]
+    }
+  ]
+}

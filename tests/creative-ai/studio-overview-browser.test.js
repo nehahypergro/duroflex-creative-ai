@@ -44,9 +44,16 @@ test('Studio overview loads both catalogues and preserves the active library', {
   });
   for(const [i,b] of f.brands.entries()){
     await isolated.goto(f.url+'?brand='+b.id);
-    const link=isolated.locator('.overview-art a');
-    await link.waitFor({timeout:5000});
-    assert.equal(await link.getAttribute('href'),'#review/overview-'+i+'/0/0');
+    const cards=isolated.locator('.overview-art button');
+    await cards.first().waitFor({timeout:5000});
+    assert.equal(await cards.count(),3);
+    const start=i?39:10;
+    for(let j=0;j<3;j++){
+      const src=await cards.nth(j).locator('img').getAttribute('src');
+      assert.equal(src,'/creative-ai/api/brands/'+b.id+'/selected-projects/'+(start+j)+'-0.webp');
+    }
+    await cards.first().click();
+    assert.ok((await isolated.locator('.selected-detail small').innerText()).endsWith('Slide '+start));
   }
   assert.deepEqual(errors,[]);
  }finally{await browser.close();await new Promise(r=>f.server.close(r));}
